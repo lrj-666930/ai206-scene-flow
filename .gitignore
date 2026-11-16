@@ -1,0 +1,39 @@
+# Datasets, checkpoints, and generated outputs
+data/
+datasets/
+weights/
+checkpoints/
+runs/
+logs/
+predictions/
+outputs/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.log
+
+# Local credentials
+.env
+.env.*
+!.env.example
+credentials/
+secrets/
+.ssh/
+*.pem
+*.key
+*.ppk
+id_rsa
+id_ed25519
+
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
