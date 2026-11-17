@@ -1,6 +1,6 @@
 # AI206 场景流估计
 
-SeFlow 和 FastNSF 当前都处于「复现进行中，尚未验证」。复现与团队仓库搭建并行，正式实验按小组原计划进行。
+FastNSF 已完成 AV2 demo val 单场景的 31 对帧基线。数据清单、结果、失败案例和复算命令见 [FastNSF 实验](docs/fastnsf/README.md)。SeFlow 的公平对照条件待核对。
 
 ## 本地协作
 

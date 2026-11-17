@@ -1,0 +1,20 @@
+{
+  "verified_on": "AutoDL Linux V100 instance, CPU evaluator with CUDA_VISIBLE_DEVICES empty",
+  "archive": "/root/autodl-tmp/ai206-scene-flow/runs/fastnsf",
+  "upstream_commit": "72d2672a5dc74023a63849204c76c4d223734ff4",
+  "command_template": "CUDA_VISIBLE_DEVICES= FASTNSF_PYTHON=\"$P/envs/ai206-fastnsf/bin/python\" bash \"$B/scripts/recompute_archive.sh\" \"$ARCHIVE\" \"$S\" smoke|full",
+  "checks": {
+    "smoke": {
+      "prediction_pairs": 1,
+      "comparison": "byte-for-byte match",
+      "metrics_sha256": "f78fbcef895261a89f10afa8ca32d7eb2db6d5877a1c3cd33340c6775328a8fa"
+    },
+    "full": {
+      "prediction_pairs": 31,
+      "comparison": "byte-for-byte match",
+      "metrics_sha256": "98b6acc3f44f866c354a6f247d619d7a0b00b6d819daeded6e05da1be91c40e1"
+    }
+  },
+  "archive_metrics_unchanged_after_verification": true,
+  "fresh_gpu_predictions_bitwise_reproducible": false
+}

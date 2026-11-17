@@ -1,0 +1,40 @@
+{
+  "split": "AV2 Sensor demo val",
+  "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+  "num_frames": 2,
+  "timestamp_encoding": "exact decimal nanoseconds",
+  "measurements": "LiDAR XYZ in meters",
+  "archive": {
+    "url": "https://hf-mirror.com/kin-zhang/OpenSceneFlow/resolve/e16957f1b6093c912c7f90844b8a023e419145ff/demo-data-v2.zip",
+    "revision": "e16957f1b6093c912c7f90844b8a023e419145ff",
+    "archive_bytes": 1360464444,
+    "members": [
+      {
+        "name": "demo/val/25e5c600-36fe-3245-9cc0-40ef91620c22.h5",
+        "crc32": "cbbd7ed2",
+        "bytes": 511093668
+      },
+      {
+        "name": "demo/val/index_total.pkl",
+        "crc32": "c3f7e7b9",
+        "bytes": 9036
+      },
+      {
+        "name": "demo/val/index_eval.pkl",
+        "crc32": "68be4614",
+        "bytes": 1764
+      }
+    ]
+  },
+  "source_sha256": {
+    "25e5c600-36fe-3245-9cc0-40ef91620c22.h5": "5491a6c2d7f6890ec50962c60d3cae4bded1a0c8b7505329ab61b8a92e39c947",
+    "index_total.pkl": "8aa557b3e2ca7f255cc0e159c1ec521b7a56bf33ac11b702c1d652fdee632299",
+    "index_eval.pkl": "4b16caeaa2afde0e8414c7384122ee4d5e435695c58ec0a09f789610c499df61"
+  },
+  "all_scene_frames": 157,
+  "manifest_pairs": 31,
+  "original_val_source_count_for_scene": 31,
+  "source_frame_gap_ns_min": 99529000,
+  "source_frame_gap_ns_max": 100197000,
+  "mask": "HDF5Dataset removes ground from the release mask. AV2 v1/v2 further retain valid, non-NaN points with XY radius <=35 m."
+}

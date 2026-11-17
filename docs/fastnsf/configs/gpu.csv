@@ -1,0 +1,2 @@
+index, name, memory.total [MiB], driver_version
+0, Tesla V100-PCIE-32GB, 32768 MiB, 580.82.07

@@ -1,0 +1,18 @@
+Version 1 Metric on EPE Three-way:
+---------  ---------
+EPE_FD     0.520591
+EPE_BS     0.013368
+EPE_FS     0.0578765
+IoU        0.761953
+Three-way  0.197278
+---------  ---------
+
+Version 2 Metric on Normalized Category-based:
+| Class          |      Static |    Dynamic |
+|----------------+-------------+------------|
+| BACKGROUND     |   0.0132455 | nan        |
+| CAR            |   0.0475417 |   0.632225 |
+| OTHER_VEHICLES | nan         |   0.347495 |
+| PEDESTRIAN     | nan         |   0.989558 |
+| WHEELED_VRU    | nan         | nan        |
+| Mean           |   0.0303936 |   0.656426 |

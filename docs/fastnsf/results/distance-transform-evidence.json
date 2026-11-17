@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp0": "315966113460081000",
+    "instance_id": 81,
+    "points": 753,
+    "mean_dt_pred": 0.41465264558792114,
+    "mean_dt_gt": 0.09664756059646606,
+    "model_input_points": 42790,
+    "mean_loss_reduction_if_only_object_used_gt": 0.005596115779141228
+  },
+  {
+    "timestamp0": "315966107460266000",
+    "instance_id": 52,
+    "points": 630,
+    "mean_dt_pred": 0.8886385560035706,
+    "mean_dt_gt": 0.12002844363451004,
+    "model_input_points": 44176,
+    "mean_loss_reduction_if_only_object_used_gt": 0.01096125419309976
+  }
+]

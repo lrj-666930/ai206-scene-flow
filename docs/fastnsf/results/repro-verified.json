@@ -1,0 +1,25 @@
+{
+  "seed": 42069,
+  "fresh_predictions_bitwise_reproducible": false,
+  "archived_results_recomputed_exactly": true,
+  "full_metrics_sha256": "98b6acc3f44f866c354a6f247d619d7a0b00b6d819daeded6e05da1be91c40e1",
+  "smoke_metrics_sha256": "f78fbcef895261a89f10afa8ca32d7eb2db6d5877a1c3cd33340c6775328a8fa",
+  "fresh_first_pair_trials": {
+    "smoke": {
+      "epe_point_weighted_m": 0.05229370780826337,
+      "mean_dynamic_bnepe": 0.6677906889724523
+    },
+    "repro-single": {
+      "epe_point_weighted_m": 0.02950568470622673,
+      "mean_dynamic_bnepe": 0.30375441946805093
+    },
+    "cuda-repeat-a": {
+      "epe_point_weighted_m": 0.06636331391930028,
+      "mean_dynamic_bnepe": 0.7504026434543235
+    },
+    "cuda-repeat-b": {
+      "epe_point_weighted_m": 0.03001792965918504,
+      "mean_dynamic_bnepe": 0.3282445077861593
+    }
+  }
+}

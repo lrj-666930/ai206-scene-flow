@@ -1,0 +1,63 @@
+{
+  "scope": "AV2 demo val single scene, 1 frame pairs",
+  "scheduled": 1,
+  "success": 1,
+  "failed": 0,
+  "epe_point_weighted_m": 0.05229370780826337,
+  "eval_points": 37259,
+  "three_way_epe_m": {
+    "EPE_FD": 0.29740246564934997,
+    "EPE_BS": 0.020958861363698816,
+    "EPE_FS": 0.026028026738438074,
+    "Three-way": 0.1147964512504956
+  },
+  "dynamic_iou": 0.8651902814738356,
+  "mean_dynamic_bnepe": 0.6677906889724523,
+  "bucket_classes": {
+    "BACKGROUND": {
+      "static_epe_m": 0.02095886136368969,
+      "dynamic_bnepe": null,
+      "observed_dynamic_buckets": 0,
+      "total_dynamic_buckets": 50
+    },
+    "CAR": {
+      "static_epe_m": 0.026028026738492742,
+      "dynamic_bnepe": 0.5829138361504206,
+      "observed_dynamic_buckets": 8,
+      "total_dynamic_buckets": 50
+    },
+    "OTHER_VEHICLES": {
+      "static_epe_m": null,
+      "dynamic_bnepe": 0.7526675417944841,
+      "observed_dynamic_buckets": 1,
+      "total_dynamic_buckets": 50
+    },
+    "PEDESTRIAN": {
+      "static_epe_m": null,
+      "dynamic_bnepe": null,
+      "observed_dynamic_buckets": 0,
+      "total_dynamic_buckets": 50
+    },
+    "WHEELED_VRU": {
+      "static_epe_m": null,
+      "dynamic_bnepe": null,
+      "observed_dynamic_buckets": 0,
+      "total_dynamic_buckets": 50
+    }
+  },
+  "three_way_frames_with_points": {
+    "FD": 1,
+    "FS": 1,
+    "BS": 1
+  },
+  "method_seconds": {
+    "sum": 0.6580105721950531,
+    "mean": 0.6580105721950531,
+    "median": 0.6580105721950531,
+    "min": 0.6580105721950531,
+    "max": 0.6580105721950531
+  },
+  "execution_wall_seconds": 13.531,
+  "peak_cuda_allocated_mib": 2161.88623046875,
+  "peak_cuda_reserved_mib": 2178.0
+}
