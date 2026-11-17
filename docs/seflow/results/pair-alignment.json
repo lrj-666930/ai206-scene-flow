@@ -1,0 +1,529 @@
+[
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966104459696000",
+    "timestamp1": "315966104559893000",
+    "points": 37259,
+    "source_order": true,
+    "differences": {
+      "gt": 392,
+      "valid": 0,
+      "category": 392,
+      "ground": 0,
+      "gt_on_scored_points": 373,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 373,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966104960015000",
+    "timestamp1": "315966105060206000",
+    "points": 34829,
+    "source_order": true,
+    "differences": {
+      "gt": 106,
+      "valid": 0,
+      "category": 106,
+      "ground": 0,
+      "gt_on_scored_points": 59,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 59,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966105460328000",
+    "timestamp1": "315966105559861000",
+    "points": 34290,
+    "source_order": true,
+    "differences": {
+      "gt": 31,
+      "valid": 0,
+      "category": 31,
+      "ground": 0,
+      "gt_on_scored_points": 12,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 12,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966105959983000",
+    "timestamp1": "315966106060176000",
+    "points": 34868,
+    "source_order": true,
+    "differences": {
+      "gt": 112,
+      "valid": 0,
+      "category": 112,
+      "ground": 0,
+      "gt_on_scored_points": 86,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 86,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966106459634000",
+    "timestamp1": "315966106559831000",
+    "points": 34962,
+    "source_order": true,
+    "differences": {
+      "gt": 71,
+      "valid": 0,
+      "category": 71,
+      "ground": 0,
+      "gt_on_scored_points": 47,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 47,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966106959953000",
+    "timestamp1": "315966107060144000",
+    "points": 34505,
+    "source_order": true,
+    "differences": {
+      "gt": 298,
+      "valid": 0,
+      "category": 298,
+      "ground": 0,
+      "gt_on_scored_points": 281,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 281,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966107460266000",
+    "timestamp1": "315966107559799000",
+    "points": 33951,
+    "source_order": true,
+    "differences": {
+      "gt": 73,
+      "valid": 0,
+      "category": 73,
+      "ground": 0,
+      "gt_on_scored_points": 57,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 57,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966107959921000",
+    "timestamp1": "315966108060114000",
+    "points": 33883,
+    "source_order": true,
+    "differences": {
+      "gt": 76,
+      "valid": 0,
+      "category": 76,
+      "ground": 0,
+      "gt_on_scored_points": 66,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 66,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966108460236000",
+    "timestamp1": "315966108559769000",
+    "points": 32936,
+    "source_order": true,
+    "differences": {
+      "gt": 35,
+      "valid": 0,
+      "category": 35,
+      "ground": 0,
+      "gt_on_scored_points": 25,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 25,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966108959891000",
+    "timestamp1": "315966109060083000",
+    "points": 33283,
+    "source_order": true,
+    "differences": {
+      "gt": 84,
+      "valid": 0,
+      "category": 84,
+      "ground": 0,
+      "gt_on_scored_points": 68,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 68,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966109460205000",
+    "timestamp1": "315966109559738000",
+    "points": 34725,
+    "source_order": true,
+    "differences": {
+      "gt": 162,
+      "valid": 0,
+      "category": 162,
+      "ground": 0,
+      "gt_on_scored_points": 139,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 139,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966109959860000",
+    "timestamp1": "315966110060052000",
+    "points": 33892,
+    "source_order": true,
+    "differences": {
+      "gt": 101,
+      "valid": 0,
+      "category": 101,
+      "ground": 0,
+      "gt_on_scored_points": 59,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 59,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966110460174000",
+    "timestamp1": "315966110559707000",
+    "points": 32740,
+    "source_order": true,
+    "differences": {
+      "gt": 87,
+      "valid": 0,
+      "category": 87,
+      "ground": 0,
+      "gt_on_scored_points": 56,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 56,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966110959829000",
+    "timestamp1": "315966111060021000",
+    "points": 32368,
+    "source_order": true,
+    "differences": {
+      "gt": 92,
+      "valid": 0,
+      "category": 92,
+      "ground": 0,
+      "gt_on_scored_points": 74,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 74,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966111460143000",
+    "timestamp1": "315966111559676000",
+    "points": 32803,
+    "source_order": true,
+    "differences": {
+      "gt": 99,
+      "valid": 0,
+      "category": 98,
+      "ground": 0,
+      "gt_on_scored_points": 69,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 69,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966111959798000",
+    "timestamp1": "315966112059990000",
+    "points": 33378,
+    "source_order": true,
+    "differences": {
+      "gt": 93,
+      "valid": 0,
+      "category": 93,
+      "ground": 0,
+      "gt_on_scored_points": 61,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 61,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966112460112000",
+    "timestamp1": "315966112559645000",
+    "points": 33095,
+    "source_order": true,
+    "differences": {
+      "gt": 248,
+      "valid": 0,
+      "category": 248,
+      "ground": 0,
+      "gt_on_scored_points": 217,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 217,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966112959767000",
+    "timestamp1": "315966113059959000",
+    "points": 32727,
+    "source_order": true,
+    "differences": {
+      "gt": 113,
+      "valid": 0,
+      "category": 113,
+      "ground": 0,
+      "gt_on_scored_points": 85,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 85,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966113460081000",
+    "timestamp1": "315966113560278000",
+    "points": 32129,
+    "source_order": true,
+    "differences": {
+      "gt": 103,
+      "valid": 0,
+      "category": 103,
+      "ground": 0,
+      "gt_on_scored_points": 55,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 55,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966113959736000",
+    "timestamp1": "315966114059928000",
+    "points": 32251,
+    "source_order": true,
+    "differences": {
+      "gt": 111,
+      "valid": 0,
+      "category": 111,
+      "ground": 0,
+      "gt_on_scored_points": 64,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 64,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966114460050000",
+    "timestamp1": "315966114560246000",
+    "points": 33481,
+    "source_order": true,
+    "differences": {
+      "gt": 397,
+      "valid": 0,
+      "category": 397,
+      "ground": 0,
+      "gt_on_scored_points": 355,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 355,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966114959705000",
+    "timestamp1": "315966115059897000",
+    "points": 33318,
+    "source_order": true,
+    "differences": {
+      "gt": 816,
+      "valid": 0,
+      "category": 816,
+      "ground": 0,
+      "gt_on_scored_points": 614,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 614,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966115460019000",
+    "timestamp1": "315966115560216000",
+    "points": 32967,
+    "source_order": true,
+    "differences": {
+      "gt": 261,
+      "valid": 0,
+      "category": 261,
+      "ground": 0,
+      "gt_on_scored_points": 221,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 221,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966115959674000",
+    "timestamp1": "315966116059866000",
+    "points": 32445,
+    "source_order": true,
+    "differences": {
+      "gt": 197,
+      "valid": 0,
+      "category": 197,
+      "ground": 0,
+      "gt_on_scored_points": 170,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 170,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966116459988000",
+    "timestamp1": "315966116560184000",
+    "points": 31272,
+    "source_order": true,
+    "differences": {
+      "gt": 143,
+      "valid": 0,
+      "category": 143,
+      "ground": 0,
+      "gt_on_scored_points": 118,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 118,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966116959643000",
+    "timestamp1": "315966117059835000",
+    "points": 30818,
+    "source_order": true,
+    "differences": {
+      "gt": 82,
+      "valid": 0,
+      "category": 79,
+      "ground": 0,
+      "gt_on_scored_points": 51,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 51,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966117459957000",
+    "timestamp1": "315966117560154000",
+    "points": 30587,
+    "source_order": true,
+    "differences": {
+      "gt": 122,
+      "valid": 0,
+      "category": 121,
+      "ground": 0,
+      "gt_on_scored_points": 84,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 84,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966117959612000",
+    "timestamp1": "315966118059804000",
+    "points": 30527,
+    "source_order": true,
+    "differences": {
+      "gt": 98,
+      "valid": 0,
+      "category": 93,
+      "ground": 0,
+      "gt_on_scored_points": 68,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 63,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966118459926000",
+    "timestamp1": "315966118560122000",
+    "points": 31854,
+    "source_order": true,
+    "differences": {
+      "gt": 113,
+      "valid": 0,
+      "category": 99,
+      "ground": 0,
+      "gt_on_scored_points": 81,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 67,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966118960244000",
+    "timestamp1": "315966119059773000",
+    "points": 34289,
+    "source_order": true,
+    "differences": {
+      "gt": 194,
+      "valid": 0,
+      "category": 186,
+      "ground": 0,
+      "gt_on_scored_points": 173,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 133,
+      "scoring_mask": 0
+    }
+  },
+  {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966119459895000",
+    "timestamp1": "315966119560092000",
+    "points": 36973,
+    "source_order": true,
+    "differences": {
+      "gt": 703,
+      "valid": 0,
+      "category": 507,
+      "ground": 0,
+      "gt_on_scored_points": 695,
+      "valid_on_scored_points": 0,
+      "category_on_scored_points": 499,
+      "scoring_mask": 0
+    }
+  }
+]

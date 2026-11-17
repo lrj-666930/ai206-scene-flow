@@ -1,0 +1,25 @@
+{
+  "checkpoint_url": "https://zenodo.org/records/13744999/files/seflow_best.ckpt",
+  "author_alternative": "https://huggingface.co/kin-zhang/OpenSceneFlow/resolve/main/seflow_best.ckpt",
+  "code_url": "https://github.com/KTH-RPL/OpenSceneFlow",
+  "source_archive_sha256": "4c9fd9fad65f87da9cd736d90bd020bececbb813f5ba083650bd60e657fdff36",
+  "checkpoint_sha256": "9040ff180e925a8b0215a08ec470b97c6197aa8ceddf0f65f56932506b5ea9aa",
+  "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+  "platform": "Linux-3.10.0-1160.el7.x86_64-x86_64-with-glibc2.17",
+  "gpu": "0, NVIDIA GeForce RTX 2080 Ti, 510.54, 11264 MiB\n1, NVIDIA GeForce RTX 2080 Ti, 510.54, 11264 MiB\n2, NVIDIA GeForce RTX 2080 Ti, 510.54, 11264 MiB\n3, NVIDIA GeForce RTX 2080 Ti, 510.54, 11264 MiB\n4, NVIDIA GeForce RTX 2080 Ti, 510.54, 11264 MiB\n5, NVIDIA GeForce RTX 2080 Ti, 510.54, 11264 MiB\n6, NVIDIA GeForce RTX 2080 Ti, 510.54, 11264 MiB\n7, NVIDIA GeForce RTX 2080 Ti, 510.54, 11264 MiB\n",
+  "selected_gpu": "5",
+  "argv": [
+    "audit_capture.py",
+    "checkpoint=/raid5/qiaozm/OpenSceneFlow-main/checkpoints/seflow_best.ckpt",
+    "dataset_path=/raid5/qiaozm/OpenSceneFlow-main/data/demo/preprocess_v2/sensor",
+    "data_mode=val",
+    "supervised_flag=False",
+    "wandb_mode=disabled"
+  ],
+  "scope": "same 31 demo validation pairs; capture hook preserves original metrics",
+  "recorded_github_tree_sha": "72d2672a5dc74023a63849204c76c4d223734ff4",
+  "checkpoint_epoch": 5,
+  "checkpoint_global_step": 14742,
+  "original_archive_git_blob_mismatches": [],
+  "matched_source_commits": []
+}

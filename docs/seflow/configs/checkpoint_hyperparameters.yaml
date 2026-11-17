@@ -1,0 +1,62 @@
+cfg:
+  model:
+    name: deflow
+    target:
+      _target_: src.models.DeFlow
+      decoder_option: gru
+      num_iters: 2
+      voxel_size:
+      - 0.2
+      - 0.2
+      - 6
+      point_cloud_range:
+      - -51.2
+      - -51.2
+      - -2.8
+      - 51.2
+      - 51.2
+      - 3.2
+      grid_feature_size:
+      - 512
+      - 512
+      - 1
+    val_monitor: val/Dynamic/Mean
+  slurm_id: 11536900
+  wandb_mode: online
+  wandb_project_name: seflow
+  train_data: /scratch/local/av2/sensor/train
+  val_data: /scratch/local/av2/sensor/val
+  output: seflow-11536900
+  checkpoint: null
+  pretrained_weights: null
+  eval_only: false
+  num_workers: 16
+  gpus: 4
+  sync_bn: true
+  batch_size: 16
+  epochs: 15
+  gradient_clip_val: 5.0
+  lr: 0.0002
+  loss_fn: seflowLoss
+  add_seloss:
+    chamfer_dis: 1.0
+    static_flow_loss: 1.0
+    dynamic_chamfer_dis: 1.0
+    cluster_based_pc0pc1: 1.0
+  seed: 42069
+  log_every: 10
+  val_every: 3
+  save_top_model: 5
+  voxel_size:
+  - 0.2
+  - 0.2
+  - 6
+  point_cloud_range:
+  - -51.2
+  - -51.2
+  - -2.8
+  - 51.2
+  - 51.2
+  - 3.2
+  num_frames: 2
+eval: false

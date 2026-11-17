@@ -1,0 +1,119 @@
+{
+  "SeFlow": {
+    "point_weighted_epe_m": 0.03510244902503344,
+    "points": 1033405,
+    "three_way": {
+      "EPE_FD": 0.1527331239936892,
+      "EPE_BS": 0.008401418869183035,
+      "EPE_FS": 0.05531814522011209,
+      "IoU": 0.9381936971292866,
+      "Three-way": 0.07215089602766143
+    },
+    "bnepe": {
+      "BACKGROUND": {
+        "Static": 0.008382331013631466,
+        "Dynamic": null
+      },
+      "CAR": {
+        "Static": 0.039192461863370935,
+        "Dynamic": 0.22198305177939165
+      },
+      "OTHER_VEHICLES": {
+        "Static": null,
+        "Dynamic": 0.2542606890927426
+      },
+      "PEDESTRIAN": {
+        "Static": null,
+        "Dynamic": 0.4547036475362418
+      },
+      "WHEELED_VRU": {
+        "Static": null,
+        "Dynamic": null
+      },
+      "Mean": {
+        "Static": 0.0237873964385012,
+        "Dynamic": 0.31031579613612537
+      }
+    },
+    "success": 31,
+    "failed": 0
+  },
+  "FastNSF": {
+    "point_weighted_epe_m": 0.09249467430581997,
+    "points": 1033405,
+    "three_way": {
+      "EPE_FD": 0.520590710397919,
+      "EPE_BS": 0.013368007874683093,
+      "EPE_FS": 0.05787651900860772,
+      "IoU": 0.7619530784749323,
+      "Three-way": 0.19727841242706992
+    },
+    "bnepe": {
+      "BACKGROUND": {
+        "Static": 0.013245493927109315,
+        "Dynamic": null
+      },
+      "CAR": {
+        "Static": 0.0475416740612786,
+        "Dynamic": 0.632225360243893
+      },
+      "OTHER_VEHICLES": {
+        "Static": null,
+        "Dynamic": 0.34749487332093437
+      },
+      "PEDESTRIAN": {
+        "Static": null,
+        "Dynamic": 0.9895576041249352
+      },
+      "WHEELED_VRU": {
+        "Static": null,
+        "Dynamic": null
+      },
+      "Mean": {
+        "Static": 0.030393583994193958,
+        "Dynamic": 0.6564259458965875
+      }
+    },
+    "success": 31,
+    "failed": 0
+  },
+  "SeFlow_common_GT": {
+    "point_weighted_epe_m": 0.03082979683106632,
+    "points": 1033405,
+    "three_way": {
+      "EPE_FD": 0.15277927688568807,
+      "EPE_BS": 0.002206892193762603,
+      "EPE_FS": 0.05551397172389702,
+      "IoU": 0.9555123975722531,
+      "Three-way": 0.0701667136011159
+    },
+    "bnepe": {
+      "BACKGROUND": {
+        "Static": 0.0021670721589488557,
+        "Dynamic": null
+      },
+      "CAR": {
+        "Static": 0.03928218420885029,
+        "Dynamic": 0.22092936091375892
+      },
+      "OTHER_VEHICLES": {
+        "Static": null,
+        "Dynamic": 0.25430114588885916
+      },
+      "PEDESTRIAN": {
+        "Static": null,
+        "Dynamic": 0.45529287789619305
+      },
+      "WHEELED_VRU": {
+        "Static": null,
+        "Dynamic": null
+      },
+      "Mean": {
+        "Static": 0.02072462818389957,
+        "Dynamic": 0.3101744615662704
+      }
+    },
+    "success": 31,
+    "failed": 0
+  }
+}
