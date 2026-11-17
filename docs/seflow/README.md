@@ -32,7 +32,7 @@ SeFlow 使用共享 RTX 2080 Ti、驱动 510.54，排除前 5 对预热后去地
 
 ## B1 材料获取与复算
 
-[私有证据 Release](https://github.com/lrj-666930/ai206-scene-flow/releases/tag/seflow-evidence-20261117) 提供 31 份 NPZ（内嵌对应真值、点坐标和 mask）、源码、原始日志和图。ZIP SHA-256 为 69fc084725ac9235871e95f469e14ae96d793272b2d07f55fd9d983b57c6ce0d。队友已有仓库权限，外部助教仍需负责人授权私有仓库访问。
+原始证据 ZIP 已在本地准备，私有 Release 上传等待用户确认，当前尚无可下载附件。计划交付内容为 31 份 NPZ（内嵌对应真值、点坐标和 mask）、源码、原始日志和图。ZIP SHA-256 为 69fc084725ac9235871e95f469e14ae96d793272b2d07f55fd9d983b57c6ce0d。队友已有仓库权限，外部助教仍需负责人授权私有仓库访问。
 
 本地归档 D:\3D\seflow-results\archive-20261117 的 80 个文件与来源全部验 SHA-256。独立 CPU 环境 D:\3D\seflow-results\audit-env，锁定依赖见 configs/audit-environment.txt。AutoDL 连接拒绝，本轮上传 0 文件，CPU 已完成复算。
 
@@ -59,3 +59,5 @@ $SOURCE='D:\3D\seflow-results\audit-20261117\actual'
 复用 OpenSceneFlow 模型、加载器和官方 AV2 评价移植，BSD-3-Clause 许可证见 LICENSE.OpenSceneFlow。队友完成 SeFlow 环境修复、运行、捕获、图和分析；负责人完成 FastNSF 基线。本轮新增归档、版本比对、CPU 复算、统一真值复评和材料整合。
 
 待补权重实际训练帧清单、独立权重摘要、预处理差异原因、统一真值重画图、相同测试范围的论文/仓库数字对照、正式留出评价。当前按单场景基线记录，Part E 仍需明确问题、控制变量和解释深度。
+
+额外范围限制：预测 NPZ 保存评价入口的源点与自带真值，没有保存模型实际读取的目标点云。目标帧身份来自捕获清单与当时的加载器配置，无法仅凭 NPZ 独立逐点核对目标点云。统一真值表为现有预测的复评，不替代统一输入后重新推理的实验。
