@@ -32,7 +32,7 @@ SeFlow 使用共享 RTX 2080 Ti、驱动 510.54，排除前 5 对预热后去地
 
 ## B1 材料获取与复算
 
-原始证据 ZIP 已在本地准备，私有 Release 上传等待用户确认，当前尚无可下载附件。计划交付内容为 31 份 NPZ（内嵌对应真值、点坐标和 mask）、源码、原始日志和图。ZIP SHA-256 为 69fc084725ac9235871e95f469e14ae96d793272b2d07f55fd9d983b57c6ce0d。队友已有仓库权限，外部助教仍需负责人授权私有仓库访问。
+[私有证据 Release](https://github.com/lrj-666930/ai206-scene-flow/releases/tag/seflow-evidence-20261117) 已上传并校验 SHA-256，提供 31 份 NPZ（内嵌对应真值、点坐标和 mask）、源码、原始日志和图。ZIP SHA-256 为 69fc084725ac9235871e95f469e14ae96d793272b2d07f55fd9d983b57c6ce0d。队友已有仓库权限，外部助教仍需负责人授权私有仓库访问。
 
 本地归档 D:\3D\seflow-results\archive-20261117 的 80 个文件与来源全部验 SHA-256。独立 CPU 环境 D:\3D\seflow-results\audit-env，锁定依赖见 configs/audit-environment.txt。AutoDL 连接拒绝，本轮上传 0 文件，CPU 已完成复算。
 
