@@ -1,0 +1,37 @@
+model:
+  name: deflow
+  target:
+    _target_: src.models.DeFlow
+    decoder_option: gru
+    num_iters: 2
+    voxel_size:
+    - 0.2
+    - 0.2
+    - 6
+    point_cloud_range:
+    - -51.2
+    - -51.2
+    - -2.8
+    - 51.2
+    - 51.2
+    - 3.2
+    grid_feature_size:
+    - 512
+    - 512
+    - 1
+  val_monitor: val/Dynamic/Mean
+dataset_path: /raid5/qiaozm/OpenSceneFlow-main/data/demo/preprocess_v2/sensor
+checkpoint: /raid5/qiaozm/OpenSceneFlow-main/checkpoints/seflow_best.ckpt
+data_mode: val
+save_res: false
+leaderboard_version: 1
+supervised_flag: false
+timer_sync: false
+save_res_path: null
+num_frames: 2
+slurm_id: 0
+output: seflow-11536900-e5-val-v1
+gpus: 1
+seed: 42069
+eval_only: true
+wandb_mode: disabled

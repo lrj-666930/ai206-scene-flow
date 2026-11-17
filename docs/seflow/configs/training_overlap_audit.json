@@ -1,0 +1,10 @@
+{
+  "validation_scenes": [
+    "25e5c600-36fe-3245-9cc0-40ef91620c22"
+  ],
+  "demo_train_scenes": [
+    "8de6abb6-6589-3da7-8e21-6ecc80004a36"
+  ],
+  "demo_scene_overlap": [],
+  "conclusion": "Demo train/val scene membership can be checked. The actual pretrained-weight training-frame manifest is not supplied; absence from training cannot be independently proven from this demo/checkpoint alone."
+}

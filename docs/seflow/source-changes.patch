@@ -1,0 +1,20 @@
+--- a/eval.py
++++ b/eval.py
+@@ -45,7 +45,7 @@
+         print(f"Checkpoint {cfg.checkpoint} does not exist. Need checkpoints for evaluation.")
+         sys.exit(1)
+         
+-    torch_load_ckpt = torch.load(cfg.checkpoint)
++    torch_load_ckpt = torch.load(cfg.checkpoint, map_location="cpu")
+     checkpoint_params = DictConfig(torch_load_ckpt["hyper_parameters"])
+     cfg.output = checkpoint_params.cfg.output + f"-e{torch_load_ckpt['epoch']}-{cfg.data_mode}-v{cfg.leaderboard_version}"
+     # replace output_dir ${old_output_dir} with ${output_dir}
+@@ -53,7 +53,7 @@
+     cfg.model.update(checkpoint_params.cfg.model)
+     cfg.num_frames = cfg.model.target.get('num_frames', checkpoint_params.cfg.get('num_frames', cfg.get('num_frames', 2)))
+     
+-    mymodel = ModelWrapper.load_from_checkpoint(cfg.checkpoint, cfg=cfg, eval=True)
++    mymodel = ModelWrapper.load_from_checkpoint(cfg.checkpoint, map_location="cpu", cfg=cfg, eval=True)
+     os.makedirs(output_dir, exist_ok=True)
+     sys.stdout = InlineTee(f"{output_dir}/output.log")
+     print(f"---LOG[eval]: Loaded model from {cfg.checkpoint}. The backbone network is {checkpoint_params.cfg.model.name}.")

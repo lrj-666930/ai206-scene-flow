@@ -1,0 +1,54 @@
+[
+  {
+    "case": 1,
+    "index": 29,
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966118960244000",
+    "timestamp1": "315966119059773000",
+    "n_points": 51892,
+    "n_metric": 34289,
+    "n_dynamic": 6754,
+    "mean_epe": 0.07722766697406769,
+    "dynamic_epe": 0.35736483335494995,
+    "roi_center_xy": [
+      -15.891166687011719,
+      -6.036949157714844
+    ],
+    "roi_dynamic_points": 1228,
+    "roi_dynamic_epe_m": 0.9446466565132141,
+    "roi_gt_motion_m": 1.3172101974487305,
+    "roi_pred_motion_m": 0.3886738121509552,
+    "motion_ratio": 0.2950734794139862,
+    "mean_direction_error_deg": 6.0900959968566895,
+    "range_m": 16.02086639404297,
+    "method_related_hypothesis": "Motion magnitude is underestimated. Static-flow regularization and nearest-neighbor self-supervision may favor a low-motion solution; this is a hypothesis, not a causal result.",
+    "overview": "failure_1_overview_sample_29.png",
+    "zoom": "failure_1_zoom_sample_29.png"
+  },
+  {
+    "case": 2,
+    "index": 9,
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966108959891000",
+    "timestamp1": "315966109060083000",
+    "n_points": 50519,
+    "n_metric": 33283,
+    "n_dynamic": 9593,
+    "mean_epe": 0.07652737945318222,
+    "dynamic_epe": 0.25499871373176575,
+    "roi_center_xy": [
+      -2.338167190551758,
+      -10.970890045166016
+    ],
+    "roi_dynamic_points": 5188,
+    "roi_dynamic_epe_m": 0.4226457178592682,
+    "roi_gt_motion_m": 0.5879509449005127,
+    "roi_pred_motion_m": 0.9941197037696838,
+    "motion_ratio": 1.6908208131790161,
+    "mean_direction_error_deg": 6.948611736297607,
+    "range_m": 11.401464462280273,
+    "method_related_hypothesis": "Motion magnitude is overestimated while directions remain broadly aligned. Ambiguous nearest-neighbor correspondences or cluster-level motion propagation may over-assign motion; this is a hypothesis, not a causal result.",
+    "overview": "failure_2_overview_sample_09.png",
+    "zoom": "failure_2_zoom_sample_09.png"
+  }
+]

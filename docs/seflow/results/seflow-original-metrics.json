@@ -1,0 +1,39 @@
+{
+  "point_weighted_epe_m": 0.03510244902503344,
+  "points": 1033405,
+  "three_way": {
+    "EPE_FD": 0.1527331239936892,
+    "EPE_BS": 0.008401418869183035,
+    "EPE_FS": 0.05531814522011209,
+    "IoU": 0.9381936971292866,
+    "Three-way": 0.07215089602766143
+  },
+  "bnepe": {
+    "BACKGROUND": {
+      "Static": 0.008382331013631466,
+      "Dynamic": null
+    },
+    "CAR": {
+      "Static": 0.039192461863370935,
+      "Dynamic": 0.22198305177939165
+    },
+    "OTHER_VEHICLES": {
+      "Static": null,
+      "Dynamic": 0.2542606890927426
+    },
+    "PEDESTRIAN": {
+      "Static": null,
+      "Dynamic": 0.4547036475362418
+    },
+    "WHEELED_VRU": {
+      "Static": null,
+      "Dynamic": null
+    },
+    "Mean": {
+      "Static": 0.0237873964385012,
+      "Dynamic": 0.31031579613612537
+    }
+  },
+  "success": 31,
+  "failed": 0
+}

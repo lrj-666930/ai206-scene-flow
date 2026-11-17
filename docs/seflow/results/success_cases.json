@@ -1,0 +1,40 @@
+[
+  {
+    "index": "24",
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966116459988000",
+    "timestamp1": "315966116560184000",
+    "n_points": "49665",
+    "n_metric": "31272",
+    "n_dynamic": "3017",
+    "mean_epe": "0.010110035538673401",
+    "dynamic_epe": "0.06759907305240631",
+    "zoom_center_xy_m": [
+      1.75,
+      -5.25
+    ],
+    "selection": "Two lowest frame dynamic EPEs; zoom centered on most populated 3.5 m dynamic grid cell.",
+    "overview": "success_1_overview_sample_24.png",
+    "zoom_dynamic_epe_m": 0.03792992979288101,
+    "zoom": "success_1_zoom_sample_24.png"
+  },
+  {
+    "index": "11",
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966109959860000",
+    "timestamp1": "315966110060052000",
+    "n_points": "51079",
+    "n_metric": "33892",
+    "n_dynamic": "7210",
+    "mean_epe": "0.018960237503051758",
+    "dynamic_epe": "0.08002396672964096",
+    "zoom_center_xy_m": [
+      1.75,
+      -12.25
+    ],
+    "selection": "Two lowest frame dynamic EPEs; zoom centered on most populated 3.5 m dynamic grid cell.",
+    "overview": "success_2_overview_sample_11.png",
+    "zoom_dynamic_epe_m": 0.061225030571222305,
+    "zoom": "success_2_zoom_sample_11.png"
+  }
+]
