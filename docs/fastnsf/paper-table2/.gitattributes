@@ -1,0 +1,8 @@
+*.sh text eol=lf
+*.patch text eol=lf -whitespace
+*.log -text -whitespace
+*.csv -text whitespace=cr-at-eol
+summary.json -text
+fastnsf-table2-archive-audit.json -text whitespace=cr-at-eol
+command.sh -whitespace
+cuda-check.txt -whitespace

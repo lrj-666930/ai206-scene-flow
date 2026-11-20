@@ -1,0 +1,4 @@
+3.8.10 (default, Jun  4 2021, 15:09:15) 
+[GCC 7.5.0] /root/autodl-tmp/ai206-fastnsf-iccv2023/env-copy 2.0.0+cu118 11.8
+[('FastGeodis', '1.0.4'), ('open3d', '0.18.0'), ('numpy', '1.24.2'), ('pandas', '2.0.3'), ('matplotlib', '3.7.1')]
+Tesla V100-PCIE-32GB FastGeodis CUDA PASS

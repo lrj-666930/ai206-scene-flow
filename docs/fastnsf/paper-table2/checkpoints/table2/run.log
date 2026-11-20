@@ -1,0 +1,795 @@
+2026-11-20 22:55:11,055 [INFO] - Namespace(act_fn='relu', batch_size=1, dataset='ArgoverseSceneFlowDataset', dataset_path='/root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse', device='cuda:0', early_min_delta=0.001, early_patience=10, earlystopping=True, exp_name='table2', grid_factor=10.0, hidden_units=128, init_weight=True, iters=5000, layer_size=8, lr=0.008, model='neural_prior', num_points=2048, seed=1234, time=True, use_all_points=True, visualize=False)
+2026-11-20 22:55:11,055 [INFO] - ---------------------------------------
+2026-11-20 22:55:11,055 [INFO] - exp_name: table2
+2026-11-20 22:55:11,055 [INFO] - num_points: 2048
+2026-11-20 22:55:11,055 [INFO] - batch_size: 1
+2026-11-20 22:55:11,055 [INFO] - iters: 5000
+2026-11-20 22:55:11,056 [INFO] - lr: 0.008
+2026-11-20 22:55:11,056 [INFO] - device: cuda:0
+2026-11-20 22:55:11,056 [INFO] - seed: 1234
+2026-11-20 22:55:11,056 [INFO] - dataset: ArgoverseSceneFlowDataset
+2026-11-20 22:55:11,056 [INFO] - dataset_path: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse
+2026-11-20 22:55:11,056 [INFO] - visualize: False
+2026-11-20 22:55:11,056 [INFO] - time: True
+2026-11-20 22:55:11,056 [INFO] - use_all_points: True
+2026-11-20 22:55:11,056 [INFO] - early_patience: 10
+2026-11-20 22:55:11,056 [INFO] - early_min_delta: 0.001
+2026-11-20 22:55:11,056 [INFO] - init_weight: True
+2026-11-20 22:55:11,056 [INFO] - earlystopping: True
+2026-11-20 22:55:11,056 [INFO] - model: neural_prior
+2026-11-20 22:55:11,056 [INFO] - hidden_units: 128
+2026-11-20 22:55:11,056 [INFO] - layer_size: 8
+2026-11-20 22:55:11,056 [INFO] - act_fn: relu
+2026-11-20 22:55:11,056 [INFO] - grid_factor: 10.0
+2026-11-20 22:55:11,056 [INFO] - ---------------------------------------
+2026-11-20 22:55:11,365 [INFO] - # 0 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969629019741000_315969629119937000.npz...
+2026-11-20 22:55:11,825 [INFO] - [Ep 0] [Loss: 0.38350]  Metrics: flow 1 --> flow 2 [EPE: 1.039] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.379] [Outl.: 100.000%]
+2026-11-20 22:55:12,558 [INFO] - None
+2026-11-20 22:55:12,614 [INFO] - # 1 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969630020366000_315969630119899000.npz...
+2026-11-20 22:55:12,706 [INFO] - [Ep 0] [Loss: 0.37847]  Metrics: flow 1 --> flow 2 [EPE: 1.322] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.580] [Outl.: 100.000%]
+2026-11-20 22:55:13,443 [INFO] - None
+2026-11-20 22:55:13,460 [INFO] - # 2 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969631020192000_315969631119725000.npz...
+2026-11-20 22:55:13,548 [INFO] - [Ep 0] [Loss: 0.65556]  Metrics: flow 1 --> flow 2 [EPE: 1.352] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.568] [Outl.: 100.000%]
+2026-11-20 22:55:14,229 [INFO] - None
+2026-11-20 22:55:14,248 [INFO] - # 3 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969632020290000_315969632119823000.npz...
+2026-11-20 22:55:14,360 [INFO] - [Ep 0] [Loss: 0.62804]  Metrics: flow 1 --> flow 2 [EPE: 1.179] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.097] [Outl.: 100.000%]
+2026-11-20 22:55:15,221 [INFO] - [Ep 50] [Loss: 0.12673]  Metrics: flow 1 --> flow 2 [EPE: 0.075] [Acc strict: 84.663%] [Acc relax: 90.043%] [Angle error (rad): 0.033] [Outl.: 10.767%]
+2026-11-20 22:55:15,850 [INFO] - None
+2026-11-20 22:55:15,912 [INFO] - # 4 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969633020251000_315969633119784000.npz...
+2026-11-20 22:55:16,001 [INFO] - [Ep 0] [Loss: 0.82655]  Metrics: flow 1 --> flow 2 [EPE: 1.345] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.984] [Outl.: 100.000%]
+2026-11-20 22:55:16,804 [INFO] - [Ep 50] [Loss: 0.13690]  Metrics: flow 1 --> flow 2 [EPE: 0.108] [Acc strict: 34.440%] [Acc relax: 71.212%] [Angle error (rad): 0.078] [Outl.: 32.155%]
+2026-11-20 22:55:17,617 [INFO] - [Ep 100] [Loss: 0.12551]  Metrics: flow 1 --> flow 2 [EPE: 0.093] [Acc strict: 41.310%] [Acc relax: 72.719%] [Angle error (rad): 0.091] [Outl.: 28.498%]
+2026-11-20 22:55:17,625 [INFO] - None
+2026-11-20 22:55:17,640 [INFO] - # 5 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969634020213000_315969634120409000.npz...
+2026-11-20 22:55:17,747 [INFO] - [Ep 0] [Loss: 0.56995]  Metrics: flow 1 --> flow 2 [EPE: 1.144] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.493] [Outl.: 100.000%]
+2026-11-20 22:55:18,394 [INFO] - None
+2026-11-20 22:55:18,412 [INFO] - # 6 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969635020028000_315969635120224000.npz...
+2026-11-20 22:55:18,497 [INFO] - [Ep 0] [Loss: 0.49595]  Metrics: flow 1 --> flow 2 [EPE: 1.045] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.274] [Outl.: 100.000%]
+2026-11-20 22:55:19,403 [INFO] - [Ep 50] [Loss: 0.08091]  Metrics: flow 1 --> flow 2 [EPE: 0.035] [Acc strict: 94.076%] [Acc relax: 98.544%] [Angle error (rad): 0.029] [Outl.: 1.456%]
+2026-11-20 22:55:19,641 [INFO] - None
+2026-11-20 22:55:19,664 [INFO] - # 7 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969636020136000_315969636120332000.npz...
+2026-11-20 22:55:19,775 [INFO] - [Ep 0] [Loss: 0.51078]  Metrics: flow 1 --> flow 2 [EPE: 1.494] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.607] [Outl.: 100.000%]
+2026-11-20 22:55:20,634 [INFO] - [Ep 50] [Loss: 0.09921]  Metrics: flow 1 --> flow 2 [EPE: 0.061] [Acc strict: 64.654%] [Acc relax: 97.712%] [Angle error (rad): 0.043] [Outl.: 2.288%]
+2026-11-20 22:55:20,750 [INFO] - None
+2026-11-20 22:55:20,771 [INFO] - # 8 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969637020098000_315969637120294000.npz...
+2026-11-20 22:55:20,848 [INFO] - [Ep 0] [Loss: 0.41044]  Metrics: flow 1 --> flow 2 [EPE: 1.150] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.735] [Outl.: 100.000%]
+2026-11-20 22:55:21,797 [INFO] - [Ep 50] [Loss: 0.08104]  Metrics: flow 1 --> flow 2 [EPE: 0.049] [Acc strict: 92.904%] [Acc relax: 97.126%] [Angle error (rad): 0.027] [Outl.: 2.874%]
+2026-11-20 22:55:23,900 [INFO] - None
+2026-11-20 22:55:23,921 [INFO] - # 9 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969638020059000_315969638120256000.npz...
+2026-11-20 22:55:23,979 [INFO] - [Ep 0] [Loss: 0.34380]  Metrics: flow 1 --> flow 2 [EPE: 1.181] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.762] [Outl.: 100.000%]
+2026-11-20 22:55:24,939 [INFO] - [Ep 50] [Loss: 0.07268]  Metrics: flow 1 --> flow 2 [EPE: 0.074] [Acc strict: 78.867%] [Acc relax: 92.422%] [Angle error (rad): 0.032] [Outl.: 7.643%]
+2026-11-20 22:55:25,720 [INFO] - None
+2026-11-20 22:55:25,742 [INFO] - # 10 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969639019864000_315969639120060000.npz...
+2026-11-20 22:55:25,800 [INFO] - [Ep 0] [Loss: 0.23960]  Metrics: flow 1 --> flow 2 [EPE: 1.089] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.709] [Outl.: 100.000%]
+2026-11-20 22:55:26,656 [INFO] - None
+2026-11-20 22:55:26,677 [INFO] - # 11 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969640020646000_315969640120179000.npz...
+2026-11-20 22:55:26,731 [INFO] - [Ep 0] [Loss: 0.18960]  Metrics: flow 1 --> flow 2 [EPE: 0.872] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.857] [Outl.: 100.000%]
+2026-11-20 22:55:27,649 [INFO] - None
+2026-11-20 22:55:27,668 [INFO] - # 12 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969641019944000_315969641120140000.npz...
+2026-11-20 22:55:27,736 [INFO] - [Ep 0] [Loss: 0.40907]  Metrics: flow 1 --> flow 2 [EPE: 1.019] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.332] [Outl.: 100.000%]
+2026-11-20 22:55:28,652 [INFO] - None
+2026-11-20 22:55:28,674 [INFO] - # 13 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969642019905000_315969642120102000.npz...
+2026-11-20 22:55:28,729 [INFO] - [Ep 0] [Loss: 0.27118]  Metrics: flow 1 --> flow 2 [EPE: 1.111] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.836] [Outl.: 100.000%]
+2026-11-20 22:55:29,354 [INFO] - None
+2026-11-20 22:55:29,376 [INFO] - # 14 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969643019692000_315969643119888000.npz...
+2026-11-20 22:55:29,474 [INFO] - [Ep 0] [Loss: 0.33205]  Metrics: flow 1 --> flow 2 [EPE: 1.574] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.139] [Outl.: 100.000%]
+2026-11-20 22:55:30,518 [INFO] - [Ep 50] [Loss: 0.06844]  Metrics: flow 1 --> flow 2 [EPE: 0.082] [Acc strict: 57.314%] [Acc relax: 85.030%] [Angle error (rad): 0.047] [Outl.: 14.970%]
+2026-11-20 22:55:30,603 [INFO] - None
+2026-11-20 22:55:30,625 [INFO] - # 15 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969644020493000_315969644120026000.npz...
+2026-11-20 22:55:30,688 [INFO] - [Ep 0] [Loss: 0.46066]  Metrics: flow 1 --> flow 2 [EPE: 1.216] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.314] [Outl.: 100.000%]
+2026-11-20 22:55:31,534 [INFO] - [Ep 50] [Loss: 0.07853]  Metrics: flow 1 --> flow 2 [EPE: 0.067] [Acc strict: 91.444%] [Acc relax: 95.058%] [Angle error (rad): 0.016] [Outl.: 4.942%]
+2026-11-20 22:55:31,543 [INFO] - None
+2026-11-20 22:55:31,566 [INFO] - # 16 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969645019791000_315969645119987000.npz...
+2026-11-20 22:55:31,625 [INFO] - [Ep 0] [Loss: 0.33062]  Metrics: flow 1 --> flow 2 [EPE: 1.032] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.992] [Outl.: 100.000%]
+2026-11-20 22:55:32,629 [INFO] - [Ep 50] [Loss: 0.08068]  Metrics: flow 1 --> flow 2 [EPE: 0.066] [Acc strict: 86.014%] [Acc relax: 93.348%] [Angle error (rad): 0.026] [Outl.: 6.652%]
+2026-11-20 22:55:33,441 [INFO] - None
+2026-11-20 22:55:33,460 [INFO] - # 17 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969646020415000_315969646119948000.npz...
+2026-11-20 22:55:33,547 [INFO] - [Ep 0] [Loss: 0.31446]  Metrics: flow 1 --> flow 2 [EPE: 0.756] [Acc strict: 0.000%] [Acc relax: 0.035%] [Angle error (rad): 0.332] [Outl.: 100.000%]
+2026-11-20 22:55:34,563 [INFO] - [Ep 50] [Loss: 0.08651]  Metrics: flow 1 --> flow 2 [EPE: 0.364] [Acc strict: 28.978%] [Acc relax: 65.808%] [Angle error (rad): 0.106] [Outl.: 42.893%]
+2026-11-20 22:55:34,817 [INFO] - None
+2026-11-20 22:55:34,839 [INFO] - # 18 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969647019534000_315969647119731000.npz...
+2026-11-20 22:55:34,935 [INFO] - [Ep 0] [Loss: 0.28796]  Metrics: flow 1 --> flow 2 [EPE: 0.609] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.135] [Outl.: 100.000%]
+2026-11-20 22:55:35,843 [INFO] - None
+2026-11-20 22:55:35,873 [INFO] - # 19 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969648020339000_315969648120536000.npz...
+2026-11-20 22:55:35,957 [INFO] - [Ep 0] [Loss: 0.32922]  Metrics: flow 1 --> flow 2 [EPE: 0.791] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.687] [Outl.: 100.000%]
+2026-11-20 22:55:36,943 [INFO] - [Ep 50] [Loss: 0.07796]  Metrics: flow 1 --> flow 2 [EPE: 0.073] [Acc strict: 77.052%] [Acc relax: 88.660%] [Angle error (rad): 0.061] [Outl.: 15.843%]
+2026-11-20 22:55:37,724 [INFO] - None
+2026-11-20 22:55:37,756 [INFO] - # 20 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969649019637000_315969649119834000.npz...
+2026-11-20 22:55:37,855 [INFO] - [Ep 0] [Loss: 0.29003]  Metrics: flow 1 --> flow 2 [EPE: 0.782] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.301] [Outl.: 100.000%]
+2026-11-20 22:55:38,827 [INFO] - [Ep 50] [Loss: 0.07890]  Metrics: flow 1 --> flow 2 [EPE: 0.078] [Acc strict: 44.126%] [Acc relax: 78.064%] [Angle error (rad): 0.091] [Outl.: 30.091%]
+2026-11-20 22:55:38,837 [INFO] - None
+2026-11-20 22:55:38,861 [INFO] - # 21 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969650020263000_315969650119796000.npz...
+2026-11-20 22:55:38,937 [INFO] - [Ep 0] [Loss: 0.23921]  Metrics: flow 1 --> flow 2 [EPE: 1.022] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.363] [Outl.: 100.000%]
+2026-11-20 22:55:39,720 [INFO] - None
+2026-11-20 22:55:39,745 [INFO] - # 22 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969651020033000_315969651120229000.npz...
+2026-11-20 22:55:39,801 [INFO] - [Ep 0] [Loss: 0.19265]  Metrics: flow 1 --> flow 2 [EPE: 0.860] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.755] [Outl.: 100.000%]
+2026-11-20 22:55:40,482 [INFO] - None
+2026-11-20 22:55:40,518 [INFO] - # 23 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969652020186000_315969652120382000.npz...
+2026-11-20 22:55:40,602 [INFO] - [Ep 0] [Loss: 0.16886]  Metrics: flow 1 --> flow 2 [EPE: 0.943] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.660] [Outl.: 100.000%]
+2026-11-20 22:55:41,415 [INFO] - None
+2026-11-20 22:55:41,442 [INFO] - # 24 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969653020147000_315969653120344000.npz...
+2026-11-20 22:55:41,502 [INFO] - [Ep 0] [Loss: 0.30977]  Metrics: flow 1 --> flow 2 [EPE: 1.168] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.073] [Outl.: 100.000%]
+2026-11-20 22:55:42,357 [INFO] - [Ep 50] [Loss: 0.07894]  Metrics: flow 1 --> flow 2 [EPE: 0.104] [Acc strict: 58.896%] [Acc relax: 73.940%] [Angle error (rad): 0.033] [Outl.: 26.060%]
+2026-11-20 22:55:43,222 [INFO] - [Ep 100] [Loss: 0.06838]  Metrics: flow 1 --> flow 2 [EPE: 0.149] [Acc strict: 40.586%] [Acc relax: 54.593%] [Angle error (rad): 0.047] [Outl.: 45.429%]
+2026-11-20 22:55:43,434 [INFO] - None
+2026-11-20 22:55:43,464 [INFO] - # 25 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969654020109000_315969654120305000.npz...
+2026-11-20 22:55:43,526 [INFO] - [Ep 0] [Loss: 0.30718]  Metrics: flow 1 --> flow 2 [EPE: 1.299] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.870] [Outl.: 100.000%]
+2026-11-20 22:55:44,414 [INFO] - None
+2026-11-20 22:55:44,439 [INFO] - # 26 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969655019866000_315969655120063000.npz...
+2026-11-20 22:55:44,503 [INFO] - [Ep 0] [Loss: 0.38661]  Metrics: flow 1 --> flow 2 [EPE: 1.235] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.307] [Outl.: 100.000%]
+2026-11-20 22:55:45,365 [INFO] - None
+2026-11-20 22:55:45,390 [INFO] - # 27 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969656020032000_315969656120229000.npz...
+2026-11-20 22:55:45,439 [INFO] - [Ep 0] [Loss: 0.23970]  Metrics: flow 1 --> flow 2 [EPE: 1.085] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.141] [Outl.: 100.000%]
+2026-11-20 22:55:46,254 [INFO] - None
+2026-11-20 22:55:46,281 [INFO] - # 28 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969657019994000_315969657120190000.npz...
+2026-11-20 22:55:46,329 [INFO] - [Ep 0] [Loss: 0.21911]  Metrics: flow 1 --> flow 2 [EPE: 1.047] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.776] [Outl.: 100.000%]
+2026-11-20 22:55:47,060 [INFO] - None
+2026-11-20 22:55:47,085 [INFO] - # 29 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/00c561b9-2057-358d-82c6-5b06d76cebcf/315969658019955000_315969658120152000.npz...
+2026-11-20 22:55:47,139 [INFO] - [Ep 0] [Loss: 0.27190]  Metrics: flow 1 --> flow 2 [EPE: 1.006] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.045] [Outl.: 100.000%]
+2026-11-20 22:55:47,722 [INFO] - None
+2026-11-20 22:55:47,745 [INFO] - # 30 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/033669d3-3d6b-3d3d-bd93-7985d86653ea/315968231619932000_315968231720129000.npz...
+2026-11-20 22:55:47,815 [INFO] - [Ep 0] [Loss: 0.14656]  Metrics: flow 1 --> flow 2 [EPE: 0.446] [Acc strict: 0.000%] [Acc relax: 0.579%] [Angle error (rad): 0.979] [Outl.: 100.000%]
+2026-11-20 22:55:48,915 [INFO] - [Ep 50] [Loss: 0.05444]  Metrics: flow 1 --> flow 2 [EPE: 0.031] [Acc strict: 90.618%] [Acc relax: 98.045%] [Angle error (rad): 0.045] [Outl.: 9.449%]
+2026-11-20 22:55:49,023 [INFO] - None
+2026-11-20 22:55:49,045 [INFO] - # 31 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/033669d3-3d6b-3d3d-bd93-7985d86653ea/315968232620585000_315968232720782000.npz...
+2026-11-20 22:55:49,124 [INFO] - [Ep 0] [Loss: 0.33679]  Metrics: flow 1 --> flow 2 [EPE: 0.643] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.016] [Outl.: 100.000%]
+2026-11-20 22:55:50,047 [INFO] - [Ep 50] [Loss: 0.07449]  Metrics: flow 1 --> flow 2 [EPE: 0.043] [Acc strict: 83.854%] [Acc relax: 95.905%] [Angle error (rad): 0.065] [Outl.: 8.555%]
+2026-11-20 22:55:50,421 [INFO] - None
+2026-11-20 22:55:50,441 [INFO] - # 32 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/033669d3-3d6b-3d3d-bd93-7985d86653ea/315968233619890000_315968233720087000.npz...
+2026-11-20 22:55:50,505 [INFO] - [Ep 0] [Loss: 0.61763]  Metrics: flow 1 --> flow 2 [EPE: 0.995] [Acc strict: 0.224%] [Acc relax: 6.947%] [Angle error (rad): 1.299] [Outl.: 100.000%]
+2026-11-20 22:55:51,347 [INFO] - None
+2026-11-20 22:55:51,365 [INFO] - # 33 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/033669d3-3d6b-3d3d-bd93-7985d86653ea/315968234620085000_315968234720282000.npz...
+2026-11-20 22:55:51,449 [INFO] - [Ep 0] [Loss: 0.78822]  Metrics: flow 1 --> flow 2 [EPE: 1.228] [Acc strict: 4.871%] [Acc relax: 9.001%] [Angle error (rad): 1.589] [Outl.: 100.000%]
+2026-11-20 22:55:52,721 [INFO] - [Ep 50] [Loss: 0.10044]  Metrics: flow 1 --> flow 2 [EPE: 0.123] [Acc strict: 33.214%] [Acc relax: 68.690%] [Angle error (rad): 0.305] [Outl.: 48.469%]
+2026-11-20 22:55:53,133 [INFO] - None
+2026-11-20 22:55:53,154 [INFO] - # 34 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/033669d3-3d6b-3d3d-bd93-7985d86653ea/315968235619129000_315968235719325000.npz...
+2026-11-20 22:55:53,224 [INFO] - [Ep 0] [Loss: 0.58916]  Metrics: flow 1 --> flow 2 [EPE: 1.078] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.082] [Outl.: 100.000%]
+2026-11-20 22:55:58,515 [INFO] - [Ep 50] [Loss: 0.07437]  Metrics: flow 1 --> flow 2 [EPE: 0.077] [Acc strict: 57.221%] [Acc relax: 72.334%] [Angle error (rad): 0.081] [Outl.: 39.978%]
+2026-11-20 22:55:58,949 [INFO] - None
+2026-11-20 22:55:58,972 [INFO] - # 35 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/033669d3-3d6b-3d3d-bd93-7985d86653ea/315968236620459000_315968236720656000.npz...
+2026-11-20 22:55:59,036 [INFO] - [Ep 0] [Loss: 0.23295]  Metrics: flow 1 --> flow 2 [EPE: 0.576] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.158] [Outl.: 100.000%]
+2026-11-20 22:55:59,819 [INFO] - None
+2026-11-20 22:55:59,839 [INFO] - # 36 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/033669d3-3d6b-3d3d-bd93-7985d86653ea/315968242620467000_315968242720663000.npz...
+2026-11-20 22:55:59,897 [INFO] - [Ep 0] [Loss: 0.30920]  Metrics: flow 1 --> flow 2 [EPE: 0.962] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.981] [Outl.: 100.000%]
+2026-11-20 22:56:00,548 [INFO] - None
+2026-11-20 22:56:00,567 [INFO] - # 37 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/1d676737-4110-3f7e-bec0-0c90f74c248f/315984809019661000_315984809119857000.npz...
+2026-11-20 22:56:00,618 [INFO] - [Ep 0] [Loss: 0.45759]  Metrics: flow 1 --> flow 2 [EPE: 1.064] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.656] [Outl.: 100.000%]
+2026-11-20 22:56:01,350 [INFO] - None
+2026-11-20 22:56:01,368 [INFO] - # 38 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/1d676737-4110-3f7e-bec0-0c90f74c248f/315984812020253000_315984812120450000.npz...
+2026-11-20 22:56:01,446 [INFO] - [Ep 0] [Loss: 0.27405]  Metrics: flow 1 --> flow 2 [EPE: 0.539] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.794] [Outl.: 100.000%]
+2026-11-20 22:56:01,942 [INFO] - None
+2026-11-20 22:56:01,964 [INFO] - # 39 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/1d676737-4110-3f7e-bec0-0c90f74c248f/315984818020111000_315984818120307000.npz...
+2026-11-20 22:56:02,014 [INFO] - [Ep 0] [Loss: 0.31531]  Metrics: flow 1 --> flow 2 [EPE: 0.822] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.537] [Outl.: 100.000%]
+2026-11-20 22:56:02,944 [INFO] - None
+2026-11-20 22:56:02,964 [INFO] - # 40 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/1d676737-4110-3f7e-bec0-0c90f74c248f/315984819019792000_315984819119325000.npz...
+2026-11-20 22:56:03,034 [INFO] - [Ep 0] [Loss: 0.36597]  Metrics: flow 1 --> flow 2 [EPE: 0.788] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.523] [Outl.: 100.000%]
+2026-11-20 22:56:07,523 [INFO] - None
+2026-11-20 22:56:07,545 [INFO] - # 41 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/1d676737-4110-3f7e-bec0-0c90f74c248f/315984820020063000_315984820120260000.npz...
+2026-11-20 22:56:07,916 [INFO] - [Ep 0] [Loss: 0.46254]  Metrics: flow 1 --> flow 2 [EPE: 0.970] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.510] [Outl.: 100.000%]
+2026-11-20 22:56:09,319 [INFO] - [Ep 50] [Loss: 0.08568]  Metrics: flow 1 --> flow 2 [EPE: 0.051] [Acc strict: 88.819%] [Acc relax: 91.291%] [Angle error (rad): 0.085] [Outl.: 8.730%]
+2026-11-20 22:56:10,832 [INFO] - [Ep 100] [Loss: 0.07704]  Metrics: flow 1 --> flow 2 [EPE: 0.045] [Acc strict: 85.746%] [Acc relax: 93.099%] [Angle error (rad): 0.089] [Outl.: 7.028%]
+2026-11-20 22:56:10,868 [INFO] - None
+2026-11-20 22:56:10,908 [INFO] - # 42 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/1d676737-4110-3f7e-bec0-0c90f74c248f/315984821020040000_315984821119572000.npz...
+2026-11-20 22:56:10,974 [INFO] - [Ep 0] [Loss: 0.54798]  Metrics: flow 1 --> flow 2 [EPE: 1.063] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.652] [Outl.: 100.000%]
+2026-11-20 22:56:11,867 [INFO] - [Ep 50] [Loss: 0.08805]  Metrics: flow 1 --> flow 2 [EPE: 0.062] [Acc strict: 79.390%] [Acc relax: 93.181%] [Angle error (rad): 0.056] [Outl.: 7.085%]
+2026-11-20 22:56:14,629 [INFO] - [Ep 100] [Loss: 0.07931]  Metrics: flow 1 --> flow 2 [EPE: 0.046] [Acc strict: 84.599%] [Acc relax: 93.228%] [Angle error (rad): 0.058] [Outl.: 6.925%]
+2026-11-20 22:56:14,703 [INFO] - None
+2026-11-20 22:56:14,722 [INFO] - # 43 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/1d676737-4110-3f7e-bec0-0c90f74c248f/315984822020016000_315984822120213000.npz...
+2026-11-20 22:56:14,809 [INFO] - [Ep 0] [Loss: 0.76247]  Metrics: flow 1 --> flow 2 [EPE: 1.370] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.550] [Outl.: 100.000%]
+2026-11-20 22:56:17,521 [INFO] - [Ep 50] [Loss: 0.09687]  Metrics: flow 1 --> flow 2 [EPE: 0.059] [Acc strict: 88.793%] [Acc relax: 91.971%] [Angle error (rad): 0.025] [Outl.: 8.029%]
+2026-11-20 22:56:17,560 [INFO] - None
+2026-11-20 22:56:17,608 [INFO] - # 44 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/1d676737-4110-3f7e-bec0-0c90f74c248f/315984823019715000_315984823119911000.npz...
+2026-11-20 22:56:17,717 [INFO] - [Ep 0] [Loss: 0.57636]  Metrics: flow 1 --> flow 2 [EPE: 0.973] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.921] [Outl.: 100.000%]
+2026-11-20 22:56:18,655 [INFO] - None
+2026-11-20 22:56:18,676 [INFO] - # 45 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/2d12da1d-5238-3870-bfbc-b281d5e8c1a1/315972353419968000_315972353520164000.npz...
+2026-11-20 22:56:18,764 [INFO] - [Ep 0] [Loss: 0.54539]  Metrics: flow 1 --> flow 2 [EPE: 0.927] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.585] [Outl.: 100.000%]
+2026-11-20 22:56:19,841 [INFO] - [Ep 50] [Loss: 0.07399]  Metrics: flow 1 --> flow 2 [EPE: 0.090] [Acc strict: 59.100%] [Acc relax: 75.890%] [Angle error (rad): 0.117] [Outl.: 44.641%]
+2026-11-20 22:56:20,519 [INFO] - None
+2026-11-20 22:56:20,541 [INFO] - # 46 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/2d12da1d-5238-3870-bfbc-b281d5e8c1a1/315972354419944000_315972354520140000.npz...
+2026-11-20 22:56:20,611 [INFO] - [Ep 0] [Loss: 0.63455]  Metrics: flow 1 --> flow 2 [EPE: 1.126] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.362] [Outl.: 100.000%]
+2026-11-20 22:56:21,455 [INFO] - [Ep 50] [Loss: 0.09461]  Metrics: flow 1 --> flow 2 [EPE: 0.110] [Acc strict: 30.304%] [Acc relax: 82.691%] [Angle error (rad): 0.089] [Outl.: 35.930%]
+2026-11-20 22:56:21,994 [INFO] - None
+2026-11-20 22:56:22,019 [INFO] - # 47 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/39556000-3955-3955-3955-039557148672/315974079319615000_315974079419812000.npz...
+2026-11-20 22:56:22,092 [INFO] - [Ep 0] [Loss: 0.22246]  Metrics: flow 1 --> flow 2 [EPE: 0.502] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.516] [Outl.: 100.000%]
+2026-11-20 22:56:22,548 [INFO] - None
+2026-11-20 22:56:22,566 [INFO] - # 48 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/64724064-6472-6472-6472-764725145600/315966844418603000_315966844518799000.npz...
+2026-11-20 22:56:22,637 [INFO] - [Ep 0] [Loss: 0.54110]  Metrics: flow 1 --> flow 2 [EPE: 0.981] [Acc strict: 0.000%] [Acc relax: 3.816%] [Angle error (rad): 1.426] [Outl.: 100.000%]
+2026-11-20 22:56:23,504 [INFO] - [Ep 50] [Loss: 0.10259]  Metrics: flow 1 --> flow 2 [EPE: 0.086] [Acc strict: 48.204%] [Acc relax: 87.597%] [Angle error (rad): 0.115] [Outl.: 40.218%]
+2026-11-20 22:56:25,232 [INFO] - None
+2026-11-20 22:56:25,252 [INFO] - # 49 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/64724064-6472-6472-6472-764725145600/315966845419908000_315966845520105000.npz...
+2026-11-20 22:56:25,325 [INFO] - [Ep 0] [Loss: 0.34962]  Metrics: flow 1 --> flow 2 [EPE: 0.645] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.034] [Outl.: 100.000%]
+2026-11-20 22:56:26,123 [INFO] - None
+2026-11-20 22:56:26,144 [INFO] - # 50 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/64724064-6472-6472-6472-764725145600/315966846419874000_315966846520071000.npz...
+2026-11-20 22:56:26,214 [INFO] - [Ep 0] [Loss: 0.50776]  Metrics: flow 1 --> flow 2 [EPE: 0.976] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.773] [Outl.: 100.000%]
+2026-11-20 22:56:28,195 [INFO] - [Ep 50] [Loss: 0.08351]  Metrics: flow 1 --> flow 2 [EPE: 0.051] [Acc strict: 79.346%] [Acc relax: 94.105%] [Angle error (rad): 0.082] [Outl.: 26.359%]
+2026-11-20 22:56:29,818 [INFO] - None
+2026-11-20 22:56:29,841 [INFO] - # 51 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/64724064-6472-6472-6472-764725145600/315966847418775000_315966847519635000.npz...
+2026-11-20 22:56:29,996 [INFO] - [Ep 0] [Loss: 0.34086]  Metrics: flow 1 --> flow 2 [EPE: 0.676] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.707] [Outl.: 100.000%]
+2026-11-20 22:56:30,832 [INFO] - [Ep 50] [Loss: 0.07848]  Metrics: flow 1 --> flow 2 [EPE: 0.037] [Acc strict: 87.393%] [Acc relax: 94.498%] [Angle error (rad): 0.050] [Outl.: 8.325%]
+2026-11-20 22:56:30,919 [INFO] - None
+2026-11-20 22:56:30,938 [INFO] - # 52 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/6db21fda-80cd-3f85-b4a7-0aadeb14724d/315974055819965000_315974055919498000.npz...
+2026-11-20 22:56:31,002 [INFO] - [Ep 0] [Loss: 0.37756]  Metrics: flow 1 --> flow 2 [EPE: 0.827] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.877] [Outl.: 100.000%]
+2026-11-20 22:56:31,828 [INFO] - None
+2026-11-20 22:56:31,847 [INFO] - # 53 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/6db21fda-80cd-3f85-b4a7-0aadeb14724d/315974056819752000_315974056919949000.npz...
+2026-11-20 22:56:31,916 [INFO] - [Ep 0] [Loss: 0.61965]  Metrics: flow 1 --> flow 2 [EPE: 1.241] [Acc strict: 0.000%] [Acc relax: 2.124%] [Angle error (rad): 1.954] [Outl.: 100.000%]
+2026-11-20 22:56:32,719 [INFO] - [Ep 50] [Loss: 0.09297]  Metrics: flow 1 --> flow 2 [EPE: 0.091] [Acc strict: 60.703%] [Acc relax: 90.247%] [Angle error (rad): 0.174] [Outl.: 33.489%]
+2026-11-20 22:56:33,004 [INFO] - None
+2026-11-20 22:56:33,024 [INFO] - # 54 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/6db21fda-80cd-3f85-b4a7-0aadeb14724d/315974057818561000_315974057918757000.npz...
+2026-11-20 22:56:33,093 [INFO] - [Ep 0] [Loss: 0.47656]  Metrics: flow 1 --> flow 2 [EPE: 0.842] [Acc strict: 0.000%] [Acc relax: 0.130%] [Angle error (rad): 1.630] [Outl.: 100.000%]
+2026-11-20 22:56:34,414 [INFO] - [Ep 50] [Loss: 0.09618]  Metrics: flow 1 --> flow 2 [EPE: 0.088] [Acc strict: 59.398%] [Acc relax: 82.042%] [Angle error (rad): 0.107] [Outl.: 25.869%]
+2026-11-20 22:56:34,623 [INFO] - None
+2026-11-20 22:56:34,645 [INFO] - # 55 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/6db21fda-80cd-3f85-b4a7-0aadeb14724d/315974058820513000_315974058920046000.npz...
+2026-11-20 22:56:34,708 [INFO] - [Ep 0] [Loss: 0.22583]  Metrics: flow 1 --> flow 2 [EPE: 0.572] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.304] [Outl.: 100.000%]
+2026-11-20 22:56:36,813 [INFO] - None
+2026-11-20 22:56:36,835 [INFO] - # 56 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/6db21fda-80cd-3f85-b4a7-0aadeb14724d/315974061819734000_315974061919267000.npz...
+2026-11-20 22:56:36,895 [INFO] - [Ep 0] [Loss: 0.29312]  Metrics: flow 1 --> flow 2 [EPE: 0.848] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.067] [Outl.: 100.000%]
+2026-11-20 22:56:37,457 [INFO] - None
+2026-11-20 22:56:37,477 [INFO] - # 57 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/6db21fda-80cd-3f85-b4a7-0aadeb14724d/315974062819695000_315974062919892000.npz...
+2026-11-20 22:56:37,544 [INFO] - [Ep 0] [Loss: 0.37374]  Metrics: flow 1 --> flow 2 [EPE: 0.957] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.225] [Outl.: 100.000%]
+2026-11-20 22:56:38,252 [INFO] - None
+2026-11-20 22:56:38,280 [INFO] - # 58 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/6db21fda-80cd-3f85-b4a7-0aadeb14724d/315974067820315000_315974067919848000.npz...
+2026-11-20 22:56:38,349 [INFO] - [Ep 0] [Loss: 0.31602]  Metrics: flow 1 --> flow 2 [EPE: 0.747] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.891] [Outl.: 100.000%]
+2026-11-20 22:56:38,770 [INFO] - None
+2026-11-20 22:56:38,798 [INFO] - # 59 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968385323560000_315968385423756000.npz...
+2026-11-20 22:56:38,858 [INFO] - [Ep 0] [Loss: 0.23873]  Metrics: flow 1 --> flow 2 [EPE: 0.526] [Acc strict: 0.000%] [Acc relax: 0.022%] [Angle error (rad): 1.876] [Outl.: 100.000%]
+2026-11-20 22:56:39,651 [INFO] - [Ep 50] [Loss: 0.06656]  Metrics: flow 1 --> flow 2 [EPE: 0.048] [Acc strict: 75.700%] [Acc relax: 85.349%] [Angle error (rad): 0.118] [Outl.: 28.568%]
+2026-11-20 22:56:41,428 [INFO] - None
+2026-11-20 22:56:41,447 [INFO] - # 60 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968386323894000_315968386423427000.npz...
+2026-11-20 22:56:41,511 [INFO] - [Ep 0] [Loss: 0.20591]  Metrics: flow 1 --> flow 2 [EPE: 0.354] [Acc strict: 0.000%] [Acc relax: 1.071%] [Angle error (rad): 0.595] [Outl.: 100.000%]
+2026-11-20 22:56:42,917 [INFO] - [Ep 50] [Loss: 0.06913]  Metrics: flow 1 --> flow 2 [EPE: 0.040] [Acc strict: 81.769%] [Acc relax: 90.721%] [Angle error (rad): 0.103] [Outl.: 24.071%]
+2026-11-20 22:56:43,862 [INFO] - None
+2026-11-20 22:56:43,910 [INFO] - # 61 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968387323198000_315968387423395000.npz...
+2026-11-20 22:56:43,979 [INFO] - [Ep 0] [Loss: 0.36973]  Metrics: flow 1 --> flow 2 [EPE: 0.635] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.797] [Outl.: 100.000%]
+2026-11-20 22:56:48,705 [INFO] - None
+2026-11-20 22:56:48,722 [INFO] - # 62 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968388323165000_315968388423361000.npz...
+2026-11-20 22:56:48,812 [INFO] - [Ep 0] [Loss: 0.58677]  Metrics: flow 1 --> flow 2 [EPE: 0.995] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.155] [Outl.: 100.000%]
+2026-11-20 22:56:49,920 [INFO] - [Ep 50] [Loss: 0.10003]  Metrics: flow 1 --> flow 2 [EPE: 0.064] [Acc strict: 77.404%] [Acc relax: 85.719%] [Angle error (rad): 0.094] [Outl.: 21.207%]
+2026-11-20 22:56:50,716 [INFO] - [Ep 100] [Loss: 0.08502]  Metrics: flow 1 --> flow 2 [EPE: 0.033] [Acc strict: 80.494%] [Acc relax: 93.981%] [Angle error (rad): 0.080] [Outl.: 19.812%]
+2026-11-20 22:56:50,745 [INFO] - None
+2026-11-20 22:56:50,761 [INFO] - # 63 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968389323446000_315968389423642000.npz...
+2026-11-20 22:56:50,847 [INFO] - [Ep 0] [Loss: 0.28473]  Metrics: flow 1 --> flow 2 [EPE: 0.509] [Acc strict: 0.132%] [Acc relax: 2.890%] [Angle error (rad): 0.726] [Outl.: 99.849%]
+2026-11-20 22:56:51,596 [INFO] - [Ep 50] [Loss: 0.09979]  Metrics: flow 1 --> flow 2 [EPE: 0.054] [Acc strict: 83.612%] [Acc relax: 87.676%] [Angle error (rad): 0.064] [Outl.: 15.738%]
+2026-11-20 22:56:52,347 [INFO] - [Ep 100] [Loss: 0.08718]  Metrics: flow 1 --> flow 2 [EPE: 0.032] [Acc strict: 88.753%] [Acc relax: 94.330%] [Angle error (rad): 0.045] [Outl.: 13.339%]
+2026-11-20 22:56:52,733 [INFO] - None
+2026-11-20 22:56:52,749 [INFO] - # 64 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968390323762000_315968390423294000.npz...
+2026-11-20 22:56:52,830 [INFO] - [Ep 0] [Loss: 0.21807]  Metrics: flow 1 --> flow 2 [EPE: 0.318] [Acc strict: 0.000%] [Acc relax: 2.108%] [Angle error (rad): 0.411] [Outl.: 100.000%]
+2026-11-20 22:56:53,534 [INFO] - [Ep 50] [Loss: 0.09409]  Metrics: flow 1 --> flow 2 [EPE: 0.041] [Acc strict: 85.358%] [Acc relax: 90.313%] [Angle error (rad): 0.099] [Outl.: 13.243%]
+2026-11-20 22:56:54,147 [INFO] - None
+2026-11-20 22:56:54,162 [INFO] - # 65 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968391323728000_315968391423925000.npz...
+2026-11-20 22:56:54,260 [INFO] - [Ep 0] [Loss: 0.40626]  Metrics: flow 1 --> flow 2 [EPE: 0.734] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.695] [Outl.: 100.000%]
+2026-11-20 22:56:54,637 [INFO] - None
+2026-11-20 22:56:54,659 [INFO] - # 66 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968395323594000_315968395423791000.npz...
+2026-11-20 22:56:54,721 [INFO] - [Ep 0] [Loss: 0.19449]  Metrics: flow 1 --> flow 2 [EPE: 0.375] [Acc strict: 19.895%] [Acc relax: 30.370%] [Angle error (rad): 1.844] [Outl.: 100.000%]
+2026-11-20 22:56:55,462 [INFO] - [Ep 50] [Loss: 0.06281]  Metrics: flow 1 --> flow 2 [EPE: 0.160] [Acc strict: 59.663%] [Acc relax: 60.486%] [Angle error (rad): 1.186] [Outl.: 100.000%]
+2026-11-20 22:56:59,894 [INFO] - None
+2026-11-20 22:56:59,919 [INFO] - # 67 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968396323561000_315968396423758000.npz...
+2026-11-20 22:56:59,966 [INFO] - [Ep 0] [Loss: 0.12263]  Metrics: flow 1 --> flow 2 [EPE: 0.430] [Acc strict: 0.000%] [Acc relax: 20.744%] [Angle error (rad): 1.611] [Outl.: 100.000%]
+2026-11-20 22:57:00,929 [INFO] - None
+2026-11-20 22:57:00,955 [INFO] - # 68 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968397323217000_315968397423413000.npz...
+2026-11-20 22:57:01,005 [INFO] - [Ep 0] [Loss: 0.07569]  Metrics: flow 1 --> flow 2 [EPE: 0.325] [Acc strict: 22.266%] [Acc relax: 31.979%] [Angle error (rad): 1.999] [Outl.: 100.000%]
+2026-11-20 22:57:01,736 [INFO] - None
+2026-11-20 22:57:01,758 [INFO] - # 69 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968398323494000_315968398423027000.npz...
+2026-11-20 22:57:01,817 [INFO] - [Ep 0] [Loss: 0.13598]  Metrics: flow 1 --> flow 2 [EPE: 0.285] [Acc strict: 29.986%] [Acc relax: 41.211%] [Angle error (rad): 1.786] [Outl.: 100.000%]
+2026-11-20 22:57:02,505 [INFO] - None
+2026-11-20 22:57:02,524 [INFO] - # 70 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968399323461000_315968399423657000.npz...
+2026-11-20 22:57:02,583 [INFO] - [Ep 0] [Loss: 0.13456]  Metrics: flow 1 --> flow 2 [EPE: 0.221] [Acc strict: 17.270%] [Acc relax: 34.436%] [Angle error (rad): 1.560] [Outl.: 100.000%]
+2026-11-20 22:57:03,249 [INFO] - None
+2026-11-20 22:57:03,270 [INFO] - # 71 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968404323295000_315968404423491000.npz...
+2026-11-20 22:57:03,351 [INFO] - [Ep 0] [Loss: 0.15792]  Metrics: flow 1 --> flow 2 [EPE: 0.281] [Acc strict: 44.097%] [Acc relax: 47.109%] [Angle error (rad): 2.301] [Outl.: 100.000%]
+2026-11-20 22:57:04,158 [INFO] - [Ep 50] [Loss: 0.10388]  Metrics: flow 1 --> flow 2 [EPE: 0.100] [Acc strict: 64.318%] [Acc relax: 71.663%] [Angle error (rad): 0.819] [Outl.: 98.222%]
+2026-11-20 22:57:05,014 [INFO] - None
+2026-11-20 22:57:05,038 [INFO] - # 72 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968405323663000_315968405423859000.npz...
+2026-11-20 22:57:05,107 [INFO] - [Ep 0] [Loss: 0.12061]  Metrics: flow 1 --> flow 2 [EPE: 0.459] [Acc strict: 4.957%] [Acc relax: 28.278%] [Angle error (rad): 1.637] [Outl.: 100.000%]
+2026-11-20 22:57:05,923 [INFO] - [Ep 50] [Loss: 0.05373]  Metrics: flow 1 --> flow 2 [EPE: 0.127] [Acc strict: 50.703%] [Acc relax: 52.275%] [Angle error (rad): 0.698] [Outl.: 100.000%]
+2026-11-20 22:57:06,252 [INFO] - None
+2026-11-20 22:57:06,274 [INFO] - # 73 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/7d37fc6b-1028-3f6f-b980-adb5fa73021e/315968406323892000_315968406423424000.npz...
+2026-11-20 22:57:06,335 [INFO] - [Ep 0] [Loss: 0.09208]  Metrics: flow 1 --> flow 2 [EPE: 0.199] [Acc strict: 0.000%] [Acc relax: 25.039%] [Angle error (rad): 1.632] [Outl.: 100.000%]
+2026-11-20 22:57:07,560 [INFO] - None
+2026-11-20 22:57:07,584 [INFO] - # 74 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/85bc130b-97ae-37fb-a129-4fc07c80cca7/315988645319172000_315988645419368000.npz...
+2026-11-20 22:57:07,644 [INFO] - [Ep 0] [Loss: 0.19864]  Metrics: flow 1 --> flow 2 [EPE: 0.320] [Acc strict: 0.000%] [Acc relax: 1.439%] [Angle error (rad): 1.527] [Outl.: 100.000%]
+2026-11-20 22:57:08,035 [INFO] - None
+2026-11-20 22:57:08,060 [INFO] - # 75 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/85bc130b-97ae-37fb-a129-4fc07c80cca7/315988646319144000_315988646419341000.npz...
+2026-11-20 22:57:08,112 [INFO] - [Ep 0] [Loss: 0.09249]  Metrics: flow 1 --> flow 2 [EPE: 0.249] [Acc strict: 0.000%] [Acc relax: 6.853%] [Angle error (rad): 1.430] [Outl.: 100.000%]
+2026-11-20 22:57:08,432 [INFO] - None
+2026-11-20 22:57:08,456 [INFO] - # 76 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/85bc130b-97ae-37fb-a129-4fc07c80cca7/315988647319463000_315988647418996000.npz...
+2026-11-20 22:57:08,713 [INFO] - [Ep 0] [Loss: 0.07521]  Metrics: flow 1 --> flow 2 [EPE: 0.168] [Acc strict: 16.889%] [Acc relax: 52.541%] [Angle error (rad): 1.798] [Outl.: 100.000%]
+2026-11-20 22:57:10,306 [INFO] - None
+2026-11-20 22:57:10,330 [INFO] - # 77 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/85bc130b-97ae-37fb-a129-4fc07c80cca7/315988648319090000_315988648419287000.npz...
+2026-11-20 22:57:10,382 [INFO] - [Ep 0] [Loss: 0.10826]  Metrics: flow 1 --> flow 2 [EPE: 0.296] [Acc strict: 0.000%] [Acc relax: 3.123%] [Angle error (rad): 2.108] [Outl.: 100.000%]
+2026-11-20 22:57:10,726 [INFO] - None
+2026-11-20 22:57:10,749 [INFO] - # 78 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/85bc130b-97ae-37fb-a129-4fc07c80cca7/315988649319064000_315988649419260000.npz...
+2026-11-20 22:57:10,801 [INFO] - [Ep 0] [Loss: 0.08937]  Metrics: flow 1 --> flow 2 [EPE: 0.189] [Acc strict: 37.571%] [Acc relax: 47.283%] [Angle error (rad): 1.414] [Outl.: 100.000%]
+2026-11-20 22:57:11,134 [INFO] - None
+2026-11-20 22:57:11,158 [INFO] - # 79 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/85bc130b-97ae-37fb-a129-4fc07c80cca7/315988650319036000_315988650419233000.npz...
+2026-11-20 22:57:11,211 [INFO] - [Ep 0] [Loss: 0.08332]  Metrics: flow 1 --> flow 2 [EPE: 0.188] [Acc strict: 18.847%] [Acc relax: 37.650%] [Angle error (rad): 1.599] [Outl.: 100.000%]
+2026-11-20 22:57:12,207 [INFO] - None
+2026-11-20 22:57:12,232 [INFO] - # 80 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/85bc130b-97ae-37fb-a129-4fc07c80cca7/315988651319365000_315988651419562000.npz...
+2026-11-20 22:57:12,513 [INFO] - [Ep 0] [Loss: 0.09580]  Metrics: flow 1 --> flow 2 [EPE: 0.160] [Acc strict: 37.426%] [Acc relax: 44.116%] [Angle error (rad): 1.194] [Outl.: 100.000%]
+2026-11-20 22:57:13,229 [INFO] - None
+2026-11-20 22:57:13,245 [INFO] - # 81 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969044720284000_315969044820480000.npz...
+2026-11-20 22:57:13,319 [INFO] - [Ep 0] [Loss: 0.52263]  Metrics: flow 1 --> flow 2 [EPE: 0.951] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.097] [Outl.: 100.000%]
+2026-11-20 22:57:14,096 [INFO] - [Ep 50] [Loss: 0.13758]  Metrics: flow 1 --> flow 2 [EPE: 0.109] [Acc strict: 84.178%] [Acc relax: 92.345%] [Angle error (rad): 0.117] [Outl.: 7.709%]
+2026-11-20 22:57:14,854 [INFO] - [Ep 100] [Loss: 0.13831]  Metrics: flow 1 --> flow 2 [EPE: 0.136] [Acc strict: 11.066%] [Acc relax: 74.585%] [Angle error (rad): 0.114] [Outl.: 28.230%]
+2026-11-20 22:57:14,909 [INFO] - None
+2026-11-20 22:57:14,926 [INFO] - # 82 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969045720109000_315969045820306000.npz...
+2026-11-20 22:57:15,000 [INFO] - [Ep 0] [Loss: 0.42007]  Metrics: flow 1 --> flow 2 [EPE: 0.849] [Acc strict: 0.000%] [Acc relax: 0.163%] [Angle error (rad): 1.005] [Outl.: 100.000%]
+2026-11-20 22:57:15,714 [INFO] - None
+2026-11-20 22:57:15,731 [INFO] - # 83 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969046720202000_315969046819734000.npz...
+2026-11-20 22:57:15,794 [INFO] - [Ep 0] [Loss: 0.44227]  Metrics: flow 1 --> flow 2 [EPE: 1.272] [Acc strict: 0.600%] [Acc relax: 2.390%] [Angle error (rad): 1.931] [Outl.: 100.000%]
+2026-11-20 22:57:16,606 [INFO] - [Ep 50] [Loss: 0.12748]  Metrics: flow 1 --> flow 2 [EPE: 0.272] [Acc strict: 57.927%] [Acc relax: 68.119%] [Angle error (rad): 0.093] [Outl.: 32.127%]
+2026-11-20 22:57:17,417 [INFO] - [Ep 100] [Loss: 0.10848]  Metrics: flow 1 --> flow 2 [EPE: 0.181] [Acc strict: 60.959%] [Acc relax: 71.772%] [Angle error (rad): 0.081] [Outl.: 28.660%]
+2026-11-20 22:57:18,014 [INFO] - None
+2026-11-20 22:57:18,031 [INFO] - # 84 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969047720161000_315969047820358000.npz...
+2026-11-20 22:57:18,116 [INFO] - [Ep 0] [Loss: 0.70842]  Metrics: flow 1 --> flow 2 [EPE: 1.443] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.014] [Outl.: 100.000%]
+2026-11-20 22:57:19,734 [INFO] - [Ep 50] [Loss: 0.14469]  Metrics: flow 1 --> flow 2 [EPE: 0.169] [Acc strict: 22.966%] [Acc relax: 64.918%] [Angle error (rad): 0.103] [Outl.: 35.658%]
+2026-11-20 22:57:20,418 [INFO] - None
+2026-11-20 22:57:20,435 [INFO] - # 85 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969048720121000_315969048820317000.npz...
+2026-11-20 22:57:20,538 [INFO] - [Ep 0] [Loss: 0.64188]  Metrics: flow 1 --> flow 2 [EPE: 1.270] [Acc strict: 0.000%] [Acc relax: 2.142%] [Angle error (rad): 2.208] [Outl.: 100.000%]
+2026-11-20 22:57:22,646 [INFO] - [Ep 50] [Loss: 0.14142]  Metrics: flow 1 --> flow 2 [EPE: 0.146] [Acc strict: 36.013%] [Acc relax: 81.900%] [Angle error (rad): 0.087] [Outl.: 18.401%]
+2026-11-20 22:57:23,304 [INFO] - None
+2026-11-20 22:57:23,322 [INFO] - # 86 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969049719934000_315969049820131000.npz...
+2026-11-20 22:57:23,423 [INFO] - [Ep 0] [Loss: 0.42818]  Metrics: flow 1 --> flow 2 [EPE: 0.888] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.046] [Outl.: 100.000%]
+2026-11-20 22:57:24,127 [INFO] - None
+2026-11-20 22:57:24,147 [INFO] - # 87 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969050720039000_315969050820235000.npz...
+2026-11-20 22:57:24,218 [INFO] - [Ep 0] [Loss: 0.54105]  Metrics: flow 1 --> flow 2 [EPE: 1.149] [Acc strict: 1.172%] [Acc relax: 1.580%] [Angle error (rad): 1.540] [Outl.: 100.000%]
+2026-11-20 22:57:24,819 [INFO] - None
+2026-11-20 22:57:24,841 [INFO] - # 88 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969051719998000_315969051820195000.npz...
+2026-11-20 22:57:24,915 [INFO] - [Ep 0] [Loss: 0.55440]  Metrics: flow 1 --> flow 2 [EPE: 1.365] [Acc strict: 0.000%] [Acc relax: 0.530%] [Angle error (rad): 2.366] [Outl.: 100.000%]
+2026-11-20 22:57:25,453 [INFO] - None
+2026-11-20 22:57:25,474 [INFO] - # 89 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969052719958000_315969052820154000.npz...
+2026-11-20 22:57:25,546 [INFO] - [Ep 0] [Loss: 0.44458]  Metrics: flow 1 --> flow 2 [EPE: 0.890] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.868] [Outl.: 100.000%]
+2026-11-20 22:57:26,310 [INFO] - None
+2026-11-20 22:57:26,329 [INFO] - # 90 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969053720422000_315969053819955000.npz...
+2026-11-20 22:57:26,383 [INFO] - [Ep 0] [Loss: 0.41240]  Metrics: flow 1 --> flow 2 [EPE: 1.148] [Acc strict: 0.000%] [Acc relax: 1.621%] [Angle error (rad): 2.191] [Outl.: 100.000%]
+2026-11-20 22:57:26,851 [INFO] - None
+2026-11-20 22:57:26,870 [INFO] - # 91 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969054719876000_315969054820072000.npz...
+2026-11-20 22:57:26,932 [INFO] - [Ep 0] [Loss: 0.38994]  Metrics: flow 1 --> flow 2 [EPE: 1.010] [Acc strict: 0.000%] [Acc relax: 0.277%] [Angle error (rad): 1.181] [Outl.: 100.000%]
+2026-11-20 22:57:27,617 [INFO] - None
+2026-11-20 22:57:27,635 [INFO] - # 92 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969055719835000_315969055820032000.npz...
+2026-11-20 22:57:27,796 [INFO] - [Ep 0] [Loss: 0.46507]  Metrics: flow 1 --> flow 2 [EPE: 1.207] [Acc strict: 0.000%] [Acc relax: 0.432%] [Angle error (rad): 2.065] [Outl.: 100.000%]
+2026-11-20 22:57:29,294 [INFO] - None
+2026-11-20 22:57:29,313 [INFO] - # 93 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969056719795000_315969056819991000.npz...
+2026-11-20 22:57:29,380 [INFO] - [Ep 0] [Loss: 0.62920]  Metrics: flow 1 --> flow 2 [EPE: 1.444] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.184] [Outl.: 100.000%]
+2026-11-20 22:57:32,897 [INFO] - [Ep 50] [Loss: 0.12534]  Metrics: flow 1 --> flow 2 [EPE: 0.087] [Acc strict: 89.440%] [Acc relax: 93.190%] [Angle error (rad): 0.017] [Outl.: 6.810%]
+2026-11-20 22:57:33,105 [INFO] - None
+2026-11-20 22:57:33,124 [INFO] - # 94 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969057720246000_315969057820442000.npz...
+2026-11-20 22:57:33,193 [INFO] - [Ep 0] [Loss: 0.83425]  Metrics: flow 1 --> flow 2 [EPE: 1.609] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.813] [Outl.: 100.000%]
+2026-11-20 22:57:33,953 [INFO] - [Ep 50] [Loss: 0.12900]  Metrics: flow 1 --> flow 2 [EPE: 0.063] [Acc strict: 94.024%] [Acc relax: 95.634%] [Angle error (rad): 0.020] [Outl.: 4.366%]
+2026-11-20 22:57:34,356 [INFO] - None
+2026-11-20 22:57:34,400 [INFO] - # 95 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969058720376000_315969058819909000.npz...
+2026-11-20 22:57:34,474 [INFO] - [Ep 0] [Loss: 0.72977]  Metrics: flow 1 --> flow 2 [EPE: 1.593] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.163] [Outl.: 100.000%]
+2026-11-20 22:57:35,025 [INFO] - None
+2026-11-20 22:57:35,041 [INFO] - # 96 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969059720336000_315969059819869000.npz...
+2026-11-20 22:57:35,123 [INFO] - [Ep 0] [Loss: 0.76339]  Metrics: flow 1 --> flow 2 [EPE: 1.408] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.679] [Outl.: 100.000%]
+2026-11-20 22:57:35,740 [INFO] - None
+2026-11-20 22:57:35,755 [INFO] - # 97 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969060720295000_315969060819828000.npz...
+2026-11-20 22:57:35,827 [INFO] - [Ep 0] [Loss: 0.51913]  Metrics: flow 1 --> flow 2 [EPE: 0.832] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.814] [Outl.: 100.000%]
+2026-11-20 22:57:36,340 [INFO] - None
+2026-11-20 22:57:36,354 [INFO] - # 98 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969061720069000_315969061820265000.npz...
+2026-11-20 22:57:36,461 [INFO] - [Ep 0] [Loss: 0.80929]  Metrics: flow 1 --> flow 2 [EPE: 1.451] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.130] [Outl.: 100.000%]
+2026-11-20 22:57:37,032 [INFO] - None
+2026-11-20 22:57:37,047 [INFO] - # 99 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969062720213000_315969062819746000.npz...
+2026-11-20 22:57:37,134 [INFO] - [Ep 0] [Loss: 0.56959]  Metrics: flow 1 --> flow 2 [EPE: 0.979] [Acc strict: 0.000%] [Acc relax: 0.765%] [Angle error (rad): 2.073] [Outl.: 100.000%]
+2026-11-20 22:57:37,699 [INFO] - None
+2026-11-20 22:57:37,716 [INFO] - # 100 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969063720173000_315969063820369000.npz...
+2026-11-20 22:57:37,798 [INFO] - [Ep 0] [Loss: 0.46992]  Metrics: flow 1 --> flow 2 [EPE: 0.890] [Acc strict: 0.000%] [Acc relax: 0.069%] [Angle error (rad): 1.802] [Outl.: 100.000%]
+2026-11-20 22:57:40,047 [INFO] - [Ep 50] [Loss: 0.11996]  Metrics: flow 1 --> flow 2 [EPE: 0.090] [Acc strict: 79.638%] [Acc relax: 91.706%] [Angle error (rad): 0.071] [Outl.: 16.434%]
+2026-11-20 22:57:40,453 [INFO] - None
+2026-11-20 22:57:40,471 [INFO] - # 101 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969064720132000_315969064820329000.npz...
+2026-11-20 22:57:40,560 [INFO] - [Ep 0] [Loss: 0.31310]  Metrics: flow 1 --> flow 2 [EPE: 0.572] [Acc strict: 0.443%] [Acc relax: 1.020%] [Angle error (rad): 1.377] [Outl.: 100.000%]
+2026-11-20 22:57:41,508 [INFO] - [Ep 50] [Loss: 0.10560]  Metrics: flow 1 --> flow 2 [EPE: 0.055] [Acc strict: 79.356%] [Acc relax: 93.254%] [Angle error (rad): 0.064] [Outl.: 20.304%]
+2026-11-20 22:57:42,094 [INFO] - None
+2026-11-20 22:57:42,111 [INFO] - # 102 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969065719896000_315969065820092000.npz...
+2026-11-20 22:57:42,182 [INFO] - [Ep 0] [Loss: 0.52856]  Metrics: flow 1 --> flow 2 [EPE: 1.129] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.878] [Outl.: 100.000%]
+2026-11-20 22:57:43,115 [INFO] - None
+2026-11-20 22:57:43,134 [INFO] - # 103 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969066720050000_315969066820247000.npz...
+2026-11-20 22:57:43,213 [INFO] - [Ep 0] [Loss: 0.54911]  Metrics: flow 1 --> flow 2 [EPE: 0.885] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.624] [Outl.: 100.000%]
+2026-11-20 22:57:44,099 [INFO] - None
+2026-11-20 22:57:44,117 [INFO] - # 104 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969067720010000_315969067820206000.npz...
+2026-11-20 22:57:44,195 [INFO] - [Ep 0] [Loss: 0.24317]  Metrics: flow 1 --> flow 2 [EPE: 0.487] [Acc strict: 0.366%] [Acc relax: 0.891%] [Angle error (rad): 0.935] [Outl.: 100.000%]
+2026-11-20 22:57:46,230 [INFO] - None
+2026-11-20 22:57:46,248 [INFO] - # 105 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969068719970000_315969068820166000.npz...
+2026-11-20 22:57:46,330 [INFO] - [Ep 0] [Loss: 0.23478]  Metrics: flow 1 --> flow 2 [EPE: 0.366] [Acc strict: 0.000%] [Acc relax: 0.145%] [Angle error (rad): 0.833] [Outl.: 100.000%]
+2026-11-20 22:57:46,705 [INFO] - None
+2026-11-20 22:57:46,722 [INFO] - # 106 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969069720384000_315969069819916000.npz...
+2026-11-20 22:57:46,804 [INFO] - [Ep 0] [Loss: 0.26833]  Metrics: flow 1 --> flow 2 [EPE: 0.445] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.118] [Outl.: 100.000%]
+2026-11-20 22:57:47,607 [INFO] - [Ep 50] [Loss: 0.09749]  Metrics: flow 1 --> flow 2 [EPE: 0.086] [Acc strict: 73.090%] [Acc relax: 84.578%] [Angle error (rad): 0.252] [Outl.: 39.088%]
+2026-11-20 22:57:49,653 [INFO] - None
+2026-11-20 22:57:49,679 [INFO] - # 107 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969070719888000_315969070820084000.npz...
+2026-11-20 22:57:49,780 [INFO] - [Ep 0] [Loss: 0.41259]  Metrics: flow 1 --> flow 2 [EPE: 0.830] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.083] [Outl.: 100.000%]
+2026-11-20 22:57:50,335 [INFO] - None
+2026-11-20 22:57:50,352 [INFO] - # 108 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969071719846000_315969071820042000.npz...
+2026-11-20 22:57:50,443 [INFO] - [Ep 0] [Loss: 0.21287]  Metrics: flow 1 --> flow 2 [EPE: 0.386] [Acc strict: 4.009%] [Acc relax: 4.300%] [Angle error (rad): 0.655] [Outl.: 100.000%]
+2026-11-20 22:57:51,324 [INFO] - None
+2026-11-20 22:57:51,341 [INFO] - # 109 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/aeb73d7a-8257-3225-972e-99307b3a5cb0/315969072719806000_315969072820002000.npz...
+2026-11-20 22:57:51,695 [INFO] - [Ep 0] [Loss: 0.55835]  Metrics: flow 1 --> flow 2 [EPE: 0.825] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.590] [Outl.: 100.000%]
+2026-11-20 22:57:52,632 [INFO] - [Ep 50] [Loss: 0.07523]  Metrics: flow 1 --> flow 2 [EPE: 0.028] [Acc strict: 93.496%] [Acc relax: 96.757%] [Angle error (rad): 0.063] [Outl.: 11.936%]
+2026-11-20 22:57:52,845 [INFO] - None
+2026-11-20 22:57:52,863 [INFO] - # 110 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980023820264000_315980023920461000.npz...
+2026-11-20 22:57:53,295 [INFO] - [Ep 0] [Loss: 0.14643]  Metrics: flow 1 --> flow 2 [EPE: 0.237] [Acc strict: 5.067%] [Acc relax: 28.792%] [Angle error (rad): 1.186] [Outl.: 100.000%]
+2026-11-20 22:57:53,925 [INFO] - None
+2026-11-20 22:57:53,942 [INFO] - # 111 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980024819967000_315980024919500000.npz...
+2026-11-20 22:57:54,070 [INFO] - [Ep 0] [Loss: 0.21209]  Metrics: flow 1 --> flow 2 [EPE: 0.364] [Acc strict: 5.274%] [Acc relax: 11.266%] [Angle error (rad): 0.906] [Outl.: 100.000%]
+2026-11-20 22:57:54,342 [INFO] - None
+2026-11-20 22:57:54,359 [INFO] - # 112 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980025820033000_315980025920229000.npz...
+2026-11-20 22:57:54,490 [INFO] - [Ep 0] [Loss: 0.12647]  Metrics: flow 1 --> flow 2 [EPE: 0.245] [Acc strict: 10.101%] [Acc relax: 42.423%] [Angle error (rad): 2.179] [Outl.: 100.000%]
+2026-11-20 22:57:56,510 [INFO] - None
+2026-11-20 22:57:56,528 [INFO] - # 113 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980026819998000_315980026920194000.npz...
+2026-11-20 22:57:56,658 [INFO] - [Ep 0] [Loss: 0.18097]  Metrics: flow 1 --> flow 2 [EPE: 0.264] [Acc strict: 9.277%] [Acc relax: 35.885%] [Angle error (rad): 1.697] [Outl.: 100.000%]
+2026-11-20 22:57:56,930 [INFO] - None
+2026-11-20 22:57:56,947 [INFO] - # 114 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980027819962000_315980027920159000.npz...
+2026-11-20 22:57:57,076 [INFO] - [Ep 0] [Loss: 0.14318]  Metrics: flow 1 --> flow 2 [EPE: 0.243] [Acc strict: 5.463%] [Acc relax: 19.618%] [Angle error (rad): 1.444] [Outl.: 100.000%]
+2026-11-20 22:57:57,299 [INFO] - None
+2026-11-20 22:57:57,316 [INFO] - # 115 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980028820471000_315980028920004000.npz...
+2026-11-20 22:57:57,442 [INFO] - [Ep 0] [Loss: 0.13252]  Metrics: flow 1 --> flow 2 [EPE: 0.205] [Acc strict: 19.396%] [Acc relax: 44.046%] [Angle error (rad): 1.367] [Outl.: 100.000%]
+2026-11-20 22:57:57,746 [INFO] - None
+2026-11-20 22:57:57,763 [INFO] - # 116 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980029819892000_315980029920089000.npz...
+2026-11-20 22:57:57,910 [INFO] - [Ep 0] [Loss: 0.10699]  Metrics: flow 1 --> flow 2 [EPE: 0.170] [Acc strict: 18.218%] [Acc relax: 36.474%] [Angle error (rad): 1.596] [Outl.: 100.000%]
+2026-11-20 22:57:58,299 [INFO] - None
+2026-11-20 22:57:58,316 [INFO] - # 117 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980030820519000_315980030920051000.npz...
+2026-11-20 22:57:58,434 [INFO] - [Ep 0] [Loss: 0.29795]  Metrics: flow 1 --> flow 2 [EPE: 0.499] [Acc strict: 0.002%] [Acc relax: 3.142%] [Angle error (rad): 1.957] [Outl.: 100.000%]
+2026-11-20 22:57:58,741 [INFO] - None
+2026-11-20 22:57:58,758 [INFO] - # 118 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980031819821000_315980031920017000.npz...
+2026-11-20 22:57:58,883 [INFO] - [Ep 0] [Loss: 0.16264]  Metrics: flow 1 --> flow 2 [EPE: 0.242] [Acc strict: 5.445%] [Acc relax: 22.761%] [Angle error (rad): 1.416] [Outl.: 100.000%]
+2026-11-20 22:57:59,314 [INFO] - None
+2026-11-20 22:57:59,331 [INFO] - # 119 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980032820310000_315980032920507000.npz...
+2026-11-20 22:57:59,448 [INFO] - [Ep 0] [Loss: 0.15616]  Metrics: flow 1 --> flow 2 [EPE: 0.244] [Acc strict: 19.478%] [Acc relax: 48.284%] [Angle error (rad): 1.883] [Outl.: 100.000%]
+2026-11-20 22:58:00,946 [INFO] - None
+2026-11-20 22:58:00,964 [INFO] - # 120 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980033819751000_315980033919947000.npz...
+2026-11-20 22:58:01,079 [INFO] - [Ep 0] [Loss: 0.12751]  Metrics: flow 1 --> flow 2 [EPE: 0.236] [Acc strict: 11.328%] [Acc relax: 33.924%] [Angle error (rad): 1.112] [Outl.: 100.000%]
+2026-11-20 22:58:01,436 [INFO] - None
+2026-11-20 22:58:01,453 [INFO] - # 121 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980034820379000_315980034919912000.npz...
+2026-11-20 22:58:01,814 [INFO] - [Ep 0] [Loss: 0.20306]  Metrics: flow 1 --> flow 2 [EPE: 0.354] [Acc strict: 1.336%] [Acc relax: 6.635%] [Angle error (rad): 1.721] [Outl.: 100.000%]
+2026-11-20 22:58:05,636 [INFO] - None
+2026-11-20 22:58:05,659 [INFO] - # 122 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980035820344000_315980035919877000.npz...
+2026-11-20 22:58:05,772 [INFO] - [Ep 0] [Loss: 0.20118]  Metrics: flow 1 --> flow 2 [EPE: 0.354] [Acc strict: 4.453%] [Acc relax: 10.353%] [Angle error (rad): 1.722] [Outl.: 100.000%]
+2026-11-20 22:58:06,232 [INFO] - None
+2026-11-20 22:58:06,250 [INFO] - # 123 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980036820150000_315980036920346000.npz...
+2026-11-20 22:58:06,365 [INFO] - [Ep 0] [Loss: 0.15022]  Metrics: flow 1 --> flow 2 [EPE: 0.277] [Acc strict: 1.508%] [Acc relax: 22.519%] [Angle error (rad): 1.699] [Outl.: 100.000%]
+2026-11-20 22:58:06,760 [INFO] - None
+2026-11-20 22:58:06,804 [INFO] - # 124 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980037820274000_315980037920470000.npz...
+2026-11-20 22:58:06,904 [INFO] - [Ep 0] [Loss: 0.24465]  Metrics: flow 1 --> flow 2 [EPE: 0.424] [Acc strict: 2.613%] [Acc relax: 6.365%] [Angle error (rad): 2.124] [Outl.: 100.000%]
+2026-11-20 22:58:07,238 [INFO] - None
+2026-11-20 22:58:07,255 [INFO] - # 125 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980038820238000_315980038919770000.npz...
+2026-11-20 22:58:07,369 [INFO] - [Ep 0] [Loss: 0.16386]  Metrics: flow 1 --> flow 2 [EPE: 0.348] [Acc strict: 0.706%] [Acc relax: 5.228%] [Angle error (rad): 1.456] [Outl.: 100.000%]
+2026-11-20 22:58:07,705 [INFO] - None
+2026-11-20 22:58:07,722 [INFO] - # 126 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980039820202000_315980039920399000.npz...
+2026-11-20 22:58:07,847 [INFO] - [Ep 0] [Loss: 0.10079]  Metrics: flow 1 --> flow 2 [EPE: 0.172] [Acc strict: 33.154%] [Acc relax: 60.592%] [Angle error (rad): 1.584] [Outl.: 100.000%]
+2026-11-20 22:58:08,110 [INFO] - None
+2026-11-20 22:58:08,127 [INFO] - # 127 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980040819991000_315980040920188000.npz...
+2026-11-20 22:58:08,258 [INFO] - [Ep 0] [Loss: 0.20893]  Metrics: flow 1 --> flow 2 [EPE: 0.340] [Acc strict: 4.528%] [Acc relax: 10.150%] [Angle error (rad): 1.694] [Outl.: 100.000%]
+2026-11-20 22:58:08,630 [INFO] - None
+2026-11-20 22:58:08,648 [INFO] - # 128 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980041820132000_315980041920329000.npz...
+2026-11-20 22:58:08,998 [INFO] - [Ep 0] [Loss: 0.18696]  Metrics: flow 1 --> flow 2 [EPE: 0.345] [Acc strict: 4.544%] [Acc relax: 10.182%] [Angle error (rad): 1.641] [Outl.: 100.000%]
+2026-11-20 22:58:14,000 [INFO] - None
+2026-11-20 22:58:14,019 [INFO] - # 129 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980042820097000_315980042920293000.npz...
+2026-11-20 22:58:14,399 [INFO] - [Ep 0] [Loss: 0.24941]  Metrics: flow 1 --> flow 2 [EPE: 0.372] [Acc strict: 1.382%] [Acc relax: 8.433%] [Angle error (rad): 1.040] [Outl.: 100.000%]
+2026-11-20 22:58:14,832 [INFO] - None
+2026-11-20 22:58:14,849 [INFO] - # 130 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980043820062000_315980043920258000.npz...
+2026-11-20 22:58:14,975 [INFO] - [Ep 0] [Loss: 0.23861]  Metrics: flow 1 --> flow 2 [EPE: 0.452] [Acc strict: 0.526%] [Acc relax: 5.386%] [Angle error (rad): 1.387] [Outl.: 100.000%]
+2026-11-20 22:58:15,357 [INFO] - None
+2026-11-20 22:58:15,397 [INFO] - # 131 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980044820495000_315980044920028000.npz...
+2026-11-20 22:58:15,798 [INFO] - [Ep 0] [Loss: 0.27965]  Metrics: flow 1 --> flow 2 [EPE: 0.471] [Acc strict: 0.063%] [Acc relax: 5.317%] [Angle error (rad): 1.088] [Outl.: 100.000%]
+2026-11-20 22:58:16,326 [INFO] - None
+2026-11-20 22:58:16,343 [INFO] - # 132 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/b1ca08f1-24b0-3c39-ba4e-d5a92868462c/315980045819991000_315980045920187000.npz...
+2026-11-20 22:58:16,457 [INFO] - [Ep 0] [Loss: 0.18363]  Metrics: flow 1 --> flow 2 [EPE: 0.394] [Acc strict: 2.213%] [Acc relax: 5.859%] [Angle error (rad): 1.412] [Outl.: 100.000%]
+2026-11-20 22:58:16,705 [INFO] - None
+2026-11-20 22:58:16,717 [INFO] - # 133 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973062119686000_315973062219883000.npz...
+2026-11-20 22:58:16,793 [INFO] - [Ep 0] [Loss: 0.58879]  Metrics: flow 1 --> flow 2 [EPE: 1.330] [Acc strict: 0.000%] [Acc relax: 3.340%] [Angle error (rad): 2.332] [Outl.: 100.000%]
+2026-11-20 22:58:17,082 [INFO] - None
+2026-11-20 22:58:17,093 [INFO] - # 134 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973063119817000_315973063220013000.npz...
+2026-11-20 22:58:17,175 [INFO] - [Ep 0] [Loss: 0.47263]  Metrics: flow 1 --> flow 2 [EPE: 0.988] [Acc strict: 0.000%] [Acc relax: 2.856%] [Angle error (rad): 0.648] [Outl.: 100.000%]
+2026-11-20 22:58:17,701 [INFO] - None
+2026-11-20 22:58:17,713 [INFO] - # 135 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973064119775000_315973064219972000.npz...
+2026-11-20 22:58:17,801 [INFO] - [Ep 0] [Loss: 0.47424]  Metrics: flow 1 --> flow 2 [EPE: 1.006] [Acc strict: 0.009%] [Acc relax: 3.725%] [Angle error (rad): 0.663] [Outl.: 100.000%]
+2026-11-20 22:58:19,139 [INFO] - [Ep 50] [Loss: 0.12313]  Metrics: flow 1 --> flow 2 [EPE: 0.096] [Acc strict: 92.124%] [Acc relax: 94.014%] [Angle error (rad): 0.036] [Outl.: 5.986%]
+2026-11-20 22:58:19,442 [INFO] - None
+2026-11-20 22:58:19,454 [INFO] - # 136 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973065119734000_315973065219930000.npz...
+2026-11-20 22:58:19,561 [INFO] - [Ep 0] [Loss: 0.44997]  Metrics: flow 1 --> flow 2 [EPE: 1.160] [Acc strict: 1.181%] [Acc relax: 3.226%] [Angle error (rad): 1.086] [Outl.: 100.000%]
+2026-11-20 22:58:20,304 [INFO] - [Ep 50] [Loss: 0.10667]  Metrics: flow 1 --> flow 2 [EPE: 0.095] [Acc strict: 88.510%] [Acc relax: 92.311%] [Angle error (rad): 0.018] [Outl.: 7.689%]
+2026-11-20 22:58:21,018 [INFO] - None
+2026-11-20 22:58:21,038 [INFO] - # 137 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973066119551000_315973066219747000.npz...
+2026-11-20 22:58:21,399 [INFO] - [Ep 0] [Loss: 0.61425]  Metrics: flow 1 --> flow 2 [EPE: 1.395] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.929] [Outl.: 100.000%]
+2026-11-20 22:58:27,207 [INFO] - None
+2026-11-20 22:58:27,220 [INFO] - # 138 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973067120315000_315973067220511000.npz...
+2026-11-20 22:58:27,297 [INFO] - [Ep 0] [Loss: 0.35822]  Metrics: flow 1 --> flow 2 [EPE: 0.952] [Acc strict: 0.000%] [Acc relax: 3.024%] [Angle error (rad): 0.536] [Outl.: 100.000%]
+2026-11-20 22:58:28,017 [INFO] - [Ep 50] [Loss: 0.11168]  Metrics: flow 1 --> flow 2 [EPE: 0.090] [Acc strict: 78.031%] [Acc relax: 93.851%] [Angle error (rad): 0.039] [Outl.: 6.149%]
+2026-11-20 22:58:28,800 [INFO] - [Ep 100] [Loss: 0.10185]  Metrics: flow 1 --> flow 2 [EPE: 0.075] [Acc strict: 60.774%] [Acc relax: 90.710%] [Angle error (rad): 0.040] [Outl.: 12.060%]
+2026-11-20 22:58:28,942 [INFO] - None
+2026-11-20 22:58:28,998 [INFO] - # 139 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973068119610000_315973068219806000.npz...
+2026-11-20 22:58:29,070 [INFO] - [Ep 0] [Loss: 0.58321]  Metrics: flow 1 --> flow 2 [EPE: 1.389] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.083] [Outl.: 100.000%]
+2026-11-20 22:58:30,239 [INFO] - [Ep 50] [Loss: 0.10024]  Metrics: flow 1 --> flow 2 [EPE: 0.130] [Acc strict: 69.875%] [Acc relax: 77.580%] [Angle error (rad): 0.047] [Outl.: 22.420%]
+2026-11-20 22:58:30,917 [INFO] - None
+2026-11-20 22:58:30,931 [INFO] - # 140 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973069120232000_315973069219765000.npz...
+2026-11-20 22:58:31,220 [INFO] - [Ep 0] [Loss: 0.50685]  Metrics: flow 1 --> flow 2 [EPE: 1.193] [Acc strict: 0.000%] [Acc relax: 0.238%] [Angle error (rad): 1.072] [Outl.: 100.000%]
+2026-11-20 22:58:38,011 [INFO] - None
+2026-11-20 22:58:38,026 [INFO] - # 141 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973070119418000_315973070219615000.npz...
+2026-11-20 22:58:38,314 [INFO] - [Ep 0] [Loss: 0.56051]  Metrics: flow 1 --> flow 2 [EPE: 1.188] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.352] [Outl.: 100.000%]
+2026-11-20 22:58:39,733 [INFO] - [Ep 50] [Loss: 0.11838]  Metrics: flow 1 --> flow 2 [EPE: 0.089] [Acc strict: 85.001%] [Acc relax: 94.328%] [Angle error (rad): 0.065] [Outl.: 5.672%]
+2026-11-20 22:58:40,006 [INFO] - None
+2026-11-20 22:58:40,020 [INFO] - # 142 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973071120150000_315973071220347000.npz...
+2026-11-20 22:58:40,404 [INFO] - [Ep 0] [Loss: 0.87863]  Metrics: flow 1 --> flow 2 [EPE: 1.694] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.537] [Outl.: 100.000%]
+2026-11-20 22:58:47,127 [INFO] - [Ep 50] [Loss: 0.11926]  Metrics: flow 1 --> flow 2 [EPE: 0.072] [Acc strict: 89.562%] [Acc relax: 94.684%] [Angle error (rad): 0.087] [Outl.: 5.316%]
+2026-11-20 22:58:47,840 [INFO] - None
+2026-11-20 22:58:47,855 [INFO] - # 143 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973072119444000_315973072219641000.npz...
+2026-11-20 22:58:47,951 [INFO] - [Ep 0] [Loss: 0.57842]  Metrics: flow 1 --> flow 2 [EPE: 0.940] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.942] [Outl.: 100.000%]
+2026-11-20 22:58:48,731 [INFO] - [Ep 50] [Loss: 0.12581]  Metrics: flow 1 --> flow 2 [EPE: 0.086] [Acc strict: 91.405%] [Acc relax: 93.038%] [Angle error (rad): 0.112] [Outl.: 6.962%]
+2026-11-20 22:58:48,823 [INFO] - None
+2026-11-20 22:58:48,838 [INFO] - # 144 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973073119575000_315973073219771000.npz...
+2026-11-20 22:58:48,921 [INFO] - [Ep 0] [Loss: 0.64789]  Metrics: flow 1 --> flow 2 [EPE: 1.132] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.292] [Outl.: 100.000%]
+2026-11-20 22:58:49,702 [INFO] - [Ep 50] [Loss: 0.14161]  Metrics: flow 1 --> flow 2 [EPE: 0.112] [Acc strict: 81.299%] [Acc relax: 89.786%] [Angle error (rad): 0.100] [Outl.: 10.214%]
+2026-11-20 22:58:50,510 [INFO] - [Ep 100] [Loss: 0.13448]  Metrics: flow 1 --> flow 2 [EPE: 0.107] [Acc strict: 70.416%] [Acc relax: 84.863%] [Angle error (rad): 0.105] [Outl.: 15.137%]
+2026-11-20 22:58:55,525 [INFO] - None
+2026-11-20 22:58:55,544 [INFO] - # 145 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973074120610000_315973074220143000.npz...
+2026-11-20 22:58:55,922 [INFO] - [Ep 0] [Loss: 0.48210]  Metrics: flow 1 --> flow 2 [EPE: 1.128] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.622] [Outl.: 100.000%]
+2026-11-20 22:58:58,645 [INFO] - None
+2026-11-20 22:58:58,665 [INFO] - # 146 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973075119984000_315973075220180000.npz...
+2026-11-20 22:58:59,000 [INFO] - [Ep 0] [Loss: 0.42259]  Metrics: flow 1 --> flow 2 [EPE: 1.177] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.775] [Outl.: 100.000%]
+2026-11-20 22:59:00,721 [INFO] - None
+2026-11-20 22:59:00,742 [INFO] - # 147 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973076119944000_315973076220140000.npz...
+2026-11-20 22:59:00,798 [INFO] - [Ep 0] [Loss: 0.42479]  Metrics: flow 1 --> flow 2 [EPE: 0.940] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.926] [Outl.: 100.000%]
+2026-11-20 22:59:09,922 [INFO] - None
+2026-11-20 22:59:09,944 [INFO] - # 148 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973077119441000_315973077219638000.npz...
+2026-11-20 22:59:10,050 [INFO] - [Ep 0] [Loss: 0.42969]  Metrics: flow 1 --> flow 2 [EPE: 1.212] [Acc strict: 0.000%] [Acc relax: 0.079%] [Angle error (rad): 2.408] [Outl.: 100.000%]
+2026-11-20 22:59:12,135 [INFO] - [Ep 50] [Loss: 0.08585]  Metrics: flow 1 --> flow 2 [EPE: 0.094] [Acc strict: 86.655%] [Acc relax: 94.127%] [Angle error (rad): 0.159] [Outl.: 5.873%]
+2026-11-20 22:59:16,315 [INFO] - [Ep 100] [Loss: 0.07363]  Metrics: flow 1 --> flow 2 [EPE: 0.057] [Acc strict: 78.427%] [Acc relax: 97.089%] [Angle error (rad): 0.038] [Outl.: 7.091%]
+2026-11-20 22:59:16,705 [INFO] - None
+2026-11-20 22:59:16,725 [INFO] - # 149 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973078120474000_315973078220007000.npz...
+2026-11-20 22:59:16,774 [INFO] - [Ep 0] [Loss: 0.41411]  Metrics: flow 1 --> flow 2 [EPE: 1.034] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.394] [Outl.: 100.000%]
+2026-11-20 22:59:17,506 [INFO] - None
+2026-11-20 22:59:17,535 [INFO] - # 150 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973079119819000_315973079220016000.npz...
+2026-11-20 22:59:17,592 [INFO] - [Ep 0] [Loss: 0.31196]  Metrics: flow 1 --> flow 2 [EPE: 0.825] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.985] [Outl.: 100.000%]
+2026-11-20 22:59:18,697 [INFO] - [Ep 50] [Loss: 0.09553]  Metrics: flow 1 --> flow 2 [EPE: 0.094] [Acc strict: 85.575%] [Acc relax: 92.701%] [Angle error (rad): 0.209] [Outl.: 7.353%]
+2026-11-20 22:59:18,746 [INFO] - None
+2026-11-20 22:59:18,775 [INFO] - # 151 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973080119778000_315973080219975000.npz...
+2026-11-20 22:59:18,839 [INFO] - [Ep 0] [Loss: 0.40464]  Metrics: flow 1 --> flow 2 [EPE: 0.854] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.791] [Outl.: 100.000%]
+2026-11-20 22:59:19,637 [INFO] - [Ep 50] [Loss: 0.12015]  Metrics: flow 1 --> flow 2 [EPE: 0.122] [Acc strict: 65.247%] [Acc relax: 79.148%] [Angle error (rad): 0.319] [Outl.: 24.653%]
+2026-11-20 22:59:20,456 [INFO] - [Ep 100] [Loss: 0.09728]  Metrics: flow 1 --> flow 2 [EPE: 0.062] [Acc strict: 78.505%] [Acc relax: 90.684%] [Angle error (rad): 0.080] [Outl.: 17.164%]
+2026-11-20 22:59:20,853 [INFO] - None
+2026-11-20 22:59:20,872 [INFO] - # 152 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973081119969000_315973081219502000.npz...
+2026-11-20 22:59:20,944 [INFO] - [Ep 0] [Loss: 0.55758]  Metrics: flow 1 --> flow 2 [EPE: 1.067] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.072] [Outl.: 100.000%]
+2026-11-20 22:59:21,737 [INFO] - [Ep 50] [Loss: 0.09630]  Metrics: flow 1 --> flow 2 [EPE: 0.110] [Acc strict: 57.695%] [Acc relax: 85.379%] [Angle error (rad): 0.182] [Outl.: 30.870%]
+2026-11-20 22:59:22,111 [INFO] - None
+2026-11-20 22:59:22,129 [INFO] - # 153 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973082120343000_315973082219876000.npz...
+2026-11-20 22:59:22,208 [INFO] - [Ep 0] [Loss: 0.55386]  Metrics: flow 1 --> flow 2 [EPE: 1.070] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.418] [Outl.: 100.000%]
+2026-11-20 22:59:23,102 [INFO] - [Ep 50] [Loss: 0.10329]  Metrics: flow 1 --> flow 2 [EPE: 0.098] [Acc strict: 58.381%] [Acc relax: 89.161%] [Angle error (rad): 0.105] [Outl.: 35.429%]
+2026-11-20 22:59:23,249 [INFO] - None
+2026-11-20 22:59:23,266 [INFO] - # 154 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973083119655000_315973083219851000.npz...
+2026-11-20 22:59:23,359 [INFO] - [Ep 0] [Loss: 0.58397]  Metrics: flow 1 --> flow 2 [EPE: 1.195] [Acc strict: 0.000%] [Acc relax: 0.063%] [Angle error (rad): 2.177] [Outl.: 100.000%]
+2026-11-20 22:59:24,496 [INFO] - [Ep 50] [Loss: 0.09129]  Metrics: flow 1 --> flow 2 [EPE: 0.071] [Acc strict: 75.372%] [Acc relax: 92.125%] [Angle error (rad): 0.068] [Outl.: 13.996%]
+2026-11-20 22:59:25,610 [INFO] - None
+2026-11-20 22:59:25,628 [INFO] - # 155 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973084120276000_315973084219809000.npz...
+2026-11-20 22:59:25,995 [INFO] - [Ep 0] [Loss: 0.49229]  Metrics: flow 1 --> flow 2 [EPE: 0.959] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.485] [Outl.: 100.000%]
+2026-11-20 22:59:27,998 [INFO] - [Ep 50] [Loss: 0.09318]  Metrics: flow 1 --> flow 2 [EPE: 0.082] [Acc strict: 57.405%] [Acc relax: 88.827%] [Angle error (rad): 0.133] [Outl.: 27.764%]
+2026-11-20 22:59:28,422 [INFO] - None
+2026-11-20 22:59:28,442 [INFO] - # 156 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973085119171000_315973085219368000.npz...
+2026-11-20 22:59:28,508 [INFO] - [Ep 0] [Loss: 0.44879]  Metrics: flow 1 --> flow 2 [EPE: 0.895] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.249] [Outl.: 100.000%]
+2026-11-20 22:59:30,114 [INFO] - [Ep 50] [Loss: 0.07522]  Metrics: flow 1 --> flow 2 [EPE: 0.037] [Acc strict: 93.958%] [Acc relax: 96.704%] [Angle error (rad): 0.040] [Outl.: 6.013%]
+2026-11-20 22:59:30,343 [INFO] - None
+2026-11-20 22:59:30,366 [INFO] - # 157 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/c9d6ebeb-be15-3df8-b6f1-5575bea8e6b9/315973086120858000_315973086220391000.npz...
+2026-11-20 22:59:30,421 [INFO] - [Ep 0] [Loss: 0.23375]  Metrics: flow 1 --> flow 2 [EPE: 0.543] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.974] [Outl.: 100.000%]
+2026-11-20 22:59:30,846 [INFO] - None
+2026-11-20 22:59:30,867 [INFO] - # 158 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cb0cba51-dfaf-34e9-a0c2-d931404c3dd8/315972701320252000_315972701419785000.npz...
+2026-11-20 22:59:30,964 [INFO] - [Ep 0] [Loss: 0.21516]  Metrics: flow 1 --> flow 2 [EPE: 0.848] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.506] [Outl.: 100.000%]
+2026-11-20 22:59:31,733 [INFO] - [Ep 50] [Loss: 0.08615]  Metrics: flow 1 --> flow 2 [EPE: 0.065] [Acc strict: 79.776%] [Acc relax: 88.105%] [Angle error (rad): 0.014] [Outl.: 12.464%]
+2026-11-20 22:59:32,149 [INFO] - None
+2026-11-20 22:59:32,171 [INFO] - # 159 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cb0cba51-dfaf-34e9-a0c2-d931404c3dd8/315972702320227000_315972702420423000.npz...
+2026-11-20 22:59:32,259 [INFO] - [Ep 0] [Loss: 0.25981]  Metrics: flow 1 --> flow 2 [EPE: 0.622] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.738] [Outl.: 100.000%]
+2026-11-20 22:59:32,945 [INFO] - None
+2026-11-20 22:59:32,967 [INFO] - # 160 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cb762bb1-7ce1-3ba5-b53d-13c159b532c8/315967338719764000_315967338819961000.npz...
+2026-11-20 22:59:33,023 [INFO] - [Ep 0] [Loss: 0.34023]  Metrics: flow 1 --> flow 2 [EPE: 0.789] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.094] [Outl.: 100.000%]
+2026-11-20 22:59:33,452 [INFO] - None
+2026-11-20 22:59:33,466 [INFO] - # 161 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969051319817000_315969051420013000.npz...
+2026-11-20 22:59:33,583 [INFO] - [Ep 0] [Loss: 0.50846]  Metrics: flow 1 --> flow 2 [EPE: 1.267] [Acc strict: 0.000%] [Acc relax: 0.092%] [Angle error (rad): 2.379] [Outl.: 100.000%]
+2026-11-20 22:59:34,315 [INFO] - [Ep 50] [Loss: 0.12220]  Metrics: flow 1 --> flow 2 [EPE: 0.108] [Acc strict: 78.495%] [Acc relax: 91.549%] [Angle error (rad): 0.198] [Outl.: 8.451%]
+2026-11-20 22:59:35,311 [INFO] - None
+2026-11-20 22:59:35,327 [INFO] - # 162 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969052319783000_315969052419980000.npz...
+2026-11-20 22:59:35,447 [INFO] - [Ep 0] [Loss: 0.30754]  Metrics: flow 1 --> flow 2 [EPE: 0.874] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.937] [Outl.: 100.000%]
+2026-11-20 22:59:41,008 [INFO] - [Ep 50] [Loss: 0.09827]  Metrics: flow 1 --> flow 2 [EPE: 0.105] [Acc strict: 72.936%] [Acc relax: 91.121%] [Angle error (rad): 0.204] [Outl.: 8.879%]
+2026-11-20 22:59:41,829 [INFO] - [Ep 100] [Loss: 0.08802]  Metrics: flow 1 --> flow 2 [EPE: 0.058] [Acc strict: 71.088%] [Acc relax: 90.817%] [Angle error (rad): 0.145] [Outl.: 10.426%]
+2026-11-20 22:59:41,921 [INFO] - None
+2026-11-20 22:59:41,938 [INFO] - # 163 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969053319613000_315969053419810000.npz...
+2026-11-20 22:59:42,108 [INFO] - [Ep 0] [Loss: 0.32661]  Metrics: flow 1 --> flow 2 [EPE: 1.110] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.702] [Outl.: 100.000%]
+2026-11-20 22:59:42,949 [INFO] - [Ep 50] [Loss: 0.09447]  Metrics: flow 1 --> flow 2 [EPE: 0.179] [Acc strict: 19.402%] [Acc relax: 72.762%] [Angle error (rad): 0.282] [Outl.: 27.238%]
+2026-11-20 22:59:43,230 [INFO] - None
+2026-11-20 22:59:43,247 [INFO] - # 164 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969054319717000_315969054419250000.npz...
+2026-11-20 22:59:43,335 [INFO] - [Ep 0] [Loss: 0.30316]  Metrics: flow 1 --> flow 2 [EPE: 1.123] [Acc strict: 0.055%] [Acc relax: 0.346%] [Angle error (rad): 2.366] [Outl.: 100.000%]
+2026-11-20 22:59:44,107 [INFO] - [Ep 50] [Loss: 0.10513]  Metrics: flow 1 --> flow 2 [EPE: 0.222] [Acc strict: 41.019%] [Acc relax: 50.501%] [Angle error (rad): 0.383] [Outl.: 49.499%]
+2026-11-20 22:59:44,794 [INFO] - None
+2026-11-20 22:59:44,811 [INFO] - # 165 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969055319683000_315969055419880000.npz...
+2026-11-20 22:59:45,195 [INFO] - [Ep 0] [Loss: 0.41041]  Metrics: flow 1 --> flow 2 [EPE: 0.975] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.553] [Outl.: 100.000%]
+2026-11-20 22:59:46,512 [INFO] - [Ep 50] [Loss: 0.12697]  Metrics: flow 1 --> flow 2 [EPE: 0.197] [Acc strict: 38.651%] [Acc relax: 72.211%] [Angle error (rad): 0.368] [Outl.: 28.940%]
+2026-11-20 22:59:48,038 [INFO] - [Ep 100] [Loss: 0.09772]  Metrics: flow 1 --> flow 2 [EPE: 0.074] [Acc strict: 79.255%] [Acc relax: 90.218%] [Angle error (rad): 0.074] [Outl.: 17.720%]
+2026-11-20 22:59:48,231 [INFO] - None
+2026-11-20 22:59:48,247 [INFO] - # 166 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969056319649000_315969056419846000.npz...
+2026-11-20 22:59:48,347 [INFO] - [Ep 0] [Loss: 0.37812]  Metrics: flow 1 --> flow 2 [EPE: 0.805] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.534] [Outl.: 100.000%]
+2026-11-20 22:59:49,431 [INFO] - [Ep 50] [Loss: 0.13976]  Metrics: flow 1 --> flow 2 [EPE: 0.170] [Acc strict: 51.546%] [Acc relax: 68.087%] [Angle error (rad): 0.261] [Outl.: 39.213%]
+2026-11-20 22:59:50,149 [INFO] - None
+2026-11-20 22:59:50,164 [INFO] - # 167 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969057319488000_315969057419684000.npz...
+2026-11-20 22:59:50,275 [INFO] - [Ep 0] [Loss: 0.56124]  Metrics: flow 1 --> flow 2 [EPE: 1.038] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.655] [Outl.: 100.000%]
+2026-11-20 22:59:50,811 [INFO] - None
+2026-11-20 22:59:50,825 [INFO] - # 168 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969058319583000_315969058419779000.npz...
+2026-11-20 22:59:50,924 [INFO] - [Ep 0] [Loss: 0.62642]  Metrics: flow 1 --> flow 2 [EPE: 1.027] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.528] [Outl.: 100.000%]
+2026-11-20 22:59:51,619 [INFO] - [Ep 50] [Loss: 0.11888]  Metrics: flow 1 --> flow 2 [EPE: 0.084] [Acc strict: 74.511%] [Acc relax: 92.139%] [Angle error (rad): 0.167] [Outl.: 13.797%]
+2026-11-20 22:59:52,334 [INFO] - [Ep 100] [Loss: 0.11039]  Metrics: flow 1 --> flow 2 [EPE: 0.073] [Acc strict: 75.134%] [Acc relax: 90.253%] [Angle error (rad): 0.123] [Outl.: 16.111%]
+2026-11-20 22:59:52,400 [INFO] - None
+2026-11-20 22:59:52,414 [INFO] - # 169 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969059319548000_315969059419745000.npz...
+2026-11-20 22:59:52,502 [INFO] - [Ep 0] [Loss: 0.73713]  Metrics: flow 1 --> flow 2 [EPE: 1.215] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.260] [Outl.: 100.000%]
+2026-11-20 22:59:53,237 [INFO] - [Ep 50] [Loss: 0.11157]  Metrics: flow 1 --> flow 2 [EPE: 0.122] [Acc strict: 46.020%] [Acc relax: 76.251%] [Angle error (rad): 0.201] [Outl.: 28.258%]
+2026-11-20 22:59:53,799 [INFO] - None
+2026-11-20 22:59:53,814 [INFO] - # 170 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969060319515000_315969060419712000.npz...
+2026-11-20 22:59:53,932 [INFO] - [Ep 0] [Loss: 0.55347]  Metrics: flow 1 --> flow 2 [EPE: 1.179] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.506] [Outl.: 100.000%]
+2026-11-20 22:59:54,638 [INFO] - [Ep 50] [Loss: 0.09998]  Metrics: flow 1 --> flow 2 [EPE: 0.083] [Acc strict: 86.033%] [Acc relax: 94.679%] [Angle error (rad): 0.161] [Outl.: 5.832%]
+2026-11-20 22:59:55,326 [INFO] - None
+2026-11-20 22:59:55,342 [INFO] - # 171 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969061320024000_315969061419557000.npz...
+2026-11-20 22:59:55,420 [INFO] - [Ep 0] [Loss: 0.36103]  Metrics: flow 1 --> flow 2 [EPE: 0.900] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.204] [Outl.: 100.000%]
+2026-11-20 22:59:57,108 [INFO] - None
+2026-11-20 22:59:57,133 [INFO] - # 172 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969062319448000_315969062419645000.npz...
+2026-11-20 22:59:57,208 [INFO] - [Ep 0] [Loss: 0.32735]  Metrics: flow 1 --> flow 2 [EPE: 0.970] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.834] [Outl.: 100.000%]
+2026-11-20 22:59:57,996 [INFO] - [Ep 50] [Loss: 0.08559]  Metrics: flow 1 --> flow 2 [EPE: 0.115] [Acc strict: 35.871%] [Acc relax: 86.207%] [Angle error (rad): 0.119] [Outl.: 21.320%]
+2026-11-20 23:00:02,053 [INFO] - None
+2026-11-20 23:00:02,073 [INFO] - # 173 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969063320078000_315969063419611000.npz...
+2026-11-20 23:00:02,152 [INFO] - [Ep 0] [Loss: 0.33042]  Metrics: flow 1 --> flow 2 [EPE: 1.101] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.308] [Outl.: 100.000%]
+2026-11-20 23:00:02,934 [INFO] - [Ep 50] [Loss: 0.09039]  Metrics: flow 1 --> flow 2 [EPE: 0.112] [Acc strict: 58.781%] [Acc relax: 90.103%] [Angle error (rad): 0.101] [Outl.: 9.925%]
+2026-11-20 23:00:03,818 [INFO] - [Ep 100] [Loss: 0.06969]  Metrics: flow 1 --> flow 2 [EPE: 0.077] [Acc strict: 52.934%] [Acc relax: 80.578%] [Angle error (rad): 0.106] [Outl.: 20.358%]
+2026-11-20 23:00:03,994 [INFO] - None
+2026-11-20 23:00:04,015 [INFO] - # 174 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969064320044000_315969064419577000.npz...
+2026-11-20 23:00:04,065 [INFO] - [Ep 0] [Loss: 0.37467]  Metrics: flow 1 --> flow 2 [EPE: 1.010] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.390] [Outl.: 100.000%]
+2026-11-20 23:00:04,795 [INFO] - None
+2026-11-20 23:00:04,815 [INFO] - # 175 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969065319896000_315969065420093000.npz...
+2026-11-20 23:00:04,868 [INFO] - [Ep 0] [Loss: 0.46765]  Metrics: flow 1 --> flow 2 [EPE: 1.447] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.303] [Outl.: 100.000%]
+2026-11-20 23:00:05,714 [INFO] - [Ep 50] [Loss: 0.06881]  Metrics: flow 1 --> flow 2 [EPE: 0.056] [Acc strict: 91.879%] [Acc relax: 95.917%] [Angle error (rad): 0.067] [Outl.: 4.114%]
+2026-11-20 23:00:07,961 [INFO] - [Ep 100] [Loss: 0.06241]  Metrics: flow 1 --> flow 2 [EPE: 0.067] [Acc strict: 75.472%] [Acc relax: 94.605%] [Angle error (rad): 0.079] [Outl.: 5.425%]
+2026-11-20 23:00:08,047 [INFO] - None
+2026-11-20 23:00:08,068 [INFO] - # 176 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969066319314000_315969066419511000.npz...
+2026-11-20 23:00:08,118 [INFO] - [Ep 0] [Loss: 0.21968]  Metrics: flow 1 --> flow 2 [EPE: 0.945] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.276] [Outl.: 100.000%]
+2026-11-20 23:00:10,931 [INFO] - [Ep 50] [Loss: 0.05795]  Metrics: flow 1 --> flow 2 [EPE: 0.049] [Acc strict: 93.994%] [Acc relax: 95.881%] [Angle error (rad): 0.074] [Outl.: 4.154%]
+2026-11-20 23:00:11,248 [INFO] - None
+2026-11-20 23:00:11,268 [INFO] - # 177 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969067319944000_315969067420141000.npz...
+2026-11-20 23:00:11,339 [INFO] - [Ep 0] [Loss: 0.26805]  Metrics: flow 1 --> flow 2 [EPE: 1.171] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.531] [Outl.: 100.000%]
+2026-11-20 23:00:12,147 [INFO] - [Ep 50] [Loss: 0.06242]  Metrics: flow 1 --> flow 2 [EPE: 0.066] [Acc strict: 90.479%] [Acc relax: 94.808%] [Angle error (rad): 0.115] [Outl.: 5.366%]
+2026-11-20 23:00:12,722 [INFO] - None
+2026-11-20 23:00:12,741 [INFO] - # 178 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969068319396000_315969068419593000.npz...
+2026-11-20 23:00:12,798 [INFO] - [Ep 0] [Loss: 0.25573]  Metrics: flow 1 --> flow 2 [EPE: 0.724] [Acc strict: 0.000%] [Acc relax: 0.007%] [Angle error (rad): 0.875] [Outl.: 99.998%]
+2026-11-20 23:00:13,607 [INFO] - [Ep 50] [Loss: 0.07599]  Metrics: flow 1 --> flow 2 [EPE: 0.113] [Acc strict: 68.659%] [Acc relax: 80.155%] [Angle error (rad): 0.180] [Outl.: 21.870%]
+2026-11-20 23:00:13,817 [INFO] - None
+2026-11-20 23:00:13,835 [INFO] - # 179 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969069319771000_315969069419304000.npz...
+2026-11-20 23:00:13,893 [INFO] - [Ep 0] [Loss: 0.21435]  Metrics: flow 1 --> flow 2 [EPE: 0.745] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.007] [Outl.: 100.000%]
+2026-11-20 23:00:14,708 [INFO] - [Ep 50] [Loss: 0.07980]  Metrics: flow 1 --> flow 2 [EPE: 0.133] [Acc strict: 68.355%] [Acc relax: 85.093%] [Angle error (rad): 0.218] [Outl.: 18.512%]
+2026-11-20 23:00:14,848 [INFO] - None
+2026-11-20 23:00:14,866 [INFO] - # 180 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969070319844000_315969070420040000.npz...
+2026-11-20 23:00:14,946 [INFO] - [Ep 0] [Loss: 0.35569]  Metrics: flow 1 --> flow 2 [EPE: 1.185] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.359] [Outl.: 100.000%]
+2026-11-20 23:00:15,747 [INFO] - [Ep 50] [Loss: 0.07590]  Metrics: flow 1 --> flow 2 [EPE: 0.136] [Acc strict: 52.941%] [Acc relax: 85.358%] [Angle error (rad): 0.188] [Outl.: 21.403%]
+2026-11-20 23:00:17,940 [INFO] - [Ep 100] [Loss: 0.06427]  Metrics: flow 1 --> flow 2 [EPE: 0.119] [Acc strict: 52.796%] [Acc relax: 80.605%] [Angle error (rad): 0.094] [Outl.: 26.981%]
+2026-11-20 23:00:18,327 [INFO] - None
+2026-11-20 23:00:18,347 [INFO] - # 181 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969071319810000_315969071419343000.npz...
+2026-11-20 23:00:18,620 [INFO] - [Ep 0] [Loss: 0.25373]  Metrics: flow 1 --> flow 2 [EPE: 0.727] [Acc strict: 0.000%] [Acc relax: 1.494%] [Angle error (rad): 1.473] [Outl.: 100.000%]
+2026-11-20 23:00:19,416 [INFO] - None
+2026-11-20 23:00:19,436 [INFO] - # 182 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969072319931000_315969072420128000.npz...
+2026-11-20 23:00:19,500 [INFO] - [Ep 0] [Loss: 0.27886]  Metrics: flow 1 --> flow 2 [EPE: 0.812] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.042] [Outl.: 100.000%]
+2026-11-20 23:00:20,324 [INFO] - [Ep 50] [Loss: 0.07627]  Metrics: flow 1 --> flow 2 [EPE: 0.060] [Acc strict: 84.325%] [Acc relax: 94.065%] [Angle error (rad): 0.087] [Outl.: 11.725%]
+2026-11-20 23:00:20,355 [INFO] - None
+2026-11-20 23:00:20,374 [INFO] - # 183 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969073319643000_315969073419176000.npz...
+2026-11-20 23:00:20,448 [INFO] - [Ep 0] [Loss: 0.42270]  Metrics: flow 1 --> flow 2 [EPE: 0.815] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.534] [Outl.: 100.000%]
+2026-11-20 23:00:21,230 [INFO] - [Ep 50] [Loss: 0.07083]  Metrics: flow 1 --> flow 2 [EPE: 0.056] [Acc strict: 71.183%] [Acc relax: 92.172%] [Angle error (rad): 0.072] [Outl.: 15.303%]
+2026-11-20 23:00:21,853 [INFO] - None
+2026-11-20 23:00:21,875 [INFO] - # 184 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969074319709000_315969074423951000.npz...
+2026-11-20 23:00:21,948 [INFO] - [Ep 0] [Loss: 0.29175]  Metrics: flow 1 --> flow 2 [EPE: 0.765] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.108] [Outl.: 100.000%]
+2026-11-20 23:00:22,695 [INFO] - [Ep 50] [Loss: 0.07205]  Metrics: flow 1 --> flow 2 [EPE: 0.059] [Acc strict: 73.059%] [Acc relax: 88.102%] [Angle error (rad): 0.085] [Outl.: 22.392%]
+2026-11-20 23:00:23,443 [INFO] - None
+2026-11-20 23:00:23,513 [INFO] - # 185 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969075319676000_315969075419872000.npz...
+2026-11-20 23:00:23,579 [INFO] - [Ep 0] [Loss: 0.19020]  Metrics: flow 1 --> flow 2 [EPE: 0.482] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.065] [Outl.: 100.000%]
+2026-11-20 23:00:24,402 [INFO] - [Ep 50] [Loss: 0.06845]  Metrics: flow 1 --> flow 2 [EPE: 0.041] [Acc strict: 87.299%] [Acc relax: 95.452%] [Angle error (rad): 0.082] [Outl.: 16.989%]
+2026-11-20 23:00:24,864 [INFO] - None
+2026-11-20 23:00:24,909 [INFO] - # 186 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969076319805000_315969076420002000.npz...
+2026-11-20 23:00:24,975 [INFO] - [Ep 0] [Loss: 0.33227]  Metrics: flow 1 --> flow 2 [EPE: 0.677] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.341] [Outl.: 100.000%]
+2026-11-20 23:00:25,633 [INFO] - None
+2026-11-20 23:00:25,651 [INFO] - # 187 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969077319515000_315969077419712000.npz...
+2026-11-20 23:00:25,719 [INFO] - [Ep 0] [Loss: 0.15686]  Metrics: flow 1 --> flow 2 [EPE: 0.252] [Acc strict: 0.000%] [Acc relax: 0.378%] [Angle error (rad): 0.773] [Outl.: 100.000%]
+2026-11-20 23:00:26,394 [INFO] - None
+2026-11-20 23:00:26,413 [INFO] - # 188 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969078319575000_315969078419771000.npz...
+2026-11-20 23:00:26,483 [INFO] - [Ep 0] [Loss: 0.18652]  Metrics: flow 1 --> flow 2 [EPE: 0.363] [Acc strict: 0.000%] [Acc relax: 1.066%] [Angle error (rad): 1.528] [Outl.: 100.000%]
+2026-11-20 23:00:27,110 [INFO] - None
+2026-11-20 23:00:27,131 [INFO] - # 189 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969079319541000_315969079419738000.npz...
+2026-11-20 23:00:27,208 [INFO] - [Ep 0] [Loss: 0.25680]  Metrics: flow 1 --> flow 2 [EPE: 0.555] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.136] [Outl.: 100.000%]
+2026-11-20 23:00:28,915 [INFO] - None
+2026-11-20 23:00:28,945 [INFO] - # 190 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd5bb988-092e-396c-8f33-e30969c98535/315969080219483000_315969080319680000.npz...
+2026-11-20 23:00:29,020 [INFO] - [Ep 0] [Loss: 0.30880]  Metrics: flow 1 --> flow 2 [EPE: 0.815] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.548] [Outl.: 100.000%]
+2026-11-20 23:00:29,743 [INFO] - None
+2026-11-20 23:00:29,766 [INFO] - # 191 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/cd64733a-dd8a-3bdf-b46a-b7144226168a/315966785020539000_315966785120072000.npz...
+2026-11-20 23:00:29,847 [INFO] - [Ep 0] [Loss: 0.13188]  Metrics: flow 1 --> flow 2 [EPE: 0.252] [Acc strict: 0.000%] [Acc relax: 9.685%] [Angle error (rad): 1.850] [Outl.: 100.000%]
+2026-11-20 23:00:31,321 [INFO] - None
+2026-11-20 23:00:31,345 [INFO] - # 192 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/e9a96218-365b-3ecd-a800-ed2c4c306c78/315973825720499000_315973825820032000.npz...
+2026-11-20 23:00:31,392 [INFO] - [Ep 0] [Loss: 0.14366]  Metrics: flow 1 --> flow 2 [EPE: 0.312] [Acc strict: 0.000%] [Acc relax: 8.987%] [Angle error (rad): 1.004] [Outl.: 100.000%]
+2026-11-20 23:00:31,662 [INFO] - None
+2026-11-20 23:00:31,685 [INFO] - # 193 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/e9a96218-365b-3ecd-a800-ed2c4c306c78/315973826720331000_315973826819863000.npz...
+2026-11-20 23:00:31,734 [INFO] - [Ep 0] [Loss: 0.10944]  Metrics: flow 1 --> flow 2 [EPE: 0.215] [Acc strict: 1.443%] [Acc relax: 41.560%] [Angle error (rad): 1.656] [Outl.: 100.000%]
+2026-11-20 23:00:32,021 [INFO] - None
+2026-11-20 23:00:32,044 [INFO] - # 194 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/e9a96218-365b-3ecd-a800-ed2c4c306c78/315973827719788000_315973827819985000.npz...
+2026-11-20 23:00:32,090 [INFO] - [Ep 0] [Loss: 0.06847]  Metrics: flow 1 --> flow 2 [EPE: 0.149] [Acc strict: 6.294%] [Acc relax: 42.758%] [Angle error (rad): 1.205] [Outl.: 100.000%]
+2026-11-20 23:00:32,462 [INFO] - None
+2026-11-20 23:00:32,485 [INFO] - # 195 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/e9a96218-365b-3ecd-a800-ed2c4c306c78/315973828720428000_315973828819961000.npz...
+2026-11-20 23:00:32,534 [INFO] - [Ep 0] [Loss: 0.10355]  Metrics: flow 1 --> flow 2 [EPE: 0.232] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.774] [Outl.: 100.000%]
+2026-11-20 23:00:32,954 [INFO] - None
+2026-11-20 23:00:32,972 [INFO] - # 196 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968449319923000_315968449420120000.npz...
+2026-11-20 23:00:33,032 [INFO] - [Ep 0] [Loss: 0.28544]  Metrics: flow 1 --> flow 2 [EPE: 1.112] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.822] [Outl.: 100.000%]
+2026-11-20 23:00:33,812 [INFO] - [Ep 50] [Loss: 0.06610]  Metrics: flow 1 --> flow 2 [EPE: 0.079] [Acc strict: 45.655%] [Acc relax: 92.049%] [Angle error (rad): 0.050] [Outl.: 7.951%]
+2026-11-20 23:00:34,159 [INFO] - None
+2026-11-20 23:00:34,202 [INFO] - # 197 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968450320049000_315968450420245000.npz...
+2026-11-20 23:00:34,256 [INFO] - [Ep 0] [Loss: 0.30395]  Metrics: flow 1 --> flow 2 [EPE: 1.373] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.599] [Outl.: 100.000%]
+2026-11-20 23:00:35,101 [INFO] - [Ep 50] [Loss: 0.05250]  Metrics: flow 1 --> flow 2 [EPE: 0.061] [Acc strict: 51.153%] [Acc relax: 95.681%] [Angle error (rad): 0.036] [Outl.: 4.319%]
+2026-11-20 23:00:35,327 [INFO] - None
+2026-11-20 23:00:35,348 [INFO] - # 198 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968451319771000_315968451419968000.npz...
+2026-11-20 23:00:35,399 [INFO] - [Ep 0] [Loss: 0.31200]  Metrics: flow 1 --> flow 2 [EPE: 1.019] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.254] [Outl.: 100.000%]
+2026-11-20 23:00:36,150 [INFO] - [Ep 50] [Loss: 0.05295]  Metrics: flow 1 --> flow 2 [EPE: 0.037] [Acc strict: 86.092%] [Acc relax: 98.272%] [Angle error (rad): 0.022] [Outl.: 1.941%]
+2026-11-20 23:00:36,332 [INFO] - None
+2026-11-20 23:00:36,353 [INFO] - # 199 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968452319859000_315968452420056000.npz...
+2026-11-20 23:00:36,417 [INFO] - [Ep 0] [Loss: 0.14283]  Metrics: flow 1 --> flow 2 [EPE: 0.802] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.629] [Outl.: 100.000%]
+2026-11-20 23:00:38,244 [INFO] - [Ep 50] [Loss: 0.05361]  Metrics: flow 1 --> flow 2 [EPE: 0.033] [Acc strict: 85.022%] [Acc relax: 95.227%] [Angle error (rad): 0.015] [Outl.: 4.944%]
+2026-11-20 23:00:38,254 [INFO] - None
+2026-11-20 23:00:38,274 [INFO] - # 200 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968453319837000_315968453420034000.npz...
+2026-11-20 23:00:38,346 [INFO] - [Ep 0] [Loss: 0.17401]  Metrics: flow 1 --> flow 2 [EPE: 1.091] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.058] [Outl.: 100.000%]
+2026-11-20 23:00:40,027 [INFO] - [Ep 50] [Loss: 0.05888]  Metrics: flow 1 --> flow 2 [EPE: 0.059] [Acc strict: 43.766%] [Acc relax: 96.362%] [Angle error (rad): 0.036] [Outl.: 3.676%]
+2026-11-20 23:00:42,557 [INFO] - None
+2026-11-20 23:00:42,587 [INFO] - # 201 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968454319966000_315968454420162000.npz...
+2026-11-20 23:00:42,651 [INFO] - [Ep 0] [Loss: 0.15696]  Metrics: flow 1 --> flow 2 [EPE: 0.930] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.605] [Outl.: 100.000%]
+2026-11-20 23:00:43,458 [INFO] - [Ep 50] [Loss: 0.05700]  Metrics: flow 1 --> flow 2 [EPE: 0.042] [Acc strict: 83.501%] [Acc relax: 96.865%] [Angle error (rad): 0.022] [Outl.: 3.889%]
+2026-11-20 23:00:43,648 [INFO] - None
+2026-11-20 23:00:43,668 [INFO] - # 202 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968455319687000_315968455419884000.npz...
+2026-11-20 23:00:43,738 [INFO] - [Ep 0] [Loss: 0.24812]  Metrics: flow 1 --> flow 2 [EPE: 0.921] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.562] [Outl.: 100.000%]
+2026-11-20 23:00:46,296 [INFO] - [Ep 50] [Loss: 0.07056]  Metrics: flow 1 --> flow 2 [EPE: 0.095] [Acc strict: 65.251%] [Acc relax: 90.126%] [Angle error (rad): 0.039] [Outl.: 16.480%]
+2026-11-20 23:00:46,907 [INFO] - None
+2026-11-20 23:00:46,929 [INFO] - # 203 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968456320437000_315968456419970000.npz...
+2026-11-20 23:00:47,003 [INFO] - [Ep 0] [Loss: 0.22072]  Metrics: flow 1 --> flow 2 [EPE: 0.877] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.346] [Outl.: 100.000%]
+2026-11-20 23:00:47,823 [INFO] - None
+2026-11-20 23:00:47,842 [INFO] - # 204 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968457319752000_315968457419948000.npz...
+2026-11-20 23:00:47,915 [INFO] - [Ep 0] [Loss: 0.26585]  Metrics: flow 1 --> flow 2 [EPE: 0.891] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.424] [Outl.: 100.000%]
+2026-11-20 23:00:48,747 [INFO] - [Ep 50] [Loss: 0.08661]  Metrics: flow 1 --> flow 2 [EPE: 0.097] [Acc strict: 70.564%] [Acc relax: 86.587%] [Angle error (rad): 0.052] [Outl.: 22.403%]
+2026-11-20 23:00:50,245 [INFO] - None
+2026-11-20 23:00:50,263 [INFO] - # 205 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968458319879000_315968458420076000.npz...
+2026-11-20 23:00:50,360 [INFO] - [Ep 0] [Loss: 0.30269]  Metrics: flow 1 --> flow 2 [EPE: 0.608] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.332] [Outl.: 100.000%]
+2026-11-20 23:00:53,116 [INFO] - [Ep 50] [Loss: 0.08332]  Metrics: flow 1 --> flow 2 [EPE: 0.092] [Acc strict: 54.383%] [Acc relax: 86.943%] [Angle error (rad): 0.082] [Outl.: 87.147%]
+2026-11-20 23:00:53,157 [INFO] - None
+2026-11-20 23:00:53,174 [INFO] - # 206 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968459319602000_315968459419798000.npz...
+2026-11-20 23:00:53,286 [INFO] - [Ep 0] [Loss: 0.30477]  Metrics: flow 1 --> flow 2 [EPE: 0.523] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 0.640] [Outl.: 100.000%]
+2026-11-20 23:00:54,031 [INFO] - [Ep 50] [Loss: 0.08864]  Metrics: flow 1 --> flow 2 [EPE: 0.074] [Acc strict: 75.316%] [Acc relax: 87.158%] [Angle error (rad): 0.093] [Outl.: 31.276%]
+2026-11-20 23:00:54,208 [INFO] - None
+2026-11-20 23:00:54,223 [INFO] - # 207 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968460320351000_315968460420548000.npz...
+2026-11-20 23:00:54,331 [INFO] - [Ep 0] [Loss: 0.44260]  Metrics: flow 1 --> flow 2 [EPE: 0.748] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.490] [Outl.: 100.000%]
+2026-11-20 23:00:55,032 [INFO] - [Ep 50] [Loss: 0.11702]  Metrics: flow 1 --> flow 2 [EPE: 0.088] [Acc strict: 55.637%] [Acc relax: 83.303%] [Angle error (rad): 0.074] [Outl.: 28.760%]
+2026-11-20 23:00:55,594 [INFO] - None
+2026-11-20 23:00:55,609 [INFO] - # 208 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968461319666000_315968461419862000.npz...
+2026-11-20 23:00:55,688 [INFO] - [Ep 0] [Loss: 0.76635]  Metrics: flow 1 --> flow 2 [EPE: 1.380] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.449] [Outl.: 100.000%]
+2026-11-20 23:00:56,420 [INFO] - [Ep 50] [Loss: 0.13147]  Metrics: flow 1 --> flow 2 [EPE: 0.121] [Acc strict: 36.223%] [Acc relax: 80.988%] [Angle error (rad): 0.181] [Outl.: 54.126%]
+2026-11-20 23:00:56,898 [INFO] - None
+2026-11-20 23:00:56,914 [INFO] - # 209 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968462319794000_315968462419991000.npz...
+2026-11-20 23:00:56,983 [INFO] - [Ep 0] [Loss: 0.70075]  Metrics: flow 1 --> flow 2 [EPE: 1.324] [Acc strict: 4.373%] [Acc relax: 10.199%] [Angle error (rad): 1.577] [Outl.: 100.000%]
+2026-11-20 23:00:58,039 [INFO] - [Ep 50] [Loss: 0.11551]  Metrics: flow 1 --> flow 2 [EPE: 0.125] [Acc strict: 35.676%] [Acc relax: 90.462%] [Angle error (rad): 0.173] [Outl.: 40.814%]
+2026-11-20 23:00:58,233 [INFO] - None
+2026-11-20 23:00:58,250 [INFO] - # 210 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968463319518000_315968463419714000.npz...
+2026-11-20 23:00:58,317 [INFO] - [Ep 0] [Loss: 0.53406]  Metrics: flow 1 --> flow 2 [EPE: 1.014] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 1.902] [Outl.: 100.000%]
+2026-11-20 23:00:59,729 [INFO] - [Ep 50] [Loss: 0.07539]  Metrics: flow 1 --> flow 2 [EPE: 0.119] [Acc strict: 46.674%] [Acc relax: 73.617%] [Angle error (rad): 0.092] [Outl.: 46.182%]
+2026-11-20 23:01:00,114 [INFO] - None
+2026-11-20 23:01:00,138 [INFO] - # 211 Working on sample: /root/autodl-tmp/ai206-fastnsf-iccv2023/data/argoverse/val/f9fa3960-537f-3151-a1a3-37a9c0d6d7f7/315968464320265000_315968464420462000.npz...
+2026-11-20 23:01:00,207 [INFO] - [Ep 0] [Loss: 0.33521]  Metrics: flow 1 --> flow 2 [EPE: 0.810] [Acc strict: 0.000%] [Acc relax: 0.000%] [Angle error (rad): 2.006] [Outl.: 100.000%]
+2026-11-20 23:01:00,811 [INFO] - None
+2026-11-20 23:01:00,811 [INFO] - None
+2026-11-20 23:01:00,822 [INFO] - loss                      0.080746
+EPE3D                     0.069780
+acc3d_strict              0.810544
+acc3d_relax               0.908606
+angle_error               0.282129
+outlier                   0.302597
+time                      1.626627
+epoch                    51.981132
+solver_time               0.754618
+pre_compute_time          0.070317
+build_dt_time             0.061858
+dt_query_time             0.064333
+avg_dt_query_time         0.001168
+network_time              0.080374
+avg_net_time              0.001457
+net_backward_time         0.315134
+avg_net_backward_time     0.005593
+dtype: float64
+2026-11-20 23:01:00,825 [INFO] - Finish optimization!

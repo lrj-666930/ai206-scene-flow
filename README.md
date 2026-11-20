@@ -1,5 +1,7 @@
 # AI206 场景流估计
 
+**[FastNSF 原论文表 2 复现](docs/fastnsf/paper-table2/README.md)** · ICCV 2023 Argoverse 全点云 Ours，212/212 样本完成。包含论文对照、逐样本证据和重跑命令。
+
 两人小组分别负责 FastNSF 和 SeFlow。两种方法都已完成 **AV2 Sensor demo val 单场景、31 对帧**，成功 31 对、失败 0 对。场景为 25e5c600-36fe-3245-9cc0-40ef91620c22，帧清单一致，纳秒时间戳保持精确字符串。归档预测已通过 CPU 复算，真值仅用于评价、绘图和事后诊断。
 
 | 方法 | 已完成工作 | 当前限制 |
