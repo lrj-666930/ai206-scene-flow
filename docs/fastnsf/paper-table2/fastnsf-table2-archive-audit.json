@@ -1,0 +1,10 @@
+{
+  "author_download": "https://drive.google.com/file/d/1qyTaLz1_CTF3IB1gr3XpIiIDh6klQOA4/view",
+  "source": "User identified this download as the author release; independently matched each NPZ to the local ZIP.",
+  "archive": "argoverse.zip",
+  "archive_bytes": 387905130,
+  "archive_sha256": "8bd0759fbf1847df729bdfb464b8aac58e1f0b41543b598f5683cc5380c445c5",
+  "identical_samples": 212,
+  "scenes": 18,
+  "layout": "val/<scene>/<timestamp0>_<timestamp1>.npz"
+}

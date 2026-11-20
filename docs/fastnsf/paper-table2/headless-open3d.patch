@@ -1,0 +1,18 @@
+--- a/optimization.py
++++ b/optimization.py
+@@ -11,7 +11,6 @@
+ import matplotlib.pyplot as plt
+ import numpy as np
+ import FastGeodis
+-import open3d as o3d
+ import pandas as pd
+ import torch
+ import torch.nn as nn
+@@ -527,6 +526,7 @@
+     
+     # NOTE: visualization
+     if options.visualize:
++        import open3d as o3d
+         fig = plt.figure(figsize=(13, 5))
+         ax = fig.gca()
+         ax.plot(total_losses, label="loss")
