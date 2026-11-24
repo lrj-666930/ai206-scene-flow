@@ -1,0 +1,82 @@
+SeFlow MUSA复现实验阶段报告（完整验证仍在运行）
+日期：2026-11-24
+服务器root@connect.sha1.seetacloud.com:16111；独立目录/root/autodl-tmp/seflow-musa-20261124。
+
+1 原始实验设置与本次范围
+论文数据包含AV2 Sensor和Waymo；AV2额外LiDAR用于数据量消融。
+本轮按用户同意的50GB方案执行AV2 Sensor官方完整val上的官方权重评估；不是重新训练、不是Waymo复现、不是在线test提交。
+权重实际保存配置：DeFlow backbone、GRU、num_iters=2、xy voxel=0.2m、range=[-51.2,-51.2,-2.8,51.2,51.2,3.2]、grid=[512,512,1]；15epochs、lr=2e-4、4GPU、per-rank batch_size16，名义总batch64；seed42069；四项SeFlow损失权重均1。上述是权重中的作者训练配置，本次没有执行该训练。
+论文主设置50epochs、总batch80、lr2e-6与该更新榜单模型有区别。不能将官方发布权重称为主设置重新训练所得。
+
+2 数据
+官方来源https://argoverse.s3.amazonaws.com/datasets/av2/sensor/val/。
+官方掩码https://argoverse.s3.amazonaws.com/tasks/3d_scene_flow/zips/val-masks.zip。
+150个场景、23547原始扫描；官方v1掩码4680评估起始帧。
+先导场景20dd185d-b4eb-3024-a17a-b4e5d8b15b65，真实val场景；204个必需文件，187655252字节；文件长度及32位ETag的MD5核验通过。
+官方预处理生成197帧HDF5，469876419字节；首帧88253x3点云。
+先导评估40个官方指定起始帧，无重复，保存每帧v1指标及v2桶统计。
+完整掩码ZIP大小40445895字节，ZIP CRC检查通过（4830条含150目录、4680文件）。
+没有使用demo训练集或替代数据集。
+
+3 环境
+Ubuntu22.04.5；XeonGold6430，实例15核/100GiB；MTTS4000 48GiB；MUSA5.2.0，驱动5.2.0-server。
+Python3.10.12，torch/torch_musa2.11.0.post1；venv --system-site-packages复用镜像MUSA PyTorch，独立安装项目依赖，没有替换系统PyTorch。
+numpy1.25.0、opencv-python4.8.1.78、av2 0.2.1、h5py3.10.0、hydra-core1.3.2等；完整freeze在证据包。
+初次venv缺ensurepip，改用--without-pip后复用系统pip；初次解析引入numpy2造成ABI警告，已固定回1.25；相关日志保留。
+Lightning2.0.1在此镜像存在依赖冲突；实际评估直接调用官方DeFlow、HDF5Dataset、位姿函数与原指标函数，不使用Lightning调度。不能称原训练框架环境完全一致。
+
+4 官方实现与适配
+源码固定5a830606b39c00da6a1827a8490084c8e84fec0e，原副本保留source/SeFlow-original。
+编译环境PYTORCH_NVCC指向/usr/local/musa/tools/musamapping/mcc_wrapper。
+改动1：scatter_points_cuda_kernel.cuh增加本地SEFLOW_MUSA_PORT条件，启用已有native atomicAdd分支；避免依赖NVIDIA __CUDA_ARCH__而函数未定义。
+改动2：cudabind.cpp四个CUDA注册项改为PrivateUse1，使实际MUSA设备能分派到同一算子。
+改动3：Chamfer原内核部分线程在__syncthreads前return，在MUSA小输入测试运行超过240秒；已终止该测试。将无效线程保留参与块同步、将其点读取置零且禁止输出写入。有效点最近邻公式不变。修复后的前向与反向测试通过。
+部署：扩展.so放入独立环境的site-packages；Module.to('musa')避免镜像Tensor.cuda签名兼容问题。
+模型结构、GRU、损失公式、预处理算法和评估每帧函数未替换。适配补丁包含在证据包。
+评估调度脚本新增，按原trainer中eval_only_step_的流程调用原组件；尚未与NVIDIA同输入结果做数值等价对照，不能宣称跨后端等价已证明。
+
+5 正式评估前验证
+体素化坐标测试通过；mean/sum/max聚合通过；梯度与人工参考一致。
+Chamfer两点例：双向距离[0.25,1.0]，loss=1.25；梯度有效，测试通过。
+官方DeFlow随机512点前向通过，输出512x3且数值有限。
+真实先导场景严格加载官方权重state_dict，通过40帧推理与评估。
+完整GPU显存峰值未专门采样；不能用简单模型前向声明原训练batch能够装下。
+未用合成点测试结果代替真实场景指标。
+
+6 模型权重
+作者发布https://huggingface.co/kin-zhang/OpenSceneFlow/resolve/main/seflow_best.ckpt。
+82887101字节；SHA256=9040ff180e925a8b0215a08ec470b97c6197aa8ceddf0f65f56932506b5ea9aa。
+本机和服务器两端核验通过，与官方HuggingFace LFS散列一致。
+服务器直连HF超时、Zenodo403，改为本机下载作者同一权重后SFTP断点上传；没有使用第三方权重替代。
+
+7 当前真实指标（只对应上述单场景40帧，不是全val）
+3-way EPE=0.07204800827804998 m。
+FD=0.15345071840320648 m；FS=0.031519636128491756 m；BS=0.031173670302451707 m。
+IoU=0.442588359912975。
+先导评估计时约17.03秒；这不是论文RTX3090上的计时实验，不能直接比较速度。
+不将该单场景结果与论文完整test或val数字计算复现差距。
+
+8 完整验证执行
+已启动nohup进程PID24725，日志logs/full-val.log；脚本scripts/full_val.py。
+目标150场景/4680官方帧；逐场景数据完整性核验、官方预处理、同一权重评估。
+逐帧统计保存reports/scenes/<scene>/per-frame.jsonl；场景结果result.json；核验结果数量后仅删除该脚本生成的临时HDF5，保留原始数据。
+最终重放官方OfficialMetrics累积器，核对所有帧集合与官方掩码完全相等，再输出reports/full-val-result.json。
+评估遵循每帧统计聚合，不平均场景最终分数；v2分桶按count合并。
+状态：已观测启动并开始首场景处理，尚未观测完整结束；无全val最终指标。
+该过程可能较长；nohup进程脱离SSH运行，但仍需检查失败状态与最终结果。不能承诺后台任务必然成功。
+
+9 与论文比较及未完成项
+原论文主训练设置未重跑；当前官方权重为更新榜单训练设置。
+本次GPU/框架后端偏离官方；已记录适配但未做NVIDIA对照。
+完整AV2验证结果待生成，匹配的作者验证参考值仍需核对；不能直接将AV2验证值与论文test表格比较。
+Waymo数据授权/实验、AV2额外LiDAR消融、全部消融、从头训练、test在线提交未完成。
+训练日志和本次新训练权重不存在；现有训练参数来自作者checkpoint元数据。
+
+交付物
+SeFlow-MUSA-pilot-result.json：已完成先导指标。
+SeFlow-MUSA-current-evidence.tar.gz：当前脚本、配置freeze、适配补丁、逐帧结果及检查日志（以下载成功的实际文件为准）。
+后续最终报告必须读取full-val-result.json和完整日志后更新，不能把本阶段报告当作复现完成证明。
+阶段更新：完整验证驱动已实际完成首个新增场景02678d04-cc9f-3148-9f95-1ba66347dff9，Three-way=0.04506608991401051，FD=0.09574165050089854，FS=0.03264076250243253，BS=0.006815856738700471。
+已观测SCENE_DONE并进入第二个待处理场景02a00399-3857-444e-8db3-a8f58489c394。
+加上40帧先导，当前已实际完成两个独立场景。驱动进度文件此时completed=1，因先导场景将在排序遍历到达时纳入。
+服务器完整验证进程PID24725仍在运行；本报告不是最终指标。

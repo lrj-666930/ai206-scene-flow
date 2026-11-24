@@ -1,0 +1,13 @@
+{
+  "scope": "single_scene_pilot_not_full_validation",
+  "samples": 40,
+  "metrics": {
+    "EPE_FD": 0.15345071840320648,
+    "EPE_BS": 0.031173670302451707,
+    "EPE_FS": 0.031519636128491756,
+    "IoU": 0.442588359912975,
+    "Three-way": 0.07204800827804998
+  },
+  "elapsed_seconds": 17.030675888061523,
+  "checkpoint_sha256": "9040ff180e925a8b0215a08ec470b97c6197aa8ceddf0f65f56932506b5ea9aa"
+}
