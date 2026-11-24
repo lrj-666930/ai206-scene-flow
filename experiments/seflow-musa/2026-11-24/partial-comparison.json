@@ -1,0 +1,18 @@
+{
+  "snapshot_date": "2026-11-24",
+  "status": "partial_not_full_validation",
+  "scenes": 4,
+  "frames": 134,
+  "metrics_m": {
+    "Three-way": 0.056577658874727516,
+    "EPE_FD": 0.12579618543184728,
+    "EPE_FS": 0.026818572562918405,
+    "EPE_BS": 0.01711821862941684
+  },
+  "paper_reference": {
+    "source": "https://arxiv.org/html/2407.01702v2#S5.T4",
+    "setting": "Table 4, 100% training data, 50 epochs, complete AV2 validation",
+    "metrics_m": {"Three-way": 0.059, "EPE_FD": 0.147, "EPE_FS": 0.026, "EPE_BS": 0.004}
+  },
+  "comparison_validity": "Descriptive comparison only: evaluation coverage, training configuration and backend differ."
+}
