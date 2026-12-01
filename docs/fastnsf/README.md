@@ -5,6 +5,7 @@
 - [结果表](results/SUMMARY.md) · [完整聚合指标](results/metrics.json) · [原始评价器输出节选](results/official-metrics.txt) · [逐对结果](results/per-pair.csv)
 - [典型样本](figures/typical_315966105460328000_315966105559861000.png) · [失败案例 1](figures/failure-1_315966113460081000_315966113560278000.png) · [失败案例 2](figures/failure-2_315966107460266000_315966107559799000.png)
 - [31 对帧清单](manifest.csv) · [真实加载器核查](results/data-validation.csv) · [SeFlow 对照待核事项](seflow-comparison.md)
+- [FastNSF 失败分析总览](results/failure-analysis/README.md) · 车辆 81 与 52 的归档复算、车辆 81 的三轮早停对照及完整证据索引。
 
 ## A1、A2 · 数据和运行
 

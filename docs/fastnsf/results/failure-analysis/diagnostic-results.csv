@@ -1,0 +1,7 @@
+run,group,scored_points,patience,forward_steps,optimizer_steps,export_step,stop_reason,mean_predicted_motion_m,vehicle_epe_m,seconds,timing_scope
+native,A,753,10,134,133,124,early_stopping,1.9248448610305786,0.09657306969165802,1.5714758187532425,instrumented_model
+native,B,753,50,277,276,227,early_stopping,1.9845623970031738,0.02626923657953739,2.40512615442276,instrumented_model
+fixed-dt,A,753,10,130,129,123,early_stopping,1.6151118278503418,0.3848430812358856,1.2631298750638962,instrumented_model
+fixed-dt,B,753,50,569,568,524,early_stopping,1.929517388343811,0.08215905725955963,4.927049547433853,instrumented_model
+sequence,A,753,10,22,21,18,early_stopping,0.005327064078301191,2.00394606590271,0.17479298263788223,optimization_loop
+sequence,B,753,50,180,179,130,early_stopping,1.3589136600494385,0.6631649136543274,1.410132922232151,optimization_loop

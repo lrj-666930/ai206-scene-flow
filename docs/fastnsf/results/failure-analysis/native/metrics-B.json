@@ -1,0 +1,70 @@
+{
+  "pair": {
+    "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "timestamp0": "315966113460081000",
+    "timestamp1": "315966113560278000"
+  },
+  "instance_id": 81,
+  "archived": {
+    "vehicle_points": 753,
+    "true_motion_mean_m": 1.999117136001587,
+    "predicted_motion_mean_m": 0.051007624715566635,
+    "vehicle_epe_m": 2.0354785919189453
+  },
+  "A": {
+    "vehicle_points": 753,
+    "true_motion_mean_m": 1.999117136001587,
+    "predicted_motion_mean_m": 1.9248448610305786,
+    "vehicle_epe_m": 0.09657306969165802,
+    "forward_steps": 134,
+    "optimizer_steps": 133,
+    "export_step": 124,
+    "stop_reason": "early_stopping",
+    "initial_loss": 0.1474217027425766,
+    "export_loss": 0.09516178071498871,
+    "last_loss": 0.09616411477327347,
+    "initial_weights_sha256": "bb1bff1706e6b96365be633a1e48e257fdfb630f3092d4855280d15f6221c1e5",
+    "distance_map_sha256": "1a14e7a688dacfb51fa0b94cc0973edc29801f06c3ea017b05948f4525f5e032",
+    "model_input_sha256": "a2ebdaca914f647a54e888c063ab938b51c1af498903ed7e667580f67f82e7f7",
+    "seed": 42069,
+    "early_patience": 10,
+    "min_delta": 5e-05,
+    "itr_num": 5000,
+    "model_seconds": 1.5714758187532425,
+    "process_wall_seconds": 17.662
+  },
+  "B": {
+    "vehicle_points": 753,
+    "true_motion_mean_m": 1.999117136001587,
+    "predicted_motion_mean_m": 1.9845623970031738,
+    "vehicle_epe_m": 0.02626923657953739,
+    "forward_steps": 277,
+    "optimizer_steps": 276,
+    "export_step": 227,
+    "stop_reason": "early_stopping",
+    "initial_loss": 0.1474202275276184,
+    "export_loss": 0.08638433367013931,
+    "last_loss": 0.08694877475500107,
+    "initial_weights_sha256": "bb1bff1706e6b96365be633a1e48e257fdfb630f3092d4855280d15f6221c1e5",
+    "distance_map_sha256": "fb38194996ac4248f7b732df4a085de18652d103fd0b7631cb6808dfce5b251e",
+    "model_input_sha256": "a2ebdaca914f647a54e888c063ab938b51c1af498903ed7e667580f67f82e7f7",
+    "seed": 42069,
+    "early_patience": 50,
+    "min_delta": 5e-05,
+    "itr_num": 5000,
+    "model_seconds": 2.40512615442276,
+    "process_wall_seconds": 18.39
+  },
+  "A_minus_archived_epe_m": -1.9389055222272873,
+  "B_minus_A": {
+    "forward_steps": 143,
+    "vehicle_epe_m": -0.07030383311212063,
+    "predicted_motion_mean_m": 0.059717535972595215,
+    "same_export_step": false,
+    "same_model_input": true,
+    "same_initial_weights": true,
+    "same_distance_map": false,
+    "common_prefix_loss_max_abs_delta": 0.01763661950826645,
+    "selected_flow_max_abs_delta_m": 0.2353973388671875
+  }
+}

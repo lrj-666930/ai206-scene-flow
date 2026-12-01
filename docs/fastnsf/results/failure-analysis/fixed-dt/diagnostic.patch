@@ -1,0 +1,69 @@
+--- a/src/models/fastnsf.py
++++ b/src/models/fastnsf.py
+@@ -112,6 +112,7 @@
+         if self.init_weight:
+             net.init_weights()
+         net.train()
++        initial_weights = [p.detach().clone() for p in net.parameters()]
+         self.timer[5].stop()
+ 
+         pc0 = dict2loss['pc0']
+@@ -128,12 +129,17 @@
+         
+         # NOTE: build DT map
+         dt = DT(pc1.clone().squeeze(0).to(device), (xmin_int, ymin_int, zmin_int), (xmax_int, ymax_int, zmax_int), self.grid_factor, device)
++        from trace_vehicle81 import use_locked_distance_map
++        dt.D = use_locked_distance_map(dt.D)
+         params = net.parameters()
+         best_forward = {'loss': torch.inf}
+ 
+         optimizer = torch.optim.Adam(params, lr=self.lr, weight_decay=0)
+         early_stopping = EarlyStopping(patience=self.early_patience, min_delta=self.min_delta)
+ 
++        losses = []
++        export_step = None
++        stopped = False
+         for itr_ in range(self.iteration_num):
+             optimizer.zero_grad()
+             self.timer[1].start("Network Time")
+@@ -148,11 +154,14 @@
+             loss = dt.torch_bilinear_distance(pc0_to_pc1.squeeze(0)).mean()
+             self.timer[2].stop()
+ 
++            losses.append(loss.detach())
+             if loss <= best_forward['loss']:
++                export_step = itr_ + 1
+                 best_forward['loss'] = loss.item()
+                 best_forward['flow'] = pc0_to_pc1 - pc0
+ 
+             if early_stopping.step(loss) and 'flow' in best_forward: # at least one step
++                stopped = True
+                 break
+ 
+             self.timer[3].start("Loss Backward")
+@@ -166,6 +175,12 @@
+         if self.verbose:
+             self.timer.print(random_colors=True, bold=True)
+ 
++        self.vehicle81_trace = dict(
++            losses=losses, export_step=export_step, stopped=stopped,
++            initial_weights=initial_weights, distance_map=dt.D.detach(), inputs=(pc0, pc1),
++            seed=torch.initial_seed(), patience=self.early_patience,
++            min_delta=self.min_delta, itr_num=self.iteration_num,
++        )
+         return best_forward
+     
+     def range_limit_(self, pc):
+--- a/src/runner.py
++++ b/src/runner.py
+@@ -150,6 +150,10 @@
+         res_dict = self.model(batch)
+         self.model.timer[12].stop()
+         model_seconds = end_model(self.device, start) if export else None
++        if export:
++            from trace_vehicle81 import write_trace
++            write_trace(export, self.model.vehicle81_trace)
++            del self.model.vehicle81_trace
+ 
+         # NOTE (Qingwen): Since val and test, we will force set batch_size = 1 
+         batch = {key: batch[key][0] for key in batch if len(batch[key])>0}
