@@ -1,0 +1,7 @@
+*.sh text eol=lf -whitespace
+*.py text eol=lf
+*.patch text eol=lf -whitespace
+*.diff text eol=lf -whitespace
+*.csv text eol=lf
+*.log -text -whitespace
+*.jsonl text eol=lf

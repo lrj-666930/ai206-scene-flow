@@ -1,0 +1,45 @@
+[93m--- WARNING [model]: VoteFlow is not imported, as it requires some lib which is not installed.
+Detail error message[0m: No module named 'pytorch3d'. Just ignore this warning if code runs without these models.
+[93m--- WARNING [model]: Model with SparseConv is not imported, as it requires spconv lib which is not installed.
+Detail error message[0m: No module named 'spconv'. Just ignore this error if code runs without these models.
+[93m--- WARNING [model]: Model with torch scatter is not imported, as it requires some lib which is not installed.
+Detail error message[0m: No module named 'mmengine'. Just ignore this warning if code runs without these models.
+--- WARNING [model]: ICPFlow is not imported, as it requires pytorch3d lib which is not installed.
+Detail error message[0m: No module named 'hdbscan'. Just ignore this warning if code runs without these models.
+model:
+  name: fastnsf
+  target:
+    _target_: src.models.FastNSF
+    filter_size: 128
+    act_fn: relu
+    layer_size: 8
+    itr_num: 5000
+    lr: 0.008
+    min_delta: 5.0e-05
+    grid_factor: 10
+    init_weight: true
+    early_patience: 10
+    point_cloud_range:
+    - -51.2
+    - -51.2
+    - -3
+    - 51.2
+    - 51.2
+    - 3
+  iter_only: true
+dataset_path: /root/autodl-tmp/ai206-scene-flow/runs/vehicle81-diagnostics/fixed-dt.ZtZwkR/data
+checkpoint: null
+data_mode: val
+save_res: false
+leaderboard_version: 1
+supervised_flag: false
+timer_sync: false
+save_res_path: null
+num_frames: 2
+slurm_id: 0
+output: fastnsf-0
+gpus: 1
+seed: 42069
+eval_only: true
+wandb_mode: disabled
+num_workers: 0

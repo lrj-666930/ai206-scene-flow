@@ -1,0 +1,4 @@
+cd /root/autodl-tmp/ai206-scene-flow/runs/vehicle81-diagnostics/ab.m0iTYG/src
+export CUDA_VISIBLE_DEVICES=0 PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4
+export PYTHONPATH=/root/autodl-tmp/ai206-scene-flow/runs/vehicle81-diagnostics/ab.m0iTYG:/root/autodl-tmp/ai206-scene-flow/runs/vehicle81-diagnostics/ab.m0iTYG/src AI206_FASTNSF_EXPORT_DIR=/root/autodl-tmp/ai206-scene-flow/runs/vehicle81-diagnostics/ab.m0iTYG/A
+/root/autodl-tmp/ai206-scene-flow/envs/ai206-fastnsf/bin/python -u eval.py model=fastnsf dataset_path=/root/autodl-tmp/ai206-scene-flow/runs/vehicle81-diagnostics/ab.m0iTYG/data data_mode=val num_frames=2 leaderboard_version=1 checkpoint=null supervised_flag=false wandb_mode=disabled +num_workers=0 hydra.run.dir=/root/autodl-tmp/ai206-scene-flow/runs/vehicle81-diagnostics/ab.m0iTYG/A/hydra 

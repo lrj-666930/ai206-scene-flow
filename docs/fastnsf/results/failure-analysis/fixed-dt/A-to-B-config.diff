@@ -1,0 +1,11 @@
+--- /root/autodl-tmp/ai206-scene-flow/runs/vehicle81-diagnostics/fixed-dt.ZtZwkR/A/config.yaml	2026-12-01 17:17:00.429599541 +0800
++++ /root/autodl-tmp/ai206-scene-flow/runs/vehicle81-diagnostics/fixed-dt.ZtZwkR/B/config.yaml	2026-12-01 17:17:24.297380349 +0800
+@@ -18,7 +18,7 @@
+     min_delta: 5.0e-05
+     grid_factor: 10
+     init_weight: true
+-    early_patience: 10
++    early_patience: 50
+     point_cloud_range:
+     - -51.2
+     - -51.2

@@ -1,0 +1,35 @@
+{
+  "scene_id": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+  "timestamp0": "315966107460266000",
+  "timestamp1": "315966107559799000",
+  "instance_id": 52,
+  "category": "REGULAR_VEHICLE",
+  "category_id": 19,
+  "eval_index_zero_based": 6,
+  "source_timeline_index_zero_based": 32,
+  "target_timeline_index_zero_based": 33,
+  "gap_ns": 99533000,
+  "source_points": 95839,
+  "target_points": 95821,
+  "official_eval_points": 33951,
+  "raw_instance_points": 732,
+  "instance_points_after_official_mask": 630,
+  "recomputed": {
+    "dynamic_points": 630,
+    "mean_true_motion_m": 2.060109853744507,
+    "mean_predicted_motion_m": 0.03022017702460289,
+    "mean_epe_m": 2.0305590629577637
+  },
+  "model_input_points_source": 44176,
+  "model_input_points_target": 43923,
+  "pose_flow_rebuild_max_component_error_m": 2.907552752162701e-05,
+  "reconstructed_full_pair_epe_m": 0.11673194784307907,
+  "full_pair_event_epe_m": 0.1167319476815162,
+  "model_seconds": 0.4662466198205948,
+  "old_figure": {
+    "dynamic_points": 630,
+    "mean_true_motion_m": 2.060109853744507,
+    "mean_predicted_motion_m": 0.03022017702460289,
+    "mean_epe_m": 2.0305590629577637
+  }
+}

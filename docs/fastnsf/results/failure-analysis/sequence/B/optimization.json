@@ -1,0 +1,16 @@
+{
+  "forward_steps": 180,
+  "optimizer_steps": 179,
+  "export_step": 130,
+  "stop_reason": "early_stopping",
+  "initial_loss": 0.1732589155435562,
+  "export_loss": 0.08923739939928055,
+  "last_loss": 0.09510573744773865,
+  "initial_weights_sha256": "4a4a1788c543a5601e365a32b12cee6db31831353a9080aae9d9d27289ad409b",
+  "distance_map_sha256": "8aff4df4926ed65d0894897b5530b49ecc942bc84cb3b34739c09dcddccaa00f",
+  "model_input_sha256": "a2ebdaca914f647a54e888c063ab938b51c1af498903ed7e667580f67f82e7f7",
+  "seed": 42069,
+  "early_patience": 50,
+  "min_delta": 5e-05,
+  "itr_num": 5000
+}
