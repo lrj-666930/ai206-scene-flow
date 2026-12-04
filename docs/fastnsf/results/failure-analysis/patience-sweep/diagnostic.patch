@@ -1,0 +1,115 @@
+--- a/src/runner.py
++++ b/src/runner.py
+@@ -176,6 +176,20 @@
+                                     gt_flow[eval_mask], batch['flow_is_valid'][eval_mask], batch['flow_category_indices'][eval_mask])
+             if export:
+                 save_pair(Path(export), batch, pc0, final_flow, pose_flow, v1_dict, model_seconds, self.device)
++            if export and self.model.vehicle81_target:
++                for label, (residual, elapsed) in self.model.vehicle81_records.items():
++                    alternate_flow = pose_flow.clone()
++                    nonground = torch.where(~batch['gm0'])[0]
++                    indices = nonground[self.model.vehicle81_range_mask]
++                    alternate_flow[indices] += residual.detach()
++                    if label == 'p10':
++                        assert torch.equal(alternate_flow, final_flow)
++                    scores = evaluate_leaderboard(alternate_flow[eval_mask], pose_flow[eval_mask],
++                                                  pc0[eval_mask], gt_flow[eval_mask],
++                                                  batch['flow_is_valid'][eval_mask],
++                                                  batch['flow_category_indices'][eval_mask])
++                    save_pair(Path(export) / label, batch, pc0, alternate_flow, pose_flow,
++                              scores, elapsed, self.device)
+             self.metrics.step(v1_dict, v2_dict, ssf_dict)
+ 
+         elif self.mode == 'test':
+@@ -214,9 +228,12 @@
+             dynamic_ncols=True
+         )
+ 
+-        for batch in iter_bar:
+-            current_scene_id = batch['scene_id'][0] 
+-            
++        for sequence_index, batch in enumerate(iter_bar, 1):
++            from fastnsf_export import timestamp
++            current_scene_id = batch['scene_id'][0]
++            from sequence_fork import select_pair
++            select_pair(self.model, sequence_index, current_scene_id, timestamp(batch))
++            self.model.vehicle81_target = True
+             iter_bar.set_description(f"[GPU {self.rank}] Processing {current_scene_id}")
+ 
+             with torch.no_grad():
+@@ -230,6 +247,8 @@
+                     save_failure(Path(export), batch, error)
+                     traceback.print_exc()
+         
++            if sequence_index == int(os.environ['AI206_LIMIT']):
++                break
+         iter_bar.close()
+ 
+     def cleanup(self):
+--- a/src/models/fastnsf.py
++++ b/src/models/fastnsf.py
+@@ -134,6 +134,10 @@
+         optimizer = torch.optim.Adam(params, lr=self.lr, weight_decay=0)
+         early_stopping = EarlyStopping(patience=self.early_patience, min_delta=self.min_delta)
+ 
++        if getattr(self, 'vehicle81_target', False):
++            from sequence_fork import fork
++            return fork(self, net, dt, pc0, pc1, optimizer)
++
+         for itr_ in range(self.iteration_num):
+             optimizer.zero_grad()
+             self.timer[1].start("Network Time")
+@@ -168,6 +172,44 @@
+ 
+         return best_forward
+     
++    def vehicle81_iterate(self, net, dt, pc0, optimizer, patience):
++        best_forward = {'loss': torch.inf}
++        early_stopping = EarlyStopping(patience=patience, min_delta=self.min_delta)
++        losses, export_step, stopped = [], None, False
++        for itr_ in range(self.iteration_num):
++            optimizer.zero_grad()
++            self.timer[1].start("Network Time")
++
++            self.timer[1][0].start("Forward")
++            forward_flow = net(pc0)
++            self.timer[1][0].stop()
++            pc0_to_pc1 = pc0 + forward_flow
++            self.timer[1].stop()
++
++            self.timer[2].start("loss")
++            loss = dt.torch_bilinear_distance(pc0_to_pc1.squeeze(0)).mean()
++            self.timer[2].stop()
++
++            losses.append(loss.detach())
++            if loss <= best_forward['loss']:
++                export_step = itr_ + 1
++                best_forward['loss'] = loss.item()
++                best_forward['flow'] = pc0_to_pc1 - pc0
++
++            if early_stopping.step(loss) and 'flow' in best_forward: # at least one step
++                stopped = True
++                break
++
++            self.timer[3].start("Loss Backward")
++            loss.backward()
++            self.timer[3].stop()
++
++            self.timer[4].start("Optimizer Step")
++            optimizer.step()
++            self.timer[4].stop()
++
++        return best_forward, losses, export_step, stopped
++
+     def range_limit_(self, pc):
+         """
+         Limit the point cloud to the given range.
+@@ -214,6 +256,8 @@
+             
+             final_flow = torch.zeros_like(pc0)
+             final_flow[rm0] = model_res["flow"].clone().detach().requires_grad_(False)
++            if getattr(self, "vehicle81_target", False):
++                self.vehicle81_range_mask = rm0
+             batch_final_flow.append(final_flow)
+ 
+         res_dict = {"flow": batch_final_flow,
