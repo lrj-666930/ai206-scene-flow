@@ -1,0 +1,9 @@
+{
+  "reference_loss": "/root/autodl-tmp/ai206-scene-flow/runs/vehicle81-diagnostics/sequence.KpYNxP/A/loss.csv",
+  "reference_steps": 22,
+  "reference_export_step": 18,
+  "reference_epe_m": 2.00394606590271,
+  "epe_delta_m": 0.0,
+  "first_different_step": null,
+  "max_common_loss_delta": 0.0
+}

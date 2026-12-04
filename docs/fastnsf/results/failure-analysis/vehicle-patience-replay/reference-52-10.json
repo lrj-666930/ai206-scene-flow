@@ -1,0 +1,9 @@
+{
+  "reference_loss": "/root/autodl-tmp/ai206-scene-flow/runs/patience-sweep.zrwjzg/full/p10/traces/07/loss.csv",
+  "reference_steps": 69,
+  "reference_export_step": 59,
+  "reference_epe_m": 2.037709951400757,
+  "epe_delta_m": 0.0,
+  "first_different_step": null,
+  "max_common_loss_delta": 0.0
+}

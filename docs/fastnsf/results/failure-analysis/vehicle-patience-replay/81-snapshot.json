@@ -1,0 +1,7 @@
+{
+  "snapshot": "/root/autodl-tmp/ai206-scene-flow/runs/vehicle81-diagnostics/sequence.KpYNxP/fork-state.pt",
+  "sha256": "cb213cff169953c88bf55f62057fb9669fad90de41512eee56faa0e2cf5faf3d",
+  "weights": "4a4a1788c543a5601e365a32b12cee6db31831353a9080aae9d9d27289ad409b",
+  "distance_map": "8aff4df4926ed65d0894897b5530b49ecc942bc84cb3b34739c09dcddccaa00f",
+  "inputs": "a2ebdaca914f647a54e888c063ab938b51c1af498903ed7e667580f67f82e7f7"
+}

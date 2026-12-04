@@ -1,0 +1,4 @@
+artifact,windows,autodl,sha256
+new_evidence.tar,C:\Users\lrj\Documents\ChatGPT\场景流project\vehicle-patience-replay\evidence\evidence.tar,/root/autodl-tmp/ai206-scene-flow/runs/vehicle-patience-replay.tvIhWz/evidence.tar,4eaf07a90f857640125ba00cceb207c10c943e9e4dfee6a10454b490282938a8
+81_source_snapshot,,/root/autodl-tmp/ai206-scene-flow/runs/vehicle81-diagnostics/sequence.KpYNxP/fork-state.pt,cb213cff169953c88bf55f62057fb9669fad90de41512eee56faa0e2cf5faf3d
+52_source_snapshot,,/root/autodl-tmp/ai206-scene-flow/runs/patience-sweep.zrwjzg/full/states/07.pt.gz,938d8afabf1bddee396c298735d012f884bfb768576e2bc16490ce790513e180

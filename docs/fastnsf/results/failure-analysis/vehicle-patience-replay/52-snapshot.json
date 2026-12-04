@@ -1,0 +1,7 @@
+{
+  "snapshot": "/root/autodl-tmp/ai206-scene-flow/runs/patience-sweep.zrwjzg/full/states/07.pt.gz",
+  "sha256": "938d8afabf1bddee396c298735d012f884bfb768576e2bc16490ce790513e180",
+  "weights": "ff1acec08b6f48ea14b701bb667018370bcfa5ea36bfead1dd552210a6a685b5",
+  "distance_map": "46ff8f061bbf1986fefecc51196eca544af9030b902a61ff8847912eb454f095",
+  "inputs": "82e1a1fc75d2a16bee129611c5d63c5038e600a32438ce58977960f47d2f937f"
+}
