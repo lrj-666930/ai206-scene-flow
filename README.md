@@ -5,6 +5,7 @@
 两人小组分别负责 FastNSF 和 SeFlow。两种方法都已完成 **AV2 Sensor demo val 单场景、31 对帧**，成功 31 对、失败 0 对。场景为 25e5c600-36fe-3245-9cc0-40ef91620c22，帧清单一致，纳秒时间戳保持精确字符串。归档预测已通过 CPU 复算，真值仅用于评价、绘图和事后诊断。
 
 - [FastNSF 在 AV2 上的失败案例分析](docs/fastnsf/results/failure-analysis/README.md) — 从两辆车的失败案例出发，记录旧结果复算和车辆 81 的早停对照实验。
+- [FastNSF 早停耐心值对照](docs/fastnsf/results/failure-analysis/patience-sweep/README.md) — 31 对的耗时与 FD 权衡，以及车辆 81、52 的七档结果。
 
 | 方法 | 已完成工作 | 当前限制 |
 |---|---|---|

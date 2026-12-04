@@ -1,0 +1,12 @@
+{
+  "fd_limit_m": 0.25542760653296814,
+  "choice": {
+    "patience": 50,
+    "success": 31,
+    "fd_valid_frames": 31,
+    "mean_optimization_s": 2.9382638575569278,
+    "fd_m": 0.2432643871742554,
+    "epe_m": 0.05494007529042157,
+    "three_way_epe_m": 0.10849047619423378
+  }
+}
