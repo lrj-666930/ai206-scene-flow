@@ -1,0 +1,37 @@
+[
+  {
+    "patience": 10,
+    "shared_steps": 69,
+    "max_abs_delta": 0
+  },
+  {
+    "patience": 20,
+    "shared_steps": 69,
+    "max_abs_delta": 0
+  },
+  {
+    "patience": 5,
+    "shared_steps": 50,
+    "max_abs_delta": 0
+  },
+  {
+    "patience": 30,
+    "shared_steps": 69,
+    "max_abs_delta": 0
+  },
+  {
+    "patience": 50,
+    "shared_steps": 69,
+    "max_abs_delta": 0
+  },
+  {
+    "patience": 60,
+    "shared_steps": 69,
+    "max_abs_delta": 0
+  },
+  {
+    "patience": 70,
+    "shared_steps": 69,
+    "max_abs_delta": 0
+  }
+]

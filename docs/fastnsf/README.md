@@ -7,6 +7,8 @@
 - [31 对帧清单](manifest.csv) · [真实加载器核查](results/data-validation.csv) · [SeFlow 对照待核事项](seflow-comparison.md)
 - [FastNSF 失败分析总览](results/failure-analysis/README.md) · 车辆 81 与 52 的归档复算、车辆 81 的三轮早停对照及完整证据索引。
 
+- [双车七档快照重跑](results/failure-analysis/vehicle-patience-replay/README.md) · 新版车辆 EPE 图、实测耗时和复跑证据。
+
 ## A1、A2 · 数据和运行
 
 使用 OpenSceneFlow 的 [demo-data-v2.zip](https://huggingface.co/kin-zhang/OpenSceneFlow/resolve/e16957f1b6093c912c7f90844b8a023e419145ff/demo-data-v2.zip)。从 `demo/val/` 提取目标场景 H5 和两个索引，下载脚本校验 ZIP CRC，成员 SHA-256 见 [数据设置](configs/data-settings.json)。AV2 Sensor 使用两台车顶 VLP-32C LiDAR，本次使用合成点云 XYZ（米）与自车位姿，标称 10 Hz，无相机输入。[AV2 官方说明](https://www.argoverse.org/av2.html)

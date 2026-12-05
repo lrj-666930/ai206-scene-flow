@@ -1,0 +1,73 @@
+diff --git a/src/runner.py b/src/runner.py
+index 765dcb7..b6d56f8 100644
+--- a/src/runner.py
++++ b/src/runner.py
+@@ -16,6 +16,7 @@
+ """
+ 
+ import os, sys
++import traceback
+ import torch
+ import torch.distributed as dist
+ import torch.multiprocessing as mp
+@@ -128,6 +129,12 @@ class InferenceRunner:
+ 
+     
+     def _process_step(self, batch):
++        export = os.environ.get("AI206_FASTNSF_EXPORT_DIR")
++        if export and self.mode in ['val', 'eval', 'valid']:
++            from fastnsf_export import begin_step, begin_model, end_model, save_pair
++            begin_step(self.device)
++        else:
++            export = None
+         # Move all tensors to the appropriate device
+         for key, val in batch.items():
+             if isinstance(val, torch.Tensor):
+@@ -138,9 +145,11 @@ class InferenceRunner:
+         batch['origin_pc0'] = batch['pc0'].clone()
+         batch['pc0'] = batch['pc0'][~batch['gm0']].unsqueeze(0)
+         batch['pc1'] = batch['pc1'][~batch['gm1']].unsqueeze(0)
++        start = begin_model(self.device) if export else None
+         self.model.timer[12].start("One Scan")
+         res_dict = self.model(batch)
+         self.model.timer[12].stop()
++        model_seconds = end_model(self.device, start) if export else None
+ 
+         # NOTE (Qingwen): Since val and test, we will force set batch_size = 1 
+         batch = {key: batch[key][0] for key in batch if len(batch[key])>0}
+@@ -165,6 +174,8 @@ class InferenceRunner:
+                                                 batch['flow_category_indices'][eval_mask])
+             ssf_dict = evaluate_ssf(final_flow[eval_mask], pose_flow[eval_mask], pc0[eval_mask], \
+                                     gt_flow[eval_mask], batch['flow_is_valid'][eval_mask], batch['flow_category_indices'][eval_mask])
++            if export:
++                save_pair(Path(export), batch, pc0, final_flow, pose_flow, v1_dict, model_seconds, self.device)
+             self.metrics.step(v1_dict, v2_dict, ssf_dict)
+ 
+         elif self.mode == 'test':
+@@ -209,7 +220,15 @@ class InferenceRunner:
+             iter_bar.set_description(f"[GPU {self.rank}] Processing {current_scene_id}")
+ 
+             with torch.no_grad():
+-                self._process_step(batch)
++                try:
++                    self._process_step(batch)
++                except Exception as error:
++                    export = os.environ.get("AI206_FASTNSF_EXPORT_DIR")
++                    if not export or self.mode not in ['val', 'eval', 'valid']:
++                        raise
++                    from fastnsf_export import save_failure
++                    save_failure(Path(export), batch, error)
++                    traceback.print_exc()
+         
+         iter_bar.close()
+ 
+@@ -307,6 +326,9 @@ def _spawn_wrapper(rank, world_size, cfg, mode, output_dir):
+     if rank == 0:
+         print(f"---LOG[eval]: Run optimization-based method: {cfg.model.name} on {cfg.dataset_path}/{cfg.data_mode} set.\n")
+     torch.cuda.set_device(rank)
++    # eval.py seeds the parent. The spawned worker owns model RNG state.
++    if os.environ.get("AI206_FASTNSF_EXPORT_DIR") and mode in ['val', 'eval', 'valid']:
++        torch.manual_seed(int(cfg.seed))
+     os.environ['RANK'] = str(rank)
+     os.environ['WORLD_SIZE'] = str(world_size)
+     os.environ['MASTER_ADDR'] = 'localhost'

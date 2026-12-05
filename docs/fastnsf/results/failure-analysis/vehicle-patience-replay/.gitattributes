@@ -1,0 +1,4 @@
+*.sh text eol=lf -whitespace
+*.csv text eol=lf
+*.png binary
+*.pdf binary
