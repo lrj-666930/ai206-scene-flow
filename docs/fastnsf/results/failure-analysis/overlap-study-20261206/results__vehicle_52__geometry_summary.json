@@ -1,0 +1,13 @@
+{
+  "vehicle": 52,
+  "points": 630,
+  "source_input_points": 44176,
+  "target_input_points": 43923,
+  "target_same_id_points": 514,
+  "source_fraction": 0.014261137269105396,
+  "true_motion_mean_m": 2.0600943565368652,
+  "zero_vs_gt_within_5cm_fraction": 0.12222222222222222,
+  "zero_not_worse_fraction": 0.1349206349206349,
+  "mean_full_loss_reduction_zero_to_gt": 0.010740481419808151,
+  "gt_endpoint_same_id_fraction": 1.0
+}

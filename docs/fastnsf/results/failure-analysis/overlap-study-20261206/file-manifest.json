@@ -1,0 +1,384 @@
+{
+  "canonical_archive": "FastNSF_overlap_complete.zip",
+  "archive_sha256": "b81d88d1b4a9f114bbda321aa86fc4fda7ed247f29b7fdd46e3b2508fe0a5543",
+  "files": [
+    {
+      "original_path": "build_report.py",
+      "repository_file": "build_report.py",
+      "bytes": 21629,
+      "sha256": "6df988152f02255b79f3945334401dc000bc9bf438114a95c37a2672d81b7401"
+    },
+    {
+      "original_path": "checksums.json",
+      "repository_file": "checksums.json",
+      "bytes": 6955,
+      "sha256": "db555fcde3c91244c24fe7e8e21346f2771547608ddfb61ae57fbc4d6db1ae8b"
+    },
+    {
+      "original_path": "controlled_overlap.py",
+      "repository_file": "controlled_overlap.py",
+      "bytes": 3016,
+      "sha256": "ad0349fb515fac2400a8c26b6f65800d468a95e2268a9a5f69c695acb8d3802e"
+    },
+    {
+      "original_path": "data_provenance.json",
+      "repository_file": "data_provenance.json",
+      "bytes": 543,
+      "sha256": "b9a293e425cf2d5b9c35a5501450813d1a8355a08f741ebd063e90d3caf408d2"
+    },
+    {
+      "original_path": "environment.json",
+      "repository_file": "environment.json",
+      "bytes": 140,
+      "sha256": "e5788f8c5e2796c4e58be255f396b32295d80bd4354186a350f88489e09a56fd"
+    },
+    {
+      "original_path": "experiment.log",
+      "repository_file": "experiment.log",
+      "bytes": 3507,
+      "sha256": "46a2042a569f51311c6827bac5e5567cdbc022995804834e248a4a225992d87e"
+    },
+    {
+      "original_path": "fetch.log",
+      "repository_file": "fetch.log",
+      "bytes": 600,
+      "sha256": "81ea5a7825abb3c2fc7ce5d4e7d83aebc4032ab2f2746760562b63683d693205"
+    },
+    {
+      "original_path": "fetch_av2_scene.py",
+      "repository_file": "fetch_av2_scene.py",
+      "bytes": 3051,
+      "sha256": "13b6a8cc5e427d4fb732486c512525bdb1ca3e9cd343e4de78a1abbfa6d19485"
+    },
+    {
+      "original_path": "OpenSceneFlow-72d2672a5dc74023a63849204c76c4d223734ff4/LICENSE",
+      "repository_file": "OpenSceneFlow-72d2672a5dc74023a63849204c76c4d223734ff4__LICENSE",
+      "bytes": 1540,
+      "sha256": "fe72fd6b9f57eb19dc9b92689211b8d04389e37d6b636fb37caa06853ad6ef63"
+    },
+    {
+      "original_path": "OpenSceneFlow-72d2672a5dc74023a63849204c76c4d223734ff4/src/models/basic/nsfp_module.py",
+      "repository_file": "OpenSceneFlow-72d2672a5dc74023a63849204c76c4d223734ff4__src__models__basic__nsfp_module.py",
+      "bytes": 3426,
+      "sha256": "b1db7a31a0d0576576a72d27b1dd57482c984025889f329a63e1f410a3666c4d"
+    },
+    {
+      "original_path": "OpenSceneFlow-72d2672a5dc74023a63849204c76c4d223734ff4/src/models/fastnsf.py",
+      "repository_file": "OpenSceneFlow-72d2672a5dc74023a63849204c76c4d223734ff4__src__models__fastnsf.py",
+      "bytes": 9545,
+      "sha256": "17b06b0156e11ae75a2a7120777d6cd64a3c465a30aceb9a548a98dc045dccaa"
+    },
+    {
+      "original_path": "README.txt",
+      "repository_file": "README.txt",
+      "bytes": 233,
+      "sha256": "382a25cba8eb02b8c72ff94757309ff7b8024d19f2aefd549b71c104ce8b0b16"
+    },
+    {
+      "original_path": "refine_figures.py",
+      "repository_file": "refine_figures.py",
+      "bytes": 4842,
+      "sha256": "a0ce8b7780b6800e9e43a54c7d885a09ce85d79ef6d888e4eae6ddb3440405d6"
+    },
+    {
+      "original_path": "results/A_distance_summary.csv",
+      "repository_file": "results__A_distance_summary.csv",
+      "bytes": 1247,
+      "sha256": "28ce65ddba917845882344bed714711c02cb9d2865b78523d6c6e4f018997e7b"
+    },
+    {
+      "original_path": "results/A_geometry_summary.json",
+      "repository_file": "results__A_geometry_summary.json",
+      "bytes": 912,
+      "sha256": "a87e3069ca9da6cb72b9355a0bf628caea35f14644f8d744ac5c0f6309cb76ae"
+    },
+    {
+      "original_path": "results/C_run_summary.csv",
+      "repository_file": "results__C_run_summary.csv",
+      "bytes": 825,
+      "sha256": "bf3c24a047b3aba6be7869f1aab6a1f7676fb18e24e3c1d9150a4b415c31fbfe"
+    },
+    {
+      "original_path": "results/D_controlled_geometry.csv",
+      "repository_file": "results__D_controlled_geometry.csv",
+      "bytes": 2875,
+      "sha256": "c13b09e28ac89ea9980d090ce8dbaf47327702c2c289ee7c6e5dbd49f68b893f"
+    },
+    {
+      "original_path": "results/D_controlled_geometry.png",
+      "repository_file": "results__D_controlled_geometry.png",
+      "bytes": 277662,
+      "sha256": "4a6e4af34c462ae48187ced3920fe445a1f745c060bbe3d430766bbd208e75e7"
+    },
+    {
+      "original_path": "results/D_controlled_loss_slices.csv",
+      "repository_file": "results__D_controlled_loss_slices.csv",
+      "bytes": 70423,
+      "sha256": "4e5ecf4305470888e159b19ab55b516814725bf12aa991da3f14f38b092a4618"
+    },
+    {
+      "original_path": "results/distance_map_sha256.json",
+      "repository_file": "results__distance_map_sha256.json",
+      "bytes": 202,
+      "sha256": "2cf7a793512f1cb2de5c7a23f55bac2a49f9c53fb7c4c4fa77955227ada35e4e"
+    },
+    {
+      "original_path": "results/overview.png",
+      "repository_file": "results__overview.png",
+      "bytes": 389563,
+      "sha256": "d9f769553d183ff8f3d3f6ddbcd54b9d96198f56e1445b57fd2b4a6e5608a241"
+    },
+    {
+      "original_path": "results/provenance.json",
+      "repository_file": "results__provenance.json",
+      "bytes": 805,
+      "sha256": "88c1c5029467e6c77b0ed7a524091c0662fd62aa38562cfe128f42af7a62c02f"
+    },
+    {
+      "original_path": "results/SUCCESS.txt",
+      "repository_file": "results__SUCCESS.txt",
+      "bytes": 47,
+      "sha256": "05163af5825c30af24e8b64d6d1112b837aee0a484f9814ea687288efba173d2"
+    },
+    {
+      "original_path": "results/vehicle_52/A_distance_cdf.png",
+      "repository_file": "results__vehicle_52__A_distance_cdf.png",
+      "bytes": 100856,
+      "sha256": "06c5d5e7e181087330259721639d9f63e852f663aae8e6b22587d81b0a16f936"
+    },
+    {
+      "original_path": "results/vehicle_52/A_nearest_neighbors.png",
+      "repository_file": "results__vehicle_52__A_nearest_neighbors.png",
+      "bytes": 138305,
+      "sha256": "b57d104cbd98e1efa2146341adde26c472a5e2daf877a32c9b06c3d00f00de47"
+    },
+    {
+      "original_path": "results/vehicle_52/A_overlay.png",
+      "repository_file": "results__vehicle_52__A_overlay.png",
+      "bytes": 222533,
+      "sha256": "0ba87f78141bfa0aaef416cae8d4176e7e91bad0bd74e0c9b5f7081882049bf2"
+    },
+    {
+      "original_path": "results/vehicle_52/B_loss_slice.png",
+      "repository_file": "results__vehicle_52__B_loss_slice.png",
+      "bytes": 138991,
+      "sha256": "a8c863d0d55225facdd5fc62fee000c9d79e24f2dc1bcf0b094f8798c4671db7"
+    },
+    {
+      "original_path": "results/vehicle_52/best_prediction_seed_42069.npz",
+      "repository_file": "results__vehicle_52__best_prediction_seed_42069.npz",
+      "bytes": 14326,
+      "sha256": "412e0d7ac126f9d6564abdfb15bcedefbf9c162e410300e04ac062ef7d8559e4"
+    },
+    {
+      "original_path": "results/vehicle_52/best_prediction_seed_42070.npz",
+      "repository_file": "results__vehicle_52__best_prediction_seed_42070.npz",
+      "bytes": 14499,
+      "sha256": "8c5dd2faa86b77609ad5ca24147ac2bd7cab33e5b24ae0b4c9934ebaeaaa0501"
+    },
+    {
+      "original_path": "results/vehicle_52/best_prediction_seed_42071.npz",
+      "repository_file": "results__vehicle_52__best_prediction_seed_42071.npz",
+      "bytes": 14455,
+      "sha256": "d9b4dec746948dd95aa5667ef96db1f01cec2426930a52c570847301e4485957"
+    },
+    {
+      "original_path": "results/vehicle_52/C_earlystop_zoom.png",
+      "repository_file": "results__vehicle_52__C_earlystop_zoom.png",
+      "bytes": 147762,
+      "sha256": "02cd2a3d9b30e801b4eaa1293350bb403ff064aca1e9a6a6f673b2d72128d7d6"
+    },
+    {
+      "original_path": "results/vehicle_52/C_optimization.png",
+      "repository_file": "results__vehicle_52__C_optimization.png",
+      "bytes": 184294,
+      "sha256": "e4825e60d50fc8c89a4fd5a1349a76c8f1707f684871820ce269a58b6c72cca4"
+    },
+    {
+      "original_path": "results/vehicle_52/earlystop_seed_42069.csv",
+      "repository_file": "results__vehicle_52__earlystop_seed_42069.csv",
+      "bytes": 426,
+      "sha256": "0f3bb390b472333e322786e957d56b29e66b060e868d3a808b5501cc85dba901"
+    },
+    {
+      "original_path": "results/vehicle_52/earlystop_seed_42070.csv",
+      "repository_file": "results__vehicle_52__earlystop_seed_42070.csv",
+      "bytes": 428,
+      "sha256": "fbd220a57b49f8dd25aa70ac6365cf0476980dd45c5c6c322fa0381f9bcdc606"
+    },
+    {
+      "original_path": "results/vehicle_52/earlystop_seed_42071.csv",
+      "repository_file": "results__vehicle_52__earlystop_seed_42071.csv",
+      "bytes": 425,
+      "sha256": "b1d91e8e21c1eef9511510948e321daee3776ffd52055ca200487589d9b7aedc"
+    },
+    {
+      "original_path": "results/vehicle_52/geometry_summary.json",
+      "repository_file": "results__vehicle_52__geometry_summary.json",
+      "bytes": 427,
+      "sha256": "9c549f077b6804847de4557a64c0675d43a0baaa48d7502479d29bc290a2f35d"
+    },
+    {
+      "original_path": "results/vehicle_52/loss_slice.csv",
+      "repository_file": "results__vehicle_52__loss_slice.csv",
+      "bytes": 6985,
+      "sha256": "6bd150a3b6190256e36009a17a8cc41b254461ab6217eacdbae78772da34785c"
+    },
+    {
+      "original_path": "results/vehicle_52/nearest_point_distances.csv",
+      "repository_file": "results__vehicle_52__nearest_point_distances.csv",
+      "bytes": 57484,
+      "sha256": "7c406b8cf1682779d62f0aa97a4e6230b145891b4fe1145e17c0bb8169a2131b"
+    },
+    {
+      "original_path": "results/vehicle_52/trajectory_seed_42069.csv",
+      "repository_file": "results__vehicle_52__trajectory_seed_42069.csv",
+      "bytes": 111169,
+      "sha256": "062ccaee0651cb2272adc7613eea66a740e005a0578412a0850f1cb879e1393c"
+    },
+    {
+      "original_path": "results/vehicle_52/trajectory_seed_42070.csv",
+      "repository_file": "results__vehicle_52__trajectory_seed_42070.csv",
+      "bytes": 111196,
+      "sha256": "2f135d8df8f9e80299bdb28660f555abe60dad1279b45004e0541cd62a33b5fb"
+    },
+    {
+      "original_path": "results/vehicle_52/trajectory_seed_42071.csv",
+      "repository_file": "results__vehicle_52__trajectory_seed_42071.csv",
+      "bytes": 111161,
+      "sha256": "3f8695d5de4267ade6c7ce2ab441bae429a350637e8e426247766c5f7902f107"
+    },
+    {
+      "original_path": "results/vehicle_81/A_distance_cdf.png",
+      "repository_file": "results__vehicle_81__A_distance_cdf.png",
+      "bytes": 94549,
+      "sha256": "297a99d8a1ef18443e6d41a0039067e6646c0fc0d8073671f0c763d29fa16911"
+    },
+    {
+      "original_path": "results/vehicle_81/A_nearest_neighbors.png",
+      "repository_file": "results__vehicle_81__A_nearest_neighbors.png",
+      "bytes": 169785,
+      "sha256": "c75126d5e7d97373b62b87ce84e08e32cc5e3d14c728dc2a9465ea6565d49c1a"
+    },
+    {
+      "original_path": "results/vehicle_81/A_overlay.png",
+      "repository_file": "results__vehicle_81__A_overlay.png",
+      "bytes": 293776,
+      "sha256": "87925ac0d2fa434d70a3c1d948c35f40c78ac5a60fe6474cabace0422d6a6ed7"
+    },
+    {
+      "original_path": "results/vehicle_81/B_loss_slice.png",
+      "repository_file": "results__vehicle_81__B_loss_slice.png",
+      "bytes": 143297,
+      "sha256": "6379f756af643779661a9b85a687fcaa730ef951fbb01906c6f54749042090f5"
+    },
+    {
+      "original_path": "results/vehicle_81/best_prediction_seed_42069.npz",
+      "repository_file": "results__vehicle_81__best_prediction_seed_42069.npz",
+      "bytes": 16834,
+      "sha256": "e0db1569f37116606c7f411d77bf17a6281e9cdc80bdc41b70244f0e431c8345"
+    },
+    {
+      "original_path": "results/vehicle_81/best_prediction_seed_42070.npz",
+      "repository_file": "results__vehicle_81__best_prediction_seed_42070.npz",
+      "bytes": 16751,
+      "sha256": "5e6d9d42b4515e565cc2f3b9e9ba9698513953004df85561ecbb2de1a60425c1"
+    },
+    {
+      "original_path": "results/vehicle_81/best_prediction_seed_42071.npz",
+      "repository_file": "results__vehicle_81__best_prediction_seed_42071.npz",
+      "bytes": 16559,
+      "sha256": "d637af8dd972c416b39faee820eb281396f0c832a387052c518bb63f1087f390"
+    },
+    {
+      "original_path": "results/vehicle_81/C_earlystop_zoom.png",
+      "repository_file": "results__vehicle_81__C_earlystop_zoom.png",
+      "bytes": 152700,
+      "sha256": "8c3192aa57f41ed9806395f1b8b8bf08ad11b9233ddc9d698805d4bc2e561127"
+    },
+    {
+      "original_path": "results/vehicle_81/C_optimization.png",
+      "repository_file": "results__vehicle_81__C_optimization.png",
+      "bytes": 194282,
+      "sha256": "2a6d60795ab457fe86304a40deb66ad8bde23c49e74f0390d1c978e72e1458e1"
+    },
+    {
+      "original_path": "results/vehicle_81/earlystop_seed_42069.csv",
+      "repository_file": "results__vehicle_81__earlystop_seed_42069.csv",
+      "bytes": 432,
+      "sha256": "b355766e7148e8805b196e461a0836f1caeb80f14d1ab9529945a7cff1d59585"
+    },
+    {
+      "original_path": "results/vehicle_81/earlystop_seed_42070.csv",
+      "repository_file": "results__vehicle_81__earlystop_seed_42070.csv",
+      "bytes": 427,
+      "sha256": "05da6aa631aca473a903d59b9e1f1491aaebbc589f2367db6834c0bc186c3726"
+    },
+    {
+      "original_path": "results/vehicle_81/earlystop_seed_42071.csv",
+      "repository_file": "results__vehicle_81__earlystop_seed_42071.csv",
+      "bytes": 430,
+      "sha256": "91efb8b99a25e68fa1f8415ba23ee58197083032d637146268b417c7c9aa23b3"
+    },
+    {
+      "original_path": "results/vehicle_81/geometry_summary.json",
+      "repository_file": "results__vehicle_81__geometry_summary.json",
+      "bytes": 427,
+      "sha256": "d68965e0012e20488b4e1bc4741d1eb3013a5140acaf581d4c2fdc27bae052d3"
+    },
+    {
+      "original_path": "results/vehicle_81/loss_slice.csv",
+      "repository_file": "results__vehicle_81__loss_slice.csv",
+      "bytes": 7023,
+      "sha256": "20476617b463eacf19b00534f29c9305d5cfbe21186d76eba92a96806dadda24"
+    },
+    {
+      "original_path": "results/vehicle_81/nearest_point_distances.csv",
+      "repository_file": "results__vehicle_81__nearest_point_distances.csv",
+      "bytes": 69313,
+      "sha256": "8f4edbe716bd08ce80ddd1981a9703195df2eeb3c2e094cbf8ac609209e5afea"
+    },
+    {
+      "original_path": "results/vehicle_81/trajectory_seed_42069.csv",
+      "repository_file": "results__vehicle_81__trajectory_seed_42069.csv",
+      "bytes": 111368,
+      "sha256": "04e94a12672288f42a65859b2bfa4a5b19a76c82ab91b9539d9d91cde1846a02"
+    },
+    {
+      "original_path": "results/vehicle_81/trajectory_seed_42070.csv",
+      "repository_file": "results__vehicle_81__trajectory_seed_42070.csv",
+      "bytes": 111439,
+      "sha256": "caf8da0c305363fdc601a993a9d320b8c95b7b04c2a959ae5c0fba411afca0e3"
+    },
+    {
+      "original_path": "results/vehicle_81/trajectory_seed_42071.csv",
+      "repository_file": "results__vehicle_81__trajectory_seed_42071.csv",
+      "bytes": 111448,
+      "sha256": "a11909fbc598c2b72655fe557214a3df903183f2b9357e9d5f3ef300ff1bd60b"
+    },
+    {
+      "original_path": "run_overlap_study.py",
+      "repository_file": "run_overlap_study.py",
+      "bytes": 14679,
+      "sha256": "5de761cb214e2d6d993103523352277ed17624cf2d6c961a8358279061aa65d6"
+    },
+    {
+      "original_path": "validation.json",
+      "repository_file": "validation.json",
+      "bytes": 394,
+      "sha256": "a6715b5ed88a91196b145bba8750656945583e098051b5d5c4ab3360d723374b"
+    },
+    {
+      "original_path": "实验分析.txt",
+      "repository_file": "实验分析.txt",
+      "bytes": 14158,
+      "sha256": "2cc7ad868bc8c67ffbeaa5fb72355345394728d1e8a2840e8d43da0e1ed240c7"
+    },
+    {
+      "original_path": "实验报告.html",
+      "repository_file": "实验报告.html",
+      "bytes": 3550021,
+      "sha256": "7d7cb56f547bd718ba3a98b9dee20e98cf9d29f9b1b3b0462544ceffa7a4a3d0"
+    }
+  ]
+}

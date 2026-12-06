@@ -1,0 +1,1225 @@
+vehicle,direction,translation_m,alpha,mean_nn_m
+81,GT horizontal direction,0.25,0.0,0.13688156922591344
+81,GT horizontal direction,0.25,0.02,0.1351064896121613
+81,GT horizontal direction,0.25,0.04,0.13331448641088875
+81,GT horizontal direction,0.25,0.06,0.1315482850576032
+81,GT horizontal direction,0.25,0.08,0.1297572891608171
+81,GT horizontal direction,0.25,0.1,0.12792269752887644
+81,GT horizontal direction,0.25,0.12,0.12608989974783946
+81,GT horizontal direction,0.25,0.14,0.1242533109456154
+81,GT horizontal direction,0.25,0.16,0.12244894373859186
+81,GT horizontal direction,0.25,0.18,0.12067185708656404
+81,GT horizontal direction,0.25,0.2,0.11892887073367393
+81,GT horizontal direction,0.25,0.22,0.11720450596437305
+81,GT horizontal direction,0.25,0.24,0.11544966990897404
+81,GT horizontal direction,0.25,0.26,0.1136980223027199
+81,GT horizontal direction,0.25,0.28,0.11200797875595277
+81,GT horizontal direction,0.25,0.3,0.11032929251244679
+81,GT horizontal direction,0.25,0.32,0.10868526329358928
+81,GT horizontal direction,0.25,0.34,0.10704187302136638
+81,GT horizontal direction,0.25,0.36,0.10536390446727968
+81,GT horizontal direction,0.25,0.38,0.10369690149767294
+81,GT horizontal direction,0.25,0.4,0.10196835996722618
+81,GT horizontal direction,0.25,0.42,0.10023875466107887
+81,GT horizontal direction,0.25,0.44,0.09849193029945577
+81,GT horizontal direction,0.25,0.46,0.09677693699427851
+81,GT horizontal direction,0.25,0.48,0.09497907358739106
+81,GT horizontal direction,0.25,0.5,0.09313287479897005
+81,GT horizontal direction,0.25,0.52,0.0912247332707672
+81,GT horizontal direction,0.25,0.54,0.08927066055897644
+81,GT horizontal direction,0.25,0.56,0.08723916130668749
+81,GT horizontal direction,0.25,0.58,0.08509278735390788
+81,GT horizontal direction,0.25,0.6,0.08275303061197486
+81,GT horizontal direction,0.25,0.62,0.08011148472165269
+81,GT horizontal direction,0.25,0.64,0.07719319842219877
+81,GT horizontal direction,0.25,0.66,0.07400360962684088
+81,GT horizontal direction,0.25,0.68,0.07059715470131343
+81,GT horizontal direction,0.25,0.7000000000000001,0.06700193353600079
+81,GT horizontal direction,0.25,0.72,0.06329122065807698
+81,GT horizontal direction,0.25,0.74,0.05955774960638611
+81,GT horizontal direction,0.25,0.76,0.05582014559013058
+81,GT horizontal direction,0.25,0.78,0.052009386204402624
+81,GT horizontal direction,0.25,0.8,0.04805968678807768
+81,GT horizontal direction,0.25,0.8200000000000001,0.04394846804605379
+81,GT horizontal direction,0.25,0.84,0.039568656217496466
+81,GT horizontal direction,0.25,0.86,0.03479516706336123
+81,GT horizontal direction,0.25,0.88,0.029860482392775875
+81,GT horizontal direction,0.25,0.9,0.024908276658773147
+81,GT horizontal direction,0.25,0.92,0.01995393210264509
+81,GT horizontal direction,0.25,0.9400000000000001,0.014985319349553192
+81,GT horizontal direction,0.25,0.96,0.009999217894369535
+81,GT horizontal direction,0.25,0.98,0.0050000001508800325
+81,GT horizontal direction,0.25,1.0,0.0
+81,GT horizontal direction,0.5,0.0,0.18709022393854993
+81,GT horizontal direction,0.5,0.02,0.18537420857266573
+81,GT horizontal direction,0.5,0.04,0.18380016533865812
+81,GT horizontal direction,0.5,0.06,0.18222015344394046
+81,GT horizontal direction,0.5,0.08,0.18062010454723917
+81,GT horizontal direction,0.5,0.1,0.1790656429534309
+81,GT horizontal direction,0.5,0.12,0.1775613609546398
+81,GT horizontal direction,0.5,0.14,0.17610966974266218
+81,GT horizontal direction,0.5,0.16,0.17471112401902375
+81,GT horizontal direction,0.5,0.18,0.17329715897507506
+81,GT horizontal direction,0.5,0.2,0.17199414655890646
+81,GT horizontal direction,0.5,0.22,0.17070747870757896
+81,GT horizontal direction,0.5,0.24,0.16935629939645094
+81,GT horizontal direction,0.5,0.26,0.16782350392470852
+81,GT horizontal direction,0.5,0.28,0.16628896673583776
+81,GT horizontal direction,0.5,0.3,0.16472326368284088
+81,GT horizontal direction,0.5,0.32,0.1630835762301006
+81,GT horizontal direction,0.5,0.34,0.16129058166542115
+81,GT horizontal direction,0.5,0.36,0.15911508808273225
+81,GT horizontal direction,0.5,0.38,0.1567194613451186
+81,GT horizontal direction,0.5,0.4,0.15391049004191018
+81,GT horizontal direction,0.5,0.42,0.15088179263230103
+81,GT horizontal direction,0.5,0.44,0.14768879338944274
+81,GT horizontal direction,0.5,0.46,0.14419357102486452
+81,GT horizontal direction,0.5,0.48,0.14054242533549782
+81,GT horizontal direction,0.5,0.5,0.13688156922591344
+81,GT horizontal direction,0.5,0.52,0.13331448641088875
+81,GT horizontal direction,0.5,0.54,0.1297572891608171
+81,GT horizontal direction,0.5,0.56,0.12608989974783946
+81,GT horizontal direction,0.5,0.58,0.12244894373859191
+81,GT horizontal direction,0.5,0.6,0.11892887073367396
+81,GT horizontal direction,0.5,0.62,0.11544966990897408
+81,GT horizontal direction,0.5,0.64,0.11200797875595275
+81,GT horizontal direction,0.5,0.66,0.10868526329358925
+81,GT horizontal direction,0.5,0.68,0.10536390446727965
+81,GT horizontal direction,0.5,0.7000000000000001,0.10196835996722618
+81,GT horizontal direction,0.5,0.72,0.09849193029945577
+81,GT horizontal direction,0.5,0.74,0.09497907358739106
+81,GT horizontal direction,0.5,0.76,0.0912247332707672
+81,GT horizontal direction,0.5,0.78,0.08723916130668749
+81,GT horizontal direction,0.5,0.8,0.08275303061197486
+81,GT horizontal direction,0.5,0.8200000000000001,0.07719319842219881
+81,GT horizontal direction,0.5,0.84,0.07059715470131346
+81,GT horizontal direction,0.5,0.86,0.06329122065807702
+81,GT horizontal direction,0.5,0.88,0.05582014559013054
+81,GT horizontal direction,0.5,0.9,0.04805968678807762
+81,GT horizontal direction,0.5,0.92,0.039568656217496424
+81,GT horizontal direction,0.5,0.9400000000000001,0.029860482392775875
+81,GT horizontal direction,0.5,0.96,0.01995393210264509
+81,GT horizontal direction,0.5,0.98,0.009999217894369535
+81,GT horizontal direction,0.5,1.0,0.0
+81,GT horizontal direction,1.0,0.0,0.20297658414883887
+81,GT horizontal direction,1.0,0.02,0.20202372875919417
+81,GT horizontal direction,1.0,0.04,0.2014824068904912
+81,GT horizontal direction,1.0,0.06,0.2011209989966039
+81,GT horizontal direction,1.0,0.08,0.20111267856159262
+81,GT horizontal direction,1.0,0.1,0.2013645251798386
+81,GT horizontal direction,1.0,0.12,0.20184974774165437
+81,GT horizontal direction,1.0,0.14,0.20259408121574096
+81,GT horizontal direction,1.0,0.16,0.2034894872213385
+81,GT horizontal direction,1.0,0.18,0.2045113361199457
+81,GT horizontal direction,1.0,0.2,0.20544637234471555
+81,GT horizontal direction,1.0,0.22,0.20603683183300237
+81,GT horizontal direction,1.0,0.24,0.20599339028349448
+81,GT horizontal direction,1.0,0.26,0.20587113939857996
+81,GT horizontal direction,1.0,0.28,0.20593873334846108
+81,GT horizontal direction,1.0,0.3,0.20586476157724687
+81,GT horizontal direction,1.0,0.32,0.20527366350177634
+81,GT horizontal direction,1.0,0.34,0.20451358925481192
+81,GT horizontal direction,1.0,0.36,0.2032791509013134
+81,GT horizontal direction,1.0,0.38,0.20173247899002333
+81,GT horizontal direction,1.0,0.4,0.19993987009502173
+81,GT horizontal direction,1.0,0.42,0.19795264963636
+81,GT horizontal direction,1.0,0.44,0.19540524793474837
+81,GT horizontal direction,1.0,0.46,0.19282506556043671
+81,GT horizontal direction,1.0,0.48,0.1899922948366528
+81,GT horizontal direction,1.0,0.5,0.18709022393854993
+81,GT horizontal direction,1.0,0.52,0.18380016533865812
+81,GT horizontal direction,1.0,0.54,0.1806201045472392
+81,GT horizontal direction,1.0,0.56,0.1775613609546398
+81,GT horizontal direction,1.0,0.58,0.17471112401902375
+81,GT horizontal direction,1.0,0.6,0.17199414655890646
+81,GT horizontal direction,1.0,0.62,0.16935629939645094
+81,GT horizontal direction,1.0,0.64,0.16628896673583776
+81,GT horizontal direction,1.0,0.66,0.1630835762301006
+81,GT horizontal direction,1.0,0.68,0.15911508808273225
+81,GT horizontal direction,1.0,0.7000000000000001,0.15391049004191018
+81,GT horizontal direction,1.0,0.72,0.14768879338944274
+81,GT horizontal direction,1.0,0.74,0.14054242533549782
+81,GT horizontal direction,1.0,0.76,0.13331448641088875
+81,GT horizontal direction,1.0,0.78,0.12608989974783946
+81,GT horizontal direction,1.0,0.8,0.11892887073367396
+81,GT horizontal direction,1.0,0.8200000000000001,0.11200797875595277
+81,GT horizontal direction,1.0,0.84,0.10536390446727968
+81,GT horizontal direction,1.0,0.86,0.09849193029945577
+81,GT horizontal direction,1.0,0.88,0.0912247332707672
+81,GT horizontal direction,1.0,0.9,0.08275303061197486
+81,GT horizontal direction,1.0,0.92,0.07059715470131349
+81,GT horizontal direction,1.0,0.9400000000000001,0.055820145590130495
+81,GT horizontal direction,1.0,0.96,0.03956865621749635
+81,GT horizontal direction,1.0,0.98,0.01995393210264509
+81,GT horizontal direction,1.0,1.0,0.0
+81,GT horizontal direction,2.0,0.0,0.4040669097340031
+81,GT horizontal direction,2.0,0.02,0.3968847091351197
+81,GT horizontal direction,2.0,0.04,0.388627190727735
+81,GT horizontal direction,2.0,0.06,0.3804756112936646
+81,GT horizontal direction,2.0,0.08,0.3720404900039717
+81,GT horizontal direction,2.0,0.1,0.3635677753233697
+81,GT horizontal direction,2.0,0.12,0.35544469184336897
+81,GT horizontal direction,2.0,0.14,0.3483311892848102
+81,GT horizontal direction,2.0,0.16,0.3411963659264165
+81,GT horizontal direction,2.0,0.18,0.3344015398313467
+81,GT horizontal direction,2.0,0.2,0.3280979514923222
+81,GT horizontal direction,2.0,0.22,0.32079235165716496
+81,GT horizontal direction,2.0,0.24,0.3127076001066947
+81,GT horizontal direction,2.0,0.26,0.3039314262582733
+81,GT horizontal direction,2.0,0.28,0.29461836526687474
+81,GT horizontal direction,2.0,0.3,0.2849082604642874
+81,GT horizontal direction,2.0,0.32,0.27494565401749477
+81,GT horizontal direction,2.0,0.34,0.2652812422877084
+81,GT horizontal direction,2.0,0.36,0.25528705860393497
+81,GT horizontal direction,2.0,0.38,0.24595222391668578
+81,GT horizontal direction,2.0,0.4,0.2367779283971537
+81,GT horizontal direction,2.0,0.42,0.22710381481283223
+81,GT horizontal direction,2.0,0.44,0.21912646055683035
+81,GT horizontal direction,2.0,0.46,0.2124089779759306
+81,GT horizontal direction,2.0,0.48,0.2065184715316819
+81,GT horizontal direction,2.0,0.5,0.20297658414883887
+81,GT horizontal direction,2.0,0.52,0.2014824068904912
+81,GT horizontal direction,2.0,0.54,0.20111267856159262
+81,GT horizontal direction,2.0,0.56,0.20184974774165437
+81,GT horizontal direction,2.0,0.58,0.20348948722133853
+81,GT horizontal direction,2.0,0.6,0.20544637234471552
+81,GT horizontal direction,2.0,0.62,0.20599339028349448
+81,GT horizontal direction,2.0,0.64,0.20593873334846108
+81,GT horizontal direction,2.0,0.66,0.20527366350177634
+81,GT horizontal direction,2.0,0.68,0.2032791509013134
+81,GT horizontal direction,2.0,0.7000000000000001,0.19993987009502173
+81,GT horizontal direction,2.0,0.72,0.19540524793474834
+81,GT horizontal direction,2.0,0.74,0.1899922948366528
+81,GT horizontal direction,2.0,0.76,0.18380016533865812
+81,GT horizontal direction,2.0,0.78,0.17756136095463984
+81,GT horizontal direction,2.0,0.8,0.17199414655890646
+81,GT horizontal direction,2.0,0.8200000000000001,0.16628896673583776
+81,GT horizontal direction,2.0,0.84,0.1591150880827323
+81,GT horizontal direction,2.0,0.86,0.14768879338944274
+81,GT horizontal direction,2.0,0.88,0.13331448641088875
+81,GT horizontal direction,2.0,0.9,0.118928870733674
+81,GT horizontal direction,2.0,0.92,0.10536390446727965
+81,GT horizontal direction,2.0,0.9400000000000001,0.0912247332707672
+81,GT horizontal direction,2.0,0.96,0.07059715470131359
+81,GT horizontal direction,2.0,0.98,0.039568656217496265
+81,GT horizontal direction,2.0,1.0,0.0
+81,GT horizontal direction,3.0,0.0,0.7333003970268606
+81,GT horizontal direction,3.0,0.02,0.7088587836757005
+81,GT horizontal direction,3.0,0.04,0.6845293615419725
+81,GT horizontal direction,3.0,0.06,0.6601008023648285
+81,GT horizontal direction,3.0,0.08,0.6359932420490035
+81,GT horizontal direction,3.0,0.1,0.6139012832992076
+81,GT horizontal direction,3.0,0.12,0.5927254073381582
+81,GT horizontal direction,3.0,0.14,0.571389828846414
+81,GT horizontal direction,3.0,0.16,0.549583471962011
+81,GT horizontal direction,3.0,0.18,0.5271760367404617
+81,GT horizontal direction,3.0,0.2,0.5057650710374458
+81,GT horizontal direction,3.0,0.22,0.4866348023976761
+81,GT horizontal direction,3.0,0.24,0.46850055818295055
+81,GT horizontal direction,3.0,0.26,0.4522537980696557
+81,GT horizontal direction,3.0,0.28,0.4377777716419101
+81,GT horizontal direction,3.0,0.3,0.42430726104017713
+81,GT horizontal direction,3.0,0.32,0.41139153449542093
+81,GT horizontal direction,3.0,0.34,0.400544234543451
+81,GT horizontal direction,3.0,0.36,0.3886271983137657
+81,GT horizontal direction,3.0,0.38,0.37622828395697894
+81,GT horizontal direction,3.0,0.4,0.36356778323714334
+81,GT horizontal direction,3.0,0.42,0.35189385566817555
+81,GT horizontal direction,3.0,0.44,0.341196372080037
+81,GT horizontal direction,3.0,0.46,0.33129435849776495
+81,GT horizontal direction,3.0,0.48,0.3207923576089921
+81,GT horizontal direction,3.0,0.5,0.3082546249076928
+81,GT horizontal direction,3.0,0.52,0.2946183722800769
+81,GT horizontal direction,3.0,0.54,0.2798722870006148
+81,GT horizontal direction,3.0,0.56,0.26528124878257775
+81,GT horizontal direction,3.0,0.58,0.25037329378327383
+81,GT horizontal direction,3.0,0.6,0.2367779340862307
+81,GT horizontal direction,3.0,0.62,0.22293921551536103
+81,GT horizontal direction,3.0,0.64,0.21240898139739575
+81,GT horizontal direction,3.0,0.66,0.2043955294032675
+81,GT horizontal direction,3.0,0.68,0.20148240744908855
+81,GT horizontal direction,3.0,0.7000000000000001,0.20136452491414447
+81,GT horizontal direction,3.0,0.72,0.20348948646889684
+81,GT horizontal direction,3.0,0.74,0.206036831729235
+81,GT horizontal direction,3.0,0.76,0.20593873329387988
+81,GT horizontal direction,3.0,0.78,0.204513590038665
+81,GT horizontal direction,3.0,0.8,0.19993987113710643
+81,GT horizontal direction,3.0,0.8200000000000001,0.1928250669709429
+81,GT horizontal direction,3.0,0.84,0.18380016683014794
+81,GT horizontal direction,3.0,0.86,0.17471112523463694
+81,GT horizontal direction,3.0,0.88,0.16628896785855107
+81,GT horizontal direction,3.0,0.9,0.15391049183049638
+81,GT horizontal direction,3.0,0.92,0.13331448810807559
+81,GT horizontal direction,3.0,0.9400000000000001,0.11200797996367678
+81,GT horizontal direction,3.0,0.96,0.09122473419076671
+81,GT horizontal direction,3.0,0.98,0.05582014648520254
+81,GT horizontal direction,3.0,1.0,0.0
+81,GT horizontal direction,5.0,0.0,2.0441246274202496
+81,GT horizontal direction,5.0,0.02,1.9582832125833858
+81,GT horizontal direction,5.0,0.04,1.875230952371122
+81,GT horizontal direction,5.0,0.06,1.7940127082387924
+81,GT horizontal direction,5.0,0.08,1.7131311034312524
+81,GT horizontal direction,5.0,0.1,1.6336058103979045
+81,GT horizontal direction,5.0,0.12,1.5563793404364625
+81,GT horizontal direction,5.0,0.14,1.4822050084901064
+81,GT horizontal direction,5.0,0.16,1.4107503138582187
+81,GT horizontal direction,5.0,0.18,1.3408974779601186
+81,GT horizontal direction,5.0,0.2,1.2736284840327547
+81,GT horizontal direction,5.0,0.22,1.2094769057252903
+81,GT horizontal direction,5.0,0.24,1.1475185205351572
+81,GT horizontal direction,5.0,0.26,1.0883526727986967
+81,GT horizontal direction,5.0,0.28,1.0296124987589368
+81,GT horizontal direction,5.0,0.3,0.9716066002918634
+81,GT horizontal direction,5.0,0.32,0.9160913146410267
+81,GT horizontal direction,5.0,0.34,0.8654242978150158
+81,GT horizontal direction,5.0,0.36,0.8209779091738277
+81,GT horizontal direction,5.0,0.38,0.7777000566594635
+81,GT horizontal direction,5.0,0.4,0.7333004173407256
+81,GT horizontal direction,5.0,0.42,0.6925592347778501
+81,GT horizontal direction,5.0,0.44,0.6520082123217458
+81,GT horizontal direction,5.0,0.46,0.6139012989072044
+81,GT horizontal direction,5.0,0.48,0.5786037127114121
+81,GT horizontal direction,5.0,0.5,0.5421132267400776
+81,GT horizontal direction,5.0,0.52,0.5057650842347093
+81,GT horizontal direction,5.0,0.54,0.4743205916736135
+81,GT horizontal direction,5.0,0.56,0.4472277544377456
+81,GT horizontal direction,5.0,0.58,0.42430726883794784
+81,GT horizontal direction,5.0,0.6,0.4040669229618015
+81,GT horizontal direction,5.0,0.62,0.3846250651271416
+81,GT horizontal direction,5.0,0.64,0.36356778975397763
+81,GT horizontal direction,5.0,0.66,0.344751020458555
+81,GT horizontal direction,5.0,0.68,0.3280979614523651
+81,GT horizontal direction,5.0,0.7000000000000001,0.3082546302824454
+81,GT horizontal direction,5.0,0.72,0.2849082730813213
+81,GT horizontal direction,5.0,0.74,0.2603469481742223
+81,GT horizontal direction,5.0,0.76,0.23677793872599168
+81,GT horizontal direction,5.0,0.78,0.21563624350462152
+81,GT horizontal direction,5.0,0.8,0.20297658655457057
+81,GT horizontal direction,5.0,0.8200000000000001,0.20136452475741382
+81,GT horizontal direction,5.0,0.84,0.20544637131109433
+81,GT horizontal direction,5.0,0.86,0.20586476217764726
+81,GT horizontal direction,5.0,0.88,0.19993987200383662
+81,GT horizontal direction,5.0,0.9,0.18709022698406794
+81,GT horizontal direction,5.0,0.92,0.17199414845536007
+81,GT horizontal direction,5.0,0.9400000000000001,0.1539104932783102
+81,GT horizontal direction,5.0,0.96,0.11892887319023464
+81,GT horizontal direction,5.0,0.98,0.0827530324538455
+81,GT horizontal direction,5.0,1.0,0.0
+81,Perpendicular horizontal,0.25,0.0,0.12753005445162355
+81,Perpendicular horizontal,0.25,0.02,0.12554057545024688
+81,Perpendicular horizontal,0.25,0.04,0.12352617743570968
+81,Perpendicular horizontal,0.25,0.06,0.12148941913573072
+81,Perpendicular horizontal,0.25,0.08,0.11946011790116799
+81,Perpendicular horizontal,0.25,0.1,0.11744271635280579
+81,Perpendicular horizontal,0.25,0.12,0.11547482260046664
+81,Perpendicular horizontal,0.25,0.14,0.11355387993452948
+81,Perpendicular horizontal,0.25,0.16,0.11163702048081584
+81,Perpendicular horizontal,0.25,0.18,0.1098091585091634
+81,Perpendicular horizontal,0.25,0.2,0.10794822801582296
+81,Perpendicular horizontal,0.25,0.22,0.10603194907962538
+81,Perpendicular horizontal,0.25,0.24,0.10400472864449388
+81,Perpendicular horizontal,0.25,0.26,0.10181712698261326
+81,Perpendicular horizontal,0.25,0.28,0.09954581317061378
+81,Perpendicular horizontal,0.25,0.3,0.09730246301374777
+81,Perpendicular horizontal,0.25,0.32,0.09502750967240098
+81,Perpendicular horizontal,0.25,0.34,0.09282716538327714
+81,Perpendicular horizontal,0.25,0.36,0.09077714552455209
+81,Perpendicular horizontal,0.25,0.38,0.08882277464704874
+81,Perpendicular horizontal,0.25,0.4,0.08685781809985821
+81,Perpendicular horizontal,0.25,0.42,0.08488286365427697
+81,Perpendicular horizontal,0.25,0.44,0.08280995422799747
+81,Perpendicular horizontal,0.25,0.46,0.08058877044157015
+81,Perpendicular horizontal,0.25,0.48,0.07814572072426289
+81,Perpendicular horizontal,0.25,0.5,0.07565483712430152
+81,Perpendicular horizontal,0.25,0.52,0.07314188015012679
+81,Perpendicular horizontal,0.25,0.54,0.07067112237891066
+81,Perpendicular horizontal,0.25,0.56,0.06832979662520808
+81,Perpendicular horizontal,0.25,0.58,0.06619784431347049
+81,Perpendicular horizontal,0.25,0.6,0.0641522527171665
+81,Perpendicular horizontal,0.25,0.62,0.06215961552540656
+81,Perpendicular horizontal,0.25,0.64,0.06010007813315085
+81,Perpendicular horizontal,0.25,0.66,0.05780644864792982
+81,Perpendicular horizontal,0.25,0.68,0.05513977025333321
+81,Perpendicular horizontal,0.25,0.7000000000000001,0.05204572865071817
+81,Perpendicular horizontal,0.25,0.72,0.04879845437009664
+81,Perpendicular horizontal,0.25,0.74,0.045562412134589905
+81,Perpendicular horizontal,0.25,0.76,0.042495670140819564
+81,Perpendicular horizontal,0.25,0.78,0.039823683376377206
+81,Perpendicular horizontal,0.25,0.8,0.03758802869457614
+81,Perpendicular horizontal,0.25,0.8200000000000001,0.03556796726235864
+81,Perpendicular horizontal,0.25,0.84,0.03367260295083948
+81,Perpendicular horizontal,0.25,0.86,0.031614200255419195
+81,Perpendicular horizontal,0.25,0.88,0.028959476290800833
+81,Perpendicular horizontal,0.25,0.9,0.02489584719979666
+81,Perpendicular horizontal,0.25,0.92,0.01998156635731503
+81,Perpendicular horizontal,0.25,0.9400000000000001,0.014994872814915142
+81,Perpendicular horizontal,0.25,0.96,0.009994919463291516
+81,Perpendicular horizontal,0.25,0.98,0.004995314035170497
+81,Perpendicular horizontal,0.25,1.0,0.0
+81,Perpendicular horizontal,0.5,0.0,0.22404334590243039
+81,Perpendicular horizontal,0.5,0.02,0.2201978650152294
+81,Perpendicular horizontal,0.5,0.04,0.21637038699688682
+81,Perpendicular horizontal,0.5,0.06,0.2126377788378177
+81,Perpendicular horizontal,0.5,0.08,0.2090048844283057
+81,Perpendicular horizontal,0.5,0.1,0.2052412623510052
+81,Perpendicular horizontal,0.5,0.12,0.20131475050111167
+81,Perpendicular horizontal,0.5,0.14,0.19739172773475136
+81,Perpendicular horizontal,0.5,0.16,0.19339627060065215
+81,Perpendicular horizontal,0.5,0.18,0.18947512669221275
+81,Perpendicular horizontal,0.5,0.2,0.18551716740703936
+81,Perpendicular horizontal,0.5,0.22,0.1814682845186927
+81,Perpendicular horizontal,0.5,0.24,0.17743609282933592
+81,Perpendicular horizontal,0.5,0.26,0.17347271385511964
+81,Perpendicular horizontal,0.5,0.28,0.16966386908824196
+81,Perpendicular horizontal,0.5,0.3,0.1658745774929743
+81,Perpendicular horizontal,0.5,0.32,0.16206302388722776
+81,Perpendicular horizontal,0.5,0.34,0.1581256314024304
+81,Perpendicular horizontal,0.5,0.36,0.15427722023073392
+81,Perpendicular horizontal,0.5,0.38,0.1504963437029052
+81,Perpendicular horizontal,0.5,0.4,0.14671536230042567
+81,Perpendicular horizontal,0.5,0.42,0.1428688953185196
+81,Perpendicular horizontal,0.5,0.44,0.13893781743780934
+81,Perpendicular horizontal,0.5,0.46,0.13504071746103263
+81,Perpendicular horizontal,0.5,0.48,0.13131087260872737
+81,Perpendicular horizontal,0.5,0.5,0.12753005445162355
+81,Perpendicular horizontal,0.5,0.52,0.12352617743570976
+81,Perpendicular horizontal,0.5,0.54,0.11946011790116794
+81,Perpendicular horizontal,0.5,0.56,0.11547482260046664
+81,Perpendicular horizontal,0.5,0.58,0.1116370204808159
+81,Perpendicular horizontal,0.5,0.6,0.10794822801582289
+81,Perpendicular horizontal,0.5,0.62,0.10400472864449388
+81,Perpendicular horizontal,0.5,0.64,0.09954581317061378
+81,Perpendicular horizontal,0.5,0.66,0.09502750967240091
+81,Perpendicular horizontal,0.5,0.68,0.09077714552455209
+81,Perpendicular horizontal,0.5,0.7000000000000001,0.08685781809985821
+81,Perpendicular horizontal,0.5,0.72,0.0828099542279974
+81,Perpendicular horizontal,0.5,0.74,0.07814572072426289
+81,Perpendicular horizontal,0.5,0.76,0.07314188015012679
+81,Perpendicular horizontal,0.5,0.78,0.06832979662520816
+81,Perpendicular horizontal,0.5,0.8,0.0641522527171665
+81,Perpendicular horizontal,0.5,0.8200000000000001,0.06010007813315085
+81,Perpendicular horizontal,0.5,0.84,0.055139770253333324
+81,Perpendicular horizontal,0.5,0.86,0.04879845437009664
+81,Perpendicular horizontal,0.5,0.88,0.042495670140819564
+81,Perpendicular horizontal,0.5,0.9,0.03758802869457623
+81,Perpendicular horizontal,0.5,0.92,0.0336726029508394
+81,Perpendicular horizontal,0.5,0.9400000000000001,0.028959476290800833
+81,Perpendicular horizontal,0.5,0.96,0.01998156635731512
+81,Perpendicular horizontal,0.5,0.98,0.009994919463291426
+81,Perpendicular horizontal,0.5,1.0,0.0
+81,Perpendicular horizontal,1.0,0.0,0.37873190369755416
+81,Perpendicular horizontal,1.0,0.02,0.3722883264996678
+81,Perpendicular horizontal,1.0,0.04,0.36605355893267677
+81,Perpendicular horizontal,1.0,0.06,0.3599463729963803
+81,Perpendicular horizontal,1.0,0.08,0.35400277120357493
+81,Perpendicular horizontal,1.0,0.1,0.34813218707371074
+81,Perpendicular horizontal,1.0,0.12,0.3421711995638766
+81,Perpendicular horizontal,1.0,0.14,0.33627197678229953
+81,Perpendicular horizontal,1.0,0.16,0.3306081184859659
+81,Perpendicular horizontal,1.0,0.18,0.3250501315841787
+81,Perpendicular horizontal,1.0,0.2,0.3195428961406176
+81,Perpendicular horizontal,1.0,0.22,0.31394428944798086
+81,Perpendicular horizontal,1.0,0.24,0.3080685879723784
+81,Perpendicular horizontal,1.0,0.26,0.3020532778320376
+81,Perpendicular horizontal,1.0,0.28,0.296042638173844
+81,Perpendicular horizontal,1.0,0.3,0.2898760853816966
+81,Perpendicular horizontal,1.0,0.32,0.2839111493591279
+81,Perpendicular horizontal,1.0,0.34,0.2779153699347459
+81,Perpendicular horizontal,1.0,0.36,0.2719316271485391
+81,Perpendicular horizontal,1.0,0.38,0.2657765658731708
+81,Perpendicular horizontal,1.0,0.4,0.2592638721774341
+81,Perpendicular horizontal,1.0,0.42,0.25249683806474627
+81,Perpendicular horizontal,1.0,0.44,0.24570906388440175
+81,Perpendicular horizontal,1.0,0.46,0.23889106290065065
+81,Perpendicular horizontal,1.0,0.48,0.23168861736455051
+81,Perpendicular horizontal,1.0,0.5,0.22404334590243039
+81,Perpendicular horizontal,1.0,0.52,0.21637038699688674
+81,Perpendicular horizontal,1.0,0.54,0.2090048844283057
+81,Perpendicular horizontal,1.0,0.56,0.20131475050111167
+81,Perpendicular horizontal,1.0,0.58,0.19339627060065206
+81,Perpendicular horizontal,1.0,0.6,0.18551716740703936
+81,Perpendicular horizontal,1.0,0.62,0.17743609282933592
+81,Perpendicular horizontal,1.0,0.64,0.16966386908824205
+81,Perpendicular horizontal,1.0,0.66,0.16206302388722776
+81,Perpendicular horizontal,1.0,0.68,0.15427722023073392
+81,Perpendicular horizontal,1.0,0.7000000000000001,0.14671536230042573
+81,Perpendicular horizontal,1.0,0.72,0.13893781743780934
+81,Perpendicular horizontal,1.0,0.74,0.13131087260872742
+81,Perpendicular horizontal,1.0,0.76,0.12352617743570968
+81,Perpendicular horizontal,1.0,0.78,0.11547482260046664
+81,Perpendicular horizontal,1.0,0.8,0.10794822801582285
+81,Perpendicular horizontal,1.0,0.8200000000000001,0.09954581317061378
+81,Perpendicular horizontal,1.0,0.84,0.09077714552455209
+81,Perpendicular horizontal,1.0,0.86,0.08280995422799736
+81,Perpendicular horizontal,1.0,0.88,0.07314188015012679
+81,Perpendicular horizontal,1.0,0.9,0.0641522527171665
+81,Perpendicular horizontal,1.0,0.92,0.05513977025333337
+81,Perpendicular horizontal,1.0,0.9400000000000001,0.042495670140819564
+81,Perpendicular horizontal,1.0,0.96,0.03367260295083952
+81,Perpendicular horizontal,1.0,0.98,0.019981566357315225
+81,Perpendicular horizontal,1.0,1.0,0.0
+81,Perpendicular horizontal,2.0,0.0,0.9945941119249612
+81,Perpendicular horizontal,2.0,0.02,0.9594352962483496
+81,Perpendicular horizontal,2.0,0.04,0.9247663730144965
+81,Perpendicular horizontal,2.0,0.06,0.8906375283438882
+81,Perpendicular horizontal,2.0,0.08,0.8571181659799303
+81,Perpendicular horizontal,2.0,0.1,0.8243667993030228
+81,Perpendicular horizontal,2.0,0.12,0.7925412691348684
+81,Perpendicular horizontal,2.0,0.14,0.7616810607187176
+81,Perpendicular horizontal,2.0,0.16,0.7317288683996547
+81,Perpendicular horizontal,2.0,0.18,0.7025571116889217
+81,Perpendicular horizontal,2.0,0.2,0.6744495653280577
+81,Perpendicular horizontal,2.0,0.22,0.6476380505475184
+81,Perpendicular horizontal,2.0,0.24,0.6218008240036702
+81,Perpendicular horizontal,2.0,0.26,0.5973991931143655
+81,Perpendicular horizontal,2.0,0.28,0.5743862727932697
+81,Perpendicular horizontal,2.0,0.3,0.5521482655374476
+81,Perpendicular horizontal,2.0,0.32,0.530535349952402
+81,Perpendicular horizontal,2.0,0.34,0.5105534274631619
+81,Perpendicular horizontal,2.0,0.36,0.49182044640993233
+81,Perpendicular horizontal,2.0,0.38,0.47435114097629216
+81,Perpendicular horizontal,2.0,0.4,0.4575029055589487
+81,Perpendicular horizontal,2.0,0.42,0.44053103956117545
+81,Perpendicular horizontal,2.0,0.44,0.4238195651488222
+81,Perpendicular horizontal,2.0,0.46,0.4075833516145217
+81,Perpendicular horizontal,2.0,0.48,0.3924001508512797
+81,Perpendicular horizontal,2.0,0.5,0.37873190369755416
+81,Perpendicular horizontal,2.0,0.52,0.36605355893267677
+81,Perpendicular horizontal,2.0,0.54,0.3540027712035747
+81,Perpendicular horizontal,2.0,0.56,0.3421711995638766
+81,Perpendicular horizontal,2.0,0.58,0.3306081184859659
+81,Perpendicular horizontal,2.0,0.6,0.3195428961406176
+81,Perpendicular horizontal,2.0,0.62,0.30806858797237846
+81,Perpendicular horizontal,2.0,0.64,0.296042638173844
+81,Perpendicular horizontal,2.0,0.66,0.2839111493591279
+81,Perpendicular horizontal,2.0,0.68,0.271931627148539
+81,Perpendicular horizontal,2.0,0.7000000000000001,0.2592638721774341
+81,Perpendicular horizontal,2.0,0.72,0.24570906388440175
+81,Perpendicular horizontal,2.0,0.74,0.23168861736455068
+81,Perpendicular horizontal,2.0,0.76,0.21637038699688654
+81,Perpendicular horizontal,2.0,0.78,0.20131475050111167
+81,Perpendicular horizontal,2.0,0.8,0.18551716740703936
+81,Perpendicular horizontal,2.0,0.8200000000000001,0.16966386908824196
+81,Perpendicular horizontal,2.0,0.84,0.15427722023073392
+81,Perpendicular horizontal,2.0,0.86,0.13893781743780934
+81,Perpendicular horizontal,2.0,0.88,0.12352617743570968
+81,Perpendicular horizontal,2.0,0.9,0.10794822801582282
+81,Perpendicular horizontal,2.0,0.92,0.09077714552455209
+81,Perpendicular horizontal,2.0,0.9400000000000001,0.07314188015012679
+81,Perpendicular horizontal,2.0,0.96,0.05513977025333348
+81,Perpendicular horizontal,2.0,0.98,0.03367260295083952
+81,Perpendicular horizontal,2.0,1.0,0.0
+81,Perpendicular horizontal,3.0,0.0,1.9361559931307128
+81,Perpendicular horizontal,3.0,0.02,1.8780230819683952
+81,Perpendicular horizontal,3.0,0.04,1.8200005743485932
+81,Perpendicular horizontal,3.0,0.06,1.7620880469604878
+81,Perpendicular horizontal,3.0,0.08,1.704264484390782
+81,Perpendicular horizontal,3.0,0.1,1.6465816277976355
+81,Perpendicular horizontal,3.0,0.12,1.5890590210758464
+81,Perpendicular horizontal,3.0,0.14,1.531746329728326
+81,Perpendicular horizontal,3.0,0.16,1.4746505793562599
+81,Perpendicular horizontal,3.0,0.18,1.4177807095627446
+81,Perpendicular horizontal,3.0,0.2,1.361190703760085
+81,Perpendicular horizontal,3.0,0.22,1.304940778894304
+81,Perpendicular horizontal,3.0,0.24,1.2490158436633385
+81,Perpendicular horizontal,3.0,0.26,1.193484075430991
+81,Perpendicular horizontal,3.0,0.28,1.1384228649481534
+81,Perpendicular horizontal,3.0,0.3,1.0839666623537625
+81,Perpendicular horizontal,3.0,0.32,1.0301220581206174
+81,Perpendicular horizontal,3.0,0.34,0.9769682515035297
+81,Perpendicular horizontal,3.0,0.36,0.924766373014496
+81,Perpendicular horizontal,3.0,0.38,0.873787437963013
+81,Perpendicular horizontal,3.0,0.4,0.8243667993030228
+81,Perpendicular horizontal,3.0,0.42,0.7769689471185645
+81,Perpendicular horizontal,3.0,0.44,0.7317288683996547
+81,Perpendicular horizontal,3.0,0.46,0.688337872334087
+81,Perpendicular horizontal,3.0,0.48,0.6476380505475184
+81,Perpendicular horizontal,3.0,0.5,0.609365087913882
+81,Perpendicular horizontal,3.0,0.52,0.5743862727932697
+81,Perpendicular horizontal,3.0,0.54,0.5411381984613092
+81,Perpendicular horizontal,3.0,0.56,0.5105534274631619
+81,Perpendicular horizontal,3.0,0.58,0.48297941022403373
+81,Perpendicular horizontal,3.0,0.6,0.4575029055589487
+81,Perpendicular horizontal,3.0,0.62,0.43215421571106727
+81,Perpendicular horizontal,3.0,0.64,0.40758335161452175
+81,Perpendicular horizontal,3.0,0.66,0.38537463289727536
+81,Perpendicular horizontal,3.0,0.68,0.36605355893267677
+81,Perpendicular horizontal,3.0,0.7000000000000001,0.34813218707371074
+81,Perpendicular horizontal,3.0,0.72,0.3306081184859659
+81,Perpendicular horizontal,3.0,0.74,0.31394428944798086
+81,Perpendicular horizontal,3.0,0.76,0.296042638173844
+81,Perpendicular horizontal,3.0,0.78,0.2779153699347459
+81,Perpendicular horizontal,3.0,0.8,0.2592638721774339
+81,Perpendicular horizontal,3.0,0.8200000000000001,0.23889106290065049
+81,Perpendicular horizontal,3.0,0.84,0.21637038699688663
+81,Perpendicular horizontal,3.0,0.86,0.193396270600652
+81,Perpendicular horizontal,3.0,0.88,0.16966386908824216
+81,Perpendicular horizontal,3.0,0.9,0.14671536230042584
+81,Perpendicular horizontal,3.0,0.92,0.1235261774357097
+81,Perpendicular horizontal,3.0,0.9400000000000001,0.09954581317061378
+81,Perpendicular horizontal,3.0,0.96,0.07314188015012701
+81,Perpendicular horizontal,3.0,0.98,0.042495670140819564
+81,Perpendicular horizontal,3.0,1.0,0.0
+81,Perpendicular horizontal,5.0,0.0,3.9050618022920003
+81,Perpendicular horizontal,5.0,0.02,3.8059048071484978
+81,Perpendicular horizontal,5.0,0.04,3.706777492222616
+81,Perpendicular horizontal,5.0,0.06,3.6076876783829794
+81,Perpendicular horizontal,5.0,0.08,3.50864278263091
+81,Perpendicular horizontal,5.0,0.1,3.409644962446235
+81,Perpendicular horizontal,5.0,0.12,3.310702892116419
+81,Perpendicular horizontal,5.0,0.14,3.2118219431057806
+81,Perpendicular horizontal,5.0,0.16,3.113003378529591
+81,Perpendicular horizontal,5.0,0.18,3.01425255642507
+81,Perpendicular horizontal,5.0,0.2,2.915578656815152
+81,Perpendicular horizontal,5.0,0.22,2.816992667970129
+81,Perpendicular horizontal,5.0,0.24,2.7185094899359914
+81,Perpendicular horizontal,5.0,0.26,2.620150638747798
+81,Perpendicular horizontal,5.0,0.28,2.5219148012332284
+81,Perpendicular horizontal,5.0,0.3,2.4238125291439885
+81,Perpendicular horizontal,5.0,0.32,2.3258728776040813
+81,Perpendicular horizontal,5.0,0.34,2.2281187284339095
+81,Perpendicular horizontal,5.0,0.36,2.1305712181860565
+81,Perpendicular horizontal,5.0,0.38,2.0332443429316367
+81,Perpendicular horizontal,5.0,0.4,1.9361559931307128
+81,Perpendicular horizontal,5.0,0.42,1.839330280344692
+81,Perpendicular horizontal,5.0,0.44,1.742804782103259
+81,Perpendicular horizontal,5.0,0.46,1.6465816277976353
+81,Perpendicular horizontal,5.0,0.48,1.5508267987658506
+81,Perpendicular horizontal,5.0,0.5,1.4556692289934532
+81,Perpendicular horizontal,5.0,0.52,1.361190703760085
+81,Perpendicular horizontal,5.0,0.54,1.2676144738735113
+81,Perpendicular horizontal,5.0,0.56,1.1750709500237515
+81,Perpendicular horizontal,5.0,0.58,1.0839666623537625
+81,Perpendicular horizontal,5.0,0.6,0.9945941119249612
+81,Perpendicular horizontal,5.0,0.62,0.9076332668804765
+81,Perpendicular horizontal,5.0,0.64,0.8243667993030231
+81,Perpendicular horizontal,5.0,0.66,0.746584392377738
+81,Perpendicular horizontal,5.0,0.68,0.6744495653280573
+81,Perpendicular horizontal,5.0,0.7000000000000001,0.6093650879138819
+81,Perpendicular horizontal,5.0,0.72,0.5521482655374478
+81,Perpendicular horizontal,5.0,0.74,0.501058388848479
+81,Perpendicular horizontal,5.0,0.76,0.45750290555894846
+81,Perpendicular horizontal,5.0,0.78,0.4156071503131996
+81,Perpendicular horizontal,5.0,0.8,0.37873190369755416
+81,Perpendicular horizontal,5.0,0.8200000000000001,0.34813218707371074
+81,Perpendicular horizontal,5.0,0.84,0.31954289614061787
+81,Perpendicular horizontal,5.0,0.86,0.2898760853816966
+81,Perpendicular horizontal,5.0,0.88,0.2592638721774341
+81,Perpendicular horizontal,5.0,0.9,0.22404334590243039
+81,Perpendicular horizontal,5.0,0.92,0.18551716740703936
+81,Perpendicular horizontal,5.0,0.9400000000000001,0.14671536230042567
+81,Perpendicular horizontal,5.0,0.96,0.10794822801582296
+81,Perpendicular horizontal,5.0,0.98,0.0641522527171665
+81,Perpendicular horizontal,5.0,1.0,0.0
+52,GT horizontal direction,0.25,0.0,0.15093808222754523
+52,GT horizontal direction,0.25,0.02,0.1486210116394857
+52,GT horizontal direction,0.25,0.04,0.14630629301691006
+52,GT horizontal direction,0.25,0.06,0.14394554006349294
+52,GT horizontal direction,0.25,0.08,0.14155226070318727
+52,GT horizontal direction,0.25,0.1,0.13912777176830737
+52,GT horizontal direction,0.25,0.12,0.1366571394307068
+52,GT horizontal direction,0.25,0.14,0.13421054777507618
+52,GT horizontal direction,0.25,0.16,0.13177676254087656
+52,GT horizontal direction,0.25,0.18,0.1293959723101006
+52,GT horizontal direction,0.25,0.2,0.12708339074391556
+52,GT horizontal direction,0.25,0.22,0.12483341758002905
+52,GT horizontal direction,0.25,0.24,0.1226727496508553
+52,GT horizontal direction,0.25,0.26,0.12053276892027927
+52,GT horizontal direction,0.25,0.28,0.11842388977715616
+52,GT horizontal direction,0.25,0.3,0.1163565417684452
+52,GT horizontal direction,0.25,0.32,0.11436597154301172
+52,GT horizontal direction,0.25,0.34,0.11247905613761859
+52,GT horizontal direction,0.25,0.36,0.11059038271240096
+52,GT horizontal direction,0.25,0.38,0.10873807960101411
+52,GT horizontal direction,0.25,0.4,0.10690965493217891
+52,GT horizontal direction,0.25,0.42,0.10505669656591674
+52,GT horizontal direction,0.25,0.44,0.1032101314214557
+52,GT horizontal direction,0.25,0.46,0.10140117276886115
+52,GT horizontal direction,0.25,0.48,0.09957401660546346
+52,GT horizontal direction,0.25,0.5,0.09772992665779534
+52,GT horizontal direction,0.25,0.52,0.09586411726283015
+52,GT horizontal direction,0.25,0.54,0.09387734590992021
+52,GT horizontal direction,0.25,0.56,0.09180241990946378
+52,GT horizontal direction,0.25,0.58,0.08958572688758265
+52,GT horizontal direction,0.25,0.6,0.08728137503891086
+52,GT horizontal direction,0.25,0.62,0.08468544196996254
+52,GT horizontal direction,0.25,0.64,0.0815499913416265
+52,GT horizontal direction,0.25,0.66,0.07815119910810543
+52,GT horizontal direction,0.25,0.68,0.07454942852524683
+52,GT horizontal direction,0.25,0.7000000000000001,0.070773968953464
+52,GT horizontal direction,0.25,0.72,0.06685562757644571
+52,GT horizontal direction,0.25,0.74,0.06280341647695974
+52,GT horizontal direction,0.25,0.76,0.0586114382540726
+52,GT horizontal direction,0.25,0.78,0.054277166470729214
+52,GT horizontal direction,0.25,0.8,0.049694438524613305
+52,GT horizontal direction,0.25,0.8200000000000001,0.04491997883363824
+52,GT horizontal direction,0.25,0.84,0.03999101469063304
+52,GT horizontal direction,0.25,0.86,0.035000000249368834
+52,GT horizontal direction,0.25,0.88,0.030000000213743556
+52,GT horizontal direction,0.25,0.9,0.0250000001781198
+52,GT horizontal direction,0.25,0.92,0.020000000142496026
+52,GT horizontal direction,0.25,0.9400000000000001,0.01500000010687128
+52,GT horizontal direction,0.25,0.96,0.010000000071247513
+52,GT horizontal direction,0.25,0.98,0.0050000000356237645
+52,GT horizontal direction,0.25,1.0,0.0
+52,GT horizontal direction,0.5,0.0,0.25120623659938424
+52,GT horizontal direction,0.5,0.02,0.24886511350164728
+52,GT horizontal direction,0.5,0.04,0.2462197794954267
+52,GT horizontal direction,0.5,0.06,0.24336689709641943
+52,GT horizontal direction,0.5,0.08,0.24012419677006255
+52,GT horizontal direction,0.5,0.1,0.23654066661389037
+52,GT horizontal direction,0.5,0.12,0.23283126494166143
+52,GT horizontal direction,0.5,0.14,0.22885169083974877
+52,GT horizontal direction,0.5,0.16,0.22455667463270063
+52,GT horizontal direction,0.5,0.18,0.22017194533575635
+52,GT horizontal direction,0.5,0.2,0.21585060523709734
+52,GT horizontal direction,0.5,0.22,0.21155821695347998
+52,GT horizontal direction,0.5,0.24,0.20712300601953415
+52,GT horizontal direction,0.5,0.26,0.20279202044460232
+52,GT horizontal direction,0.5,0.28,0.19850979467813085
+52,GT horizontal direction,0.5,0.3,0.19417277549046938
+52,GT horizontal direction,0.5,0.32,0.18987089261293988
+52,GT horizontal direction,0.5,0.34,0.18561838446038764
+52,GT horizontal direction,0.5,0.36,0.18142360252108472
+52,GT horizontal direction,0.5,0.38,0.17737918323814741
+52,GT horizontal direction,0.5,0.4,0.17329112440065395
+52,GT horizontal direction,0.5,0.42,0.16902499020421607
+52,GT horizontal direction,0.5,0.44,0.16462624538913792
+52,GT horizontal direction,0.5,0.46,0.16013333596357043
+52,GT horizontal direction,0.5,0.48,0.15552970209758424
+52,GT horizontal direction,0.5,0.5,0.15093808222754523
+52,GT horizontal direction,0.5,0.52,0.14630629301691006
+52,GT horizontal direction,0.5,0.54,0.14155226070318735
+52,GT horizontal direction,0.5,0.56,0.13665713943070687
+52,GT horizontal direction,0.5,0.58,0.13177676254087642
+52,GT horizontal direction,0.5,0.6,0.12708339074391556
+52,GT horizontal direction,0.5,0.62,0.1226727496508553
+52,GT horizontal direction,0.5,0.64,0.11842388977715616
+52,GT horizontal direction,0.5,0.66,0.11436597154301183
+52,GT horizontal direction,0.5,0.68,0.1105903827124011
+52,GT horizontal direction,0.5,0.7000000000000001,0.1069096549321788
+52,GT horizontal direction,0.5,0.72,0.1032101314214557
+52,GT horizontal direction,0.5,0.74,0.09957401660546346
+52,GT horizontal direction,0.5,0.76,0.09586411726283015
+52,GT horizontal direction,0.5,0.78,0.09180241990946378
+52,GT horizontal direction,0.5,0.8,0.08728137503891098
+52,GT horizontal direction,0.5,0.8200000000000001,0.08154999134162627
+52,GT horizontal direction,0.5,0.84,0.0745494285252466
+52,GT horizontal direction,0.5,0.86,0.06685562757644571
+52,GT horizontal direction,0.5,0.88,0.0586114382540726
+52,GT horizontal direction,0.5,0.9,0.049694438524613305
+52,GT horizontal direction,0.5,0.92,0.03999101469063336
+52,GT horizontal direction,0.5,0.9400000000000001,0.03000000021374324
+52,GT horizontal direction,0.5,0.96,0.02000000014249571
+52,GT horizontal direction,0.5,0.98,0.010000000071247513
+52,GT horizontal direction,0.5,1.0,0.0
+52,GT horizontal direction,1.0,0.0,0.27469941310204854
+52,GT horizontal direction,1.0,0.02,0.2709050476171124
+52,GT horizontal direction,1.0,0.04,0.2682217770388131
+52,GT horizontal direction,1.0,0.06,0.26635292437675423
+52,GT horizontal direction,1.0,0.08,0.26512013392206885
+52,GT horizontal direction,1.0,0.1,0.2644524734098339
+52,GT horizontal direction,1.0,0.12,0.2643942130997648
+52,GT horizontal direction,1.0,0.14,0.2643052599568164
+52,GT horizontal direction,1.0,0.16,0.2639924975954787
+52,GT horizontal direction,1.0,0.18,0.2637233379215359
+52,GT horizontal direction,1.0,0.2,0.26335126773008033
+52,GT horizontal direction,1.0,0.22,0.26303871172491394
+52,GT horizontal direction,1.0,0.24,0.2629965085338762
+52,GT horizontal direction,1.0,0.26,0.26292579573610514
+52,GT horizontal direction,1.0,0.28,0.26266707820470464
+52,GT horizontal direction,1.0,0.3,0.26247186284368945
+52,GT horizontal direction,1.0,0.32,0.2619852605026501
+52,GT horizontal direction,1.0,0.34,0.26141028705949126
+52,GT horizontal direction,1.0,0.36,0.26093179490997187
+52,GT horizontal direction,1.0,0.38,0.2601004483950286
+52,GT horizontal direction,1.0,0.4,0.2589263646884643
+52,GT horizontal direction,1.0,0.42,0.25828635169004416
+52,GT horizontal direction,1.0,0.44,0.25764714510656983
+52,GT horizontal direction,1.0,0.46,0.2567205733912317
+52,GT horizontal direction,1.0,0.48,0.2547475681581868
+52,GT horizontal direction,1.0,0.5,0.25120623659938424
+52,GT horizontal direction,1.0,0.52,0.24621977949542695
+52,GT horizontal direction,1.0,0.54,0.24012419677006233
+52,GT horizontal direction,1.0,0.56,0.23283126494166143
+52,GT horizontal direction,1.0,0.58,0.22455667463270104
+52,GT horizontal direction,1.0,0.6,0.21585060523709698
+52,GT horizontal direction,1.0,0.62,0.20712300601953415
+52,GT horizontal direction,1.0,0.64,0.19850979467813085
+52,GT horizontal direction,1.0,0.66,0.18987089261293943
+52,GT horizontal direction,1.0,0.68,0.18142360252108472
+52,GT horizontal direction,1.0,0.7000000000000001,0.17329112440065395
+52,GT horizontal direction,1.0,0.72,0.16462624538913753
+52,GT horizontal direction,1.0,0.74,0.15552970209758424
+52,GT horizontal direction,1.0,0.76,0.14630629301691006
+52,GT horizontal direction,1.0,0.78,0.1366571394307073
+52,GT horizontal direction,1.0,0.8,0.12708339074391556
+52,GT horizontal direction,1.0,0.8200000000000001,0.11842388977715616
+52,GT horizontal direction,1.0,0.84,0.11059038271240143
+52,GT horizontal direction,1.0,0.86,0.1032101314214557
+52,GT horizontal direction,1.0,0.88,0.09586411726283015
+52,GT horizontal direction,1.0,0.9,0.08728137503891127
+52,GT horizontal direction,1.0,0.92,0.07454942852524624
+52,GT horizontal direction,1.0,0.9400000000000001,0.0586114382540726
+52,GT horizontal direction,1.0,0.96,0.03999101469063371
+52,GT horizontal direction,1.0,0.98,0.020000000142495384
+52,GT horizontal direction,1.0,1.0,0.0
+52,GT horizontal direction,2.0,0.0,0.8448614149362121
+52,GT horizontal direction,2.0,0.02,0.8175883183263739
+52,GT horizontal direction,2.0,0.04,0.7903268336988135
+52,GT horizontal direction,2.0,0.06,0.7630545464611392
+52,GT horizontal direction,2.0,0.08,0.735521074175098
+52,GT horizontal direction,2.0,0.1,0.7081222344311741
+52,GT horizontal direction,2.0,0.12,0.6817483418121119
+52,GT horizontal direction,2.0,0.14,0.6559962451669643
+52,GT horizontal direction,2.0,0.16,0.6298538959756442
+52,GT horizontal direction,2.0,0.18,0.6035609211020804
+52,GT horizontal direction,2.0,0.2,0.5779840684825385
+52,GT horizontal direction,2.0,0.22,0.5528130473024158
+52,GT horizontal direction,2.0,0.24,0.5274582802865388
+52,GT horizontal direction,2.0,0.26,0.5018922198715846
+52,GT horizontal direction,2.0,0.28,0.47732634669571256
+52,GT horizontal direction,2.0,0.3,0.4540848876400937
+52,GT horizontal direction,2.0,0.32,0.4314469053260694
+52,GT horizontal direction,2.0,0.34,0.40894496404536
+52,GT horizontal direction,2.0,0.36,0.3880723295219293
+52,GT horizontal direction,2.0,0.38,0.36842993769198185
+52,GT horizontal direction,2.0,0.4,0.3495594961523748
+52,GT horizontal direction,2.0,0.42,0.3308419735979884
+52,GT horizontal direction,2.0,0.44,0.31284725552969134
+52,GT horizontal direction,2.0,0.46,0.2972488939479669
+52,GT horizontal direction,2.0,0.48,0.28469863111744115
+52,GT horizontal direction,2.0,0.5,0.27469941310204854
+52,GT horizontal direction,2.0,0.52,0.26822177703881334
+52,GT horizontal direction,2.0,0.54,0.26512013392206857
+52,GT horizontal direction,2.0,0.56,0.2643942130997648
+52,GT horizontal direction,2.0,0.58,0.263992497595479
+52,GT horizontal direction,2.0,0.6,0.26335126773008033
+52,GT horizontal direction,2.0,0.62,0.2629965085338762
+52,GT horizontal direction,2.0,0.64,0.2626670782047045
+52,GT horizontal direction,2.0,0.66,0.2619852605026501
+52,GT horizontal direction,2.0,0.68,0.26093179490997187
+52,GT horizontal direction,2.0,0.7000000000000001,0.2589263646884642
+52,GT horizontal direction,2.0,0.72,0.25764714510656983
+52,GT horizontal direction,2.0,0.74,0.25474756815818667
+52,GT horizontal direction,2.0,0.76,0.2462197794954271
+52,GT horizontal direction,2.0,0.78,0.23283126494166143
+52,GT horizontal direction,2.0,0.8,0.21585060523709668
+52,GT horizontal direction,2.0,0.8200000000000001,0.19850979467813085
+52,GT horizontal direction,2.0,0.84,0.18142360252108472
+52,GT horizontal direction,2.0,0.86,0.16462624538913725
+52,GT horizontal direction,2.0,0.88,0.14630629301691006
+52,GT horizontal direction,2.0,0.9,0.12708339074391556
+52,GT horizontal direction,2.0,0.92,0.11059038271240172
+52,GT horizontal direction,2.0,0.9400000000000001,0.09586411726283015
+52,GT horizontal direction,2.0,0.96,0.07454942852524594
+52,GT horizontal direction,2.0,0.98,0.03999101469063406
+52,GT horizontal direction,2.0,1.0,0.0
+52,GT horizontal direction,3.0,0.0,1.6343709353138307
+52,GT horizontal direction,3.0,0.02,1.5830065759602039
+52,GT horizontal direction,3.0,0.04,1.531284385454162
+52,GT horizontal direction,3.0,0.06,1.4806830676965854
+52,GT horizontal direction,3.0,0.08,1.4307308651966484
+52,GT horizontal direction,3.0,0.1,1.3813085396713085
+52,GT horizontal direction,3.0,0.12,1.3323870815447758
+52,GT horizontal direction,3.0,0.14,1.2832983422975779
+52,GT horizontal direction,3.0,0.16,1.2351876965048152
+52,GT horizontal direction,3.0,0.18,1.1877542567372839
+52,GT horizontal direction,3.0,0.2,1.1406398674273763
+52,GT horizontal direction,3.0,0.22,1.0944241620648643
+52,GT horizontal direction,3.0,0.24,1.0482479045502204
+52,GT horizontal direction,3.0,0.26,1.0027600073656824
+52,GT horizontal direction,3.0,0.28,0.958677271642501
+52,GT horizontal direction,3.0,0.3,0.9155056791282836
+52,GT horizontal direction,3.0,0.32,0.872617514546124
+52,GT horizontal direction,3.0,0.34,0.8312615578268151
+52,GT horizontal direction,3.0,0.36,0.7903268075049821
+52,GT horizontal direction,3.0,0.38,0.7493886989261912
+52,GT horizontal direction,3.0,0.4,0.7081222103385202
+52,GT horizontal direction,3.0,0.42,0.6688178661853366
+52,GT horizontal direction,3.0,0.44,0.6298538735586134
+52,GT horizontal direction,3.0,0.46,0.5907385479390349
+52,GT horizontal direction,3.0,0.48,0.5528130277339687
+52,GT horizontal direction,3.0,0.5,0.5146254991756032
+52,GT horizontal direction,3.0,0.52,0.47732632953383924
+52,GT horizontal direction,3.0,0.54,0.4428213378871742
+52,GT horizontal direction,3.0,0.56,0.40894494970793355
+52,GT horizontal direction,3.0,0.58,0.37820330727245793
+52,GT horizontal direction,3.0,0.6,0.3495594849139921
+52,GT horizontal direction,3.0,0.62,0.3217331907781888
+52,GT horizontal direction,3.0,0.64,0.29724888636217145
+52,GT horizontal direction,3.0,0.66,0.2793266475231143
+52,GT horizontal direction,3.0,0.68,0.2682217750420625
+52,GT horizontal direction,3.0,0.7000000000000001,0.26445247295182
+52,GT horizontal direction,3.0,0.72,0.2639924973868134
+52,GT horizontal direction,3.0,0.74,0.2630387116673416
+52,GT horizontal direction,3.0,0.76,0.26266707804180245
+52,GT horizontal direction,3.0,0.78,0.26141028665286714
+52,GT horizontal direction,3.0,0.8,0.25892636408321984
+52,GT horizontal direction,3.0,0.8200000000000001,0.2567205726431653
+52,GT horizontal direction,3.0,0.84,0.24621977690258204
+52,GT horizontal direction,3.0,0.86,0.2245566709504397
+52,GT horizontal direction,3.0,0.88,0.19850979160682866
+52,GT horizontal direction,3.0,0.9,0.17329112194513838
+52,GT horizontal direction,3.0,0.92,0.14630629078629254
+52,GT horizontal direction,3.0,0.9400000000000001,0.11842388827002044
+52,GT horizontal direction,3.0,0.96,0.0958641163585803
+52,GT horizontal direction,3.0,0.98,0.05861143723431733
+52,GT horizontal direction,3.0,1.0,0.0
+52,GT horizontal direction,5.0,0.0,3.490931746755342
+52,GT horizontal direction,5.0,0.02,3.39328721929205
+52,GT horizontal direction,5.0,0.04,3.2959248285461364
+52,GT horizontal direction,5.0,0.06,3.1988827615157254
+52,GT horizontal direction,5.0,0.08,3.102424864910558
+52,GT horizontal direction,5.0,0.1,3.0058876820340656
+52,GT horizontal direction,5.0,0.12,2.910112350299854
+52,GT horizontal direction,5.0,0.14,2.8145708594914516
+52,GT horizontal direction,5.0,0.16,2.7196768466722
+52,GT horizontal direction,5.0,0.18,2.6253708372204225
+52,GT horizontal direction,5.0,0.2,2.531902239205922
+52,GT horizontal direction,5.0,0.22,2.438367367057521
+52,GT horizontal direction,5.0,0.24,2.345565678110587
+52,GT horizontal direction,5.0,0.26,2.2533360002090888
+52,GT horizontal direction,5.0,0.28,2.1621825854006307
+52,GT horizontal direction,5.0,0.3,2.0722078408422457
+52,GT horizontal direction,5.0,0.32,1.982423721380859
+52,GT horizontal direction,5.0,0.34,1.893728794666244
+52,GT horizontal direction,5.0,0.36,1.8061924786701988
+52,GT horizontal direction,5.0,0.38,1.7200800789048831
+52,GT horizontal direction,5.0,0.4,1.6343710166295995
+52,GT horizontal direction,5.0,0.42,1.5484517916649005
+52,GT horizontal direction,5.0,0.44,1.463954005790736
+52,GT horizontal direction,5.0,0.46,1.38130861052058
+52,GT horizontal direction,5.0,0.48,1.2996702957766595
+52,GT horizontal direction,5.0,0.5,1.219430262712316
+52,GT horizontal direction,5.0,0.52,1.1406399265372023
+52,GT horizontal direction,5.0,0.54,1.063474407773496
+52,GT horizontal direction,5.0,0.56,0.9879341992146755
+52,GT horizontal direction,5.0,0.58,0.915505727370651
+52,GT horizontal direction,5.0,0.6,0.8448614310726648
+52,GT horizontal direction,5.0,0.62,0.7766779895751996
+52,GT horizontal direction,5.0,0.64,0.7081222488867657
+52,GT horizontal direction,5.0,0.66,0.6430931630507364
+52,GT horizontal direction,5.0,0.68,0.5779840805760653
+52,GT horizontal direction,5.0,0.7000000000000001,0.5146255296026319
+52,GT horizontal direction,5.0,0.72,0.4540848970294086
+52,GT horizontal direction,5.0,0.74,0.3982314647080465
+52,GT horizontal direction,5.0,0.76,0.34955950289540627
+52,GT horizontal direction,5.0,0.78,0.3047524429889354
+52,GT horizontal direction,5.0,0.8,0.27469941562286504
+52,GT horizontal direction,5.0,0.8200000000000001,0.26445247368464303
+52,GT horizontal direction,5.0,0.84,0.2633512680280356
+52,GT horizontal direction,5.0,0.86,0.26247186297138536
+52,GT horizontal direction,5.0,0.88,0.2589263650516113
+52,GT horizontal direction,5.0,0.9,0.2512062379131088
+52,GT horizontal direction,5.0,0.92,0.2158506072820995
+52,GT horizontal direction,5.0,0.9400000000000001,0.1732911258739631
+52,GT horizontal direction,5.0,0.96,0.12708339183617784
+52,GT horizontal direction,5.0,0.98,0.08728137560960214
+52,GT horizontal direction,5.0,1.0,0.0
+52,Perpendicular horizontal,0.25,0.0,0.12645724982525097
+52,Perpendicular horizontal,0.25,0.02,0.12393165968991826
+52,Perpendicular horizontal,0.25,0.04,0.12156109489280667
+52,Perpendicular horizontal,0.25,0.06,0.11940500945551615
+52,Perpendicular horizontal,0.25,0.08,0.1174931667616677
+52,Perpendicular horizontal,0.25,0.1,0.11576377587917779
+52,Perpendicular horizontal,0.25,0.12,0.11414022019792501
+52,Perpendicular horizontal,0.25,0.14,0.11245120526226475
+52,Perpendicular horizontal,0.25,0.16,0.11064303421551308
+52,Perpendicular horizontal,0.25,0.18,0.10851773574357894
+52,Perpendicular horizontal,0.25,0.2,0.10610958110376247
+52,Perpendicular horizontal,0.25,0.22,0.10355020246718617
+52,Perpendicular horizontal,0.25,0.24,0.10085890929820583
+52,Perpendicular horizontal,0.25,0.26,0.09820656785787021
+52,Perpendicular horizontal,0.25,0.28,0.09576483316140717
+52,Perpendicular horizontal,0.25,0.3,0.09357177686514132
+52,Perpendicular horizontal,0.25,0.32,0.09169575728463462
+52,Perpendicular horizontal,0.25,0.34,0.09001588298037497
+52,Perpendicular horizontal,0.25,0.36,0.08842275944914092
+52,Perpendicular horizontal,0.25,0.38,0.08672665700296577
+52,Perpendicular horizontal,0.25,0.4,0.08477104573027139
+52,Perpendicular horizontal,0.25,0.42,0.08246176299774086
+52,Perpendicular horizontal,0.25,0.44,0.0797659353848392
+52,Perpendicular horizontal,0.25,0.46,0.07680705148333382
+52,Perpendicular horizontal,0.25,0.48,0.07380524695703655
+52,Perpendicular horizontal,0.25,0.5,0.07102474123039758
+52,Perpendicular horizontal,0.25,0.52,0.06851698393862035
+52,Perpendicular horizontal,0.25,0.54,0.06646165794108122
+52,Perpendicular horizontal,0.25,0.56,0.06480297347345704
+52,Perpendicular horizontal,0.25,0.58,0.06337444999281601
+52,Perpendicular horizontal,0.25,0.6,0.06193227100644011
+52,Perpendicular horizontal,0.25,0.62,0.060372500436428826
+52,Perpendicular horizontal,0.25,0.64,0.05830860987919045
+52,Perpendicular horizontal,0.25,0.66,0.05553047954420432
+52,Perpendicular horizontal,0.25,0.68,0.052068938447279
+52,Perpendicular horizontal,0.25,0.7000000000000001,0.048386382899614756
+52,Perpendicular horizontal,0.25,0.72,0.04481962147172448
+52,Perpendicular horizontal,0.25,0.74,0.04159487210297681
+52,Perpendicular horizontal,0.25,0.76,0.038862960958423676
+52,Perpendicular horizontal,0.25,0.78,0.03690928110791677
+52,Perpendicular horizontal,0.25,0.8,0.03556173568810417
+52,Perpendicular horizontal,0.25,0.8200000000000001,0.0344477318379846
+52,Perpendicular horizontal,0.25,0.84,0.03329780401423664
+52,Perpendicular horizontal,0.25,0.86,0.031905802220284975
+52,Perpendicular horizontal,0.25,0.88,0.029492046741919565
+52,Perpendicular horizontal,0.25,0.9,0.024994560865868102
+52,Perpendicular horizontal,0.25,0.92,0.020000000142495995
+52,Perpendicular horizontal,0.25,0.9400000000000001,0.015000000106872169
+52,Perpendicular horizontal,0.25,0.96,0.010000000071248339
+52,Perpendicular horizontal,0.25,0.98,0.00500000003562383
+52,Perpendicular horizontal,0.25,1.0,0.0
+52,Perpendicular horizontal,0.5,0.0,0.22829119276742513
+52,Perpendicular horizontal,0.5,0.02,0.2241145249181
+52,Perpendicular horizontal,0.5,0.04,0.22018293617166287
+52,Perpendicular horizontal,0.5,0.06,0.2165513312793179
+52,Perpendicular horizontal,0.5,0.08,0.2130374160031649
+52,Perpendicular horizontal,0.5,0.1,0.2093568232601794
+52,Perpendicular horizontal,0.5,0.12,0.20525097596410108
+52,Perpendicular horizontal,0.5,0.14,0.20091747552263822
+52,Perpendicular horizontal,0.5,0.16,0.19681829941218676
+52,Perpendicular horizontal,0.5,0.18,0.19295268420236014
+52,Perpendicular horizontal,0.5,0.2,0.18921383701444983
+52,Perpendicular horizontal,0.5,0.22,0.18544305303512082
+52,Perpendicular horizontal,0.5,0.24,0.18120430301414875
+52,Perpendicular horizontal,0.5,0.26,0.1765924006232863
+52,Perpendicular horizontal,0.5,0.28,0.1722605621547415
+52,Perpendicular horizontal,0.5,0.3,0.16815350555847156
+52,Perpendicular horizontal,0.5,0.32,0.16434871410642193
+52,Perpendicular horizontal,0.5,0.34,0.16052151045565916
+52,Perpendicular horizontal,0.5,0.36,0.15619275280246825
+52,Perpendicular horizontal,0.5,0.38,0.1515113252368747
+52,Perpendicular horizontal,0.5,0.4,0.1469691181319056
+52,Perpendicular horizontal,0.5,0.42,0.1429182823378409
+52,Perpendicular horizontal,0.5,0.44,0.13935533675773232
+52,Perpendicular horizontal,0.5,0.46,0.1357871255471182
+52,Perpendicular horizontal,0.5,0.48,0.13144468598605116
+52,Perpendicular horizontal,0.5,0.5,0.12645724982525097
+52,Perpendicular horizontal,0.5,0.52,0.12156109489280674
+52,Perpendicular horizontal,0.5,0.54,0.11749316676166766
+52,Perpendicular horizontal,0.5,0.56,0.11414022019792501
+52,Perpendicular horizontal,0.5,0.58,0.11064303421551318
+52,Perpendicular horizontal,0.5,0.6,0.10610958110376247
+52,Perpendicular horizontal,0.5,0.62,0.10085890929820583
+52,Perpendicular horizontal,0.5,0.64,0.0957648331614071
+52,Perpendicular horizontal,0.5,0.66,0.09169575728463462
+52,Perpendicular horizontal,0.5,0.68,0.08842275944914092
+52,Perpendicular horizontal,0.5,0.7000000000000001,0.08477104573027132
+52,Perpendicular horizontal,0.5,0.72,0.0797659353848392
+52,Perpendicular horizontal,0.5,0.74,0.07380524695703664
+52,Perpendicular horizontal,0.5,0.76,0.06851698393862027
+52,Perpendicular horizontal,0.5,0.78,0.06480297347345704
+52,Perpendicular horizontal,0.5,0.8,0.0619322710064402
+52,Perpendicular horizontal,0.5,0.8200000000000001,0.05830860987919045
+52,Perpendicular horizontal,0.5,0.84,0.052068938447279
+52,Perpendicular horizontal,0.5,0.86,0.04481962147172457
+52,Perpendicular horizontal,0.5,0.88,0.038862960958423676
+52,Perpendicular horizontal,0.5,0.9,0.03556173568810417
+52,Perpendicular horizontal,0.5,0.92,0.03329780401423656
+52,Perpendicular horizontal,0.5,0.9400000000000001,0.029492046741919565
+52,Perpendicular horizontal,0.5,0.96,0.020000000142496095
+52,Perpendicular horizontal,0.5,0.98,0.010000000071248238
+52,Perpendicular horizontal,0.5,1.0,0.0
+52,Perpendicular horizontal,1.0,0.0,0.43123403775127667
+52,Perpendicular horizontal,1.0,0.02,0.42271314963537127
+52,Perpendicular horizontal,1.0,0.04,0.4144688753340558
+52,Perpendicular horizontal,1.0,0.06,0.406220706626065
+52,Perpendicular horizontal,1.0,0.08,0.3980267284615737
+52,Perpendicular horizontal,1.0,0.1,0.38974139070909736
+52,Perpendicular horizontal,1.0,0.12,0.38144296891940277
+52,Perpendicular horizontal,1.0,0.14,0.37288148049224634
+52,Perpendicular horizontal,1.0,0.16,0.36438589585402764
+52,Perpendicular horizontal,1.0,0.18,0.3562463286298943
+52,Perpendicular horizontal,1.0,0.2,0.3480133235547989
+52,Perpendicular horizontal,1.0,0.22,0.33965977311738516
+52,Perpendicular horizontal,1.0,0.24,0.3313513640023358
+52,Perpendicular horizontal,1.0,0.26,0.32301850861801895
+52,Perpendicular horizontal,1.0,0.28,0.31459685355756706
+52,Perpendicular horizontal,1.0,0.3,0.3064260731414898
+52,Perpendicular horizontal,1.0,0.32,0.29799756680404804
+52,Perpendicular horizontal,1.0,0.34,0.28987926112477075
+52,Perpendicular horizontal,1.0,0.36,0.2821375137015429
+52,Perpendicular horizontal,1.0,0.38,0.2744060251734391
+52,Perpendicular horizontal,1.0,0.4,0.26651778529428866
+52,Perpendicular horizontal,1.0,0.42,0.25896732301451525
+52,Perpendicular horizontal,1.0,0.44,0.251197334074943
+52,Perpendicular horizontal,1.0,0.46,0.24355817046041492
+52,Perpendicular horizontal,1.0,0.48,0.236187710525455
+52,Perpendicular horizontal,1.0,0.5,0.22829119276742513
+52,Perpendicular horizontal,1.0,0.52,0.22018293617166287
+52,Perpendicular horizontal,1.0,0.54,0.21303741600316498
+52,Perpendicular horizontal,1.0,0.56,0.20525097596410108
+52,Perpendicular horizontal,1.0,0.58,0.19681829941218676
+52,Perpendicular horizontal,1.0,0.6,0.18921383701444974
+52,Perpendicular horizontal,1.0,0.62,0.18120430301414883
+52,Perpendicular horizontal,1.0,0.64,0.1722605621547415
+52,Perpendicular horizontal,1.0,0.66,0.16434871410642193
+52,Perpendicular horizontal,1.0,0.68,0.15619275280246833
+52,Perpendicular horizontal,1.0,0.7000000000000001,0.1469691181319056
+52,Perpendicular horizontal,1.0,0.72,0.13935533675773232
+52,Perpendicular horizontal,1.0,0.74,0.1314446859860511
+52,Perpendicular horizontal,1.0,0.76,0.12156109489280681
+52,Perpendicular horizontal,1.0,0.78,0.11414022019792501
+52,Perpendicular horizontal,1.0,0.8,0.10610958110376247
+52,Perpendicular horizontal,1.0,0.8200000000000001,0.09576483316140705
+52,Perpendicular horizontal,1.0,0.84,0.08842275944914092
+52,Perpendicular horizontal,1.0,0.86,0.0797659353848392
+52,Perpendicular horizontal,1.0,0.88,0.06851698393862021
+52,Perpendicular horizontal,1.0,0.9,0.06193227100644022
+52,Perpendicular horizontal,1.0,0.92,0.052068938447279
+52,Perpendicular horizontal,1.0,0.9400000000000001,0.038862960958423676
+52,Perpendicular horizontal,1.0,0.96,0.033297804014236564
+52,Perpendicular horizontal,1.0,0.98,0.02000000014249593
+52,Perpendicular horizontal,1.0,1.0,0.0
+52,Perpendicular horizontal,2.0,0.0,1.0978624843635816
+52,Perpendicular horizontal,2.0,0.02,1.0628937761214805
+52,Perpendicular horizontal,2.0,0.04,1.0282535913705968
+52,Perpendicular horizontal,2.0,0.06,0.9940220499601371
+52,Perpendicular horizontal,2.0,0.08,0.9602359014976147
+52,Perpendicular horizontal,2.0,0.1,0.9268363793872227
+52,Perpendicular horizontal,2.0,0.12,0.8939596568169954
+52,Perpendicular horizontal,2.0,0.14,0.8618318341531326
+52,Perpendicular horizontal,2.0,0.16,0.8304326190300393
+52,Perpendicular horizontal,2.0,0.18,0.7999361899232559
+52,Perpendicular horizontal,2.0,0.2,0.7702080393619806
+52,Perpendicular horizontal,2.0,0.22,0.7412032660012738
+52,Perpendicular horizontal,2.0,0.24,0.7128826410479286
+52,Perpendicular horizontal,2.0,0.26,0.6856133024675626
+52,Perpendicular horizontal,2.0,0.28,0.6590903690199738
+52,Perpendicular horizontal,2.0,0.3,0.6335463154137878
+52,Perpendicular horizontal,2.0,0.32,0.609202136327812
+52,Perpendicular horizontal,2.0,0.34,0.5858599865841302
+52,Perpendicular horizontal,2.0,0.36,0.5633144366830154
+52,Perpendicular horizontal,2.0,0.38,0.5419328217345585
+52,Perpendicular horizontal,2.0,0.4,0.5213842274534648
+52,Perpendicular horizontal,2.0,0.42,0.5018140516259633
+52,Perpendicular horizontal,2.0,0.44,0.48293299844205073
+52,Perpendicular horizontal,2.0,0.46,0.4652555842593
+52,Perpendicular horizontal,2.0,0.48,0.44781878676879133
+52,Perpendicular horizontal,2.0,0.5,0.43123403775127667
+52,Perpendicular horizontal,2.0,0.52,0.4144688753340561
+52,Perpendicular horizontal,2.0,0.54,0.3980267284615737
+52,Perpendicular horizontal,2.0,0.56,0.38144296891940277
+52,Perpendicular horizontal,2.0,0.58,0.36438589585402764
+52,Perpendicular horizontal,2.0,0.6,0.3480133235547989
+52,Perpendicular horizontal,2.0,0.62,0.33135136400233584
+52,Perpendicular horizontal,2.0,0.64,0.31459685355756706
+52,Perpendicular horizontal,2.0,0.66,0.29799756680404804
+52,Perpendicular horizontal,2.0,0.68,0.2821375137015429
+52,Perpendicular horizontal,2.0,0.7000000000000001,0.26651778529428866
+52,Perpendicular horizontal,2.0,0.72,0.251197334074943
+52,Perpendicular horizontal,2.0,0.74,0.2361877105254549
+52,Perpendicular horizontal,2.0,0.76,0.22018293617166287
+52,Perpendicular horizontal,2.0,0.78,0.20525097596410113
+52,Perpendicular horizontal,2.0,0.8,0.18921383701444972
+52,Perpendicular horizontal,2.0,0.8200000000000001,0.1722605621547415
+52,Perpendicular horizontal,2.0,0.84,0.15619275280246836
+52,Perpendicular horizontal,2.0,0.86,0.13935533675773232
+52,Perpendicular horizontal,2.0,0.88,0.12156109489280667
+52,Perpendicular horizontal,2.0,0.9,0.10610958110376247
+52,Perpendicular horizontal,2.0,0.92,0.08842275944914092
+52,Perpendicular horizontal,2.0,0.9400000000000001,0.06851698393862017
+52,Perpendicular horizontal,2.0,0.96,0.052068938447279
+52,Perpendicular horizontal,2.0,0.98,0.033297804014236584
+52,Perpendicular horizontal,2.0,1.0,0.0
+52,Perpendicular horizontal,3.0,0.0,2.023321858939544
+52,Perpendicular horizontal,3.0,0.02,1.9662716021736886
+52,Perpendicular horizontal,3.0,0.04,1.9093383898547118
+52,Perpendicular horizontal,3.0,0.06,1.8525422678491907
+52,Perpendicular horizontal,3.0,0.08,1.7958730286482651
+52,Perpendicular horizontal,3.0,0.1,1.7393910669186519
+52,Perpendicular horizontal,3.0,0.12,1.6830792875104974
+52,Perpendicular horizontal,3.0,0.14,1.626928654918564
+52,Perpendicular horizontal,3.0,0.16,1.5709322252580744
+52,Perpendicular horizontal,3.0,0.18,1.5151238105172047
+52,Perpendicular horizontal,3.0,0.2,1.459497423144734
+52,Perpendicular horizontal,3.0,0.22,1.4041620155296248
+52,Perpendicular horizontal,3.0,0.24,1.3491941306180133
+52,Perpendicular horizontal,3.0,0.26,1.294579856904137
+52,Perpendicular horizontal,3.0,0.28,1.2403336066426693
+52,Perpendicular horizontal,3.0,0.3,1.1864688692401737
+52,Perpendicular horizontal,3.0,0.32,1.1331220845429573
+52,Perpendicular horizontal,3.0,0.34,1.0803406314660084
+52,Perpendicular horizontal,3.0,0.36,1.0282535913705968
+52,Perpendicular horizontal,3.0,0.38,0.9770808688395406
+52,Perpendicular horizontal,3.0,0.4,0.9268363793872227
+52,Perpendicular horizontal,3.0,0.42,0.8777973443911118
+52,Perpendicular horizontal,3.0,0.44,0.8304326190300391
+52,Perpendicular horizontal,3.0,0.46,0.784953182283893
+52,Perpendicular horizontal,3.0,0.48,0.7412032660012738
+52,Perpendicular horizontal,3.0,0.5,0.6990921638931075
+52,Perpendicular horizontal,3.0,0.52,0.6590903690199738
+52,Perpendicular horizontal,3.0,0.54,0.6212598356267974
+52,Perpendicular horizontal,3.0,0.56,0.5858599865841301
+52,Perpendicular horizontal,3.0,0.58,0.5524443756354154
+52,Perpendicular horizontal,3.0,0.6,0.5213842274534648
+52,Perpendicular horizontal,3.0,0.62,0.4922226866252217
+52,Perpendicular horizontal,3.0,0.64,0.4652555842593
+52,Perpendicular horizontal,3.0,0.66,0.439561483010924
+52,Perpendicular horizontal,3.0,0.68,0.41446887533405596
+52,Perpendicular horizontal,3.0,0.7000000000000001,0.38974139070909714
+52,Perpendicular horizontal,3.0,0.72,0.36438589585402764
+52,Perpendicular horizontal,3.0,0.74,0.33965977311738516
+52,Perpendicular horizontal,3.0,0.76,0.31459685355756706
+52,Perpendicular horizontal,3.0,0.78,0.2898792611247708
+52,Perpendicular horizontal,3.0,0.8,0.2665177852942887
+52,Perpendicular horizontal,3.0,0.8200000000000001,0.24355817046041484
+52,Perpendicular horizontal,3.0,0.84,0.22018293617166287
+52,Perpendicular horizontal,3.0,0.86,0.19681829941218676
+52,Perpendicular horizontal,3.0,0.88,0.1722605621547415
+52,Perpendicular horizontal,3.0,0.9,0.1469691181319056
+52,Perpendicular horizontal,3.0,0.92,0.12156109489280667
+52,Perpendicular horizontal,3.0,0.9400000000000001,0.09576483316140696
+52,Perpendicular horizontal,3.0,0.96,0.06851698393862037
+52,Perpendicular horizontal,3.0,0.98,0.03886296095842369
+52,Perpendicular horizontal,3.0,1.0,0.0
+52,Perpendicular horizontal,5.0,0.0,3.966061536049211
+52,Perpendicular horizontal,5.0,0.02,3.8678985051423003
+52,Perpendicular horizontal,5.0,0.04,3.769790160959575
+52,Perpendicular horizontal,5.0,0.06,3.6717480112540968
+52,Perpendicular horizontal,5.0,0.08,3.573793556021096
+52,Perpendicular horizontal,5.0,0.1,3.4759391199025216
+52,Perpendicular horizontal,5.0,0.12,3.3781463476078675
+52,Perpendicular horizontal,5.0,0.14,3.2804326840240012
+52,Perpendicular horizontal,5.0,0.16,3.182814750795022
+52,Perpendicular horizontal,5.0,0.18,3.085321937110451
+52,Perpendicular horizontal,5.0,0.2,2.987957924649358
+52,Perpendicular horizontal,5.0,0.22,2.8907045732078616
+52,Perpendicular horizontal,5.0,0.24,2.793589028920443
+52,Perpendicular horizontal,5.0,0.26,2.6965936806464614
+52,Perpendicular horizontal,5.0,0.28,2.599741988249468
+52,Perpendicular horizontal,5.0,0.3,2.503067837278256
+52,Perpendicular horizontal,5.0,0.32,2.4066056276904244
+52,Perpendicular horizontal,5.0,0.34,2.310375147655277
+52,Perpendicular horizontal,5.0,0.36,2.2143811049647857
+52,Perpendicular horizontal,5.0,0.38,2.118679103371382
+52,Perpendicular horizontal,5.0,0.4,2.023321858939544
+52,Perpendicular horizontal,5.0,0.42,1.9283008937229082
+52,Perpendicular horizontal,5.0,0.44,1.8336331464176387
+52,Perpendicular horizontal,5.0,0.46,1.7393910669186516
+52,Perpendicular horizontal,5.0,0.48,1.6456374732229404
+52,Perpendicular horizontal,5.0,0.5,1.5523058889508938
+52,Perpendicular horizontal,5.0,0.52,1.4594974231447337
+52,Perpendicular horizontal,5.0,0.54,1.3674742038177012
+52,Perpendicular horizontal,5.0,0.56,1.276471272376807
+52,Perpendicular horizontal,5.0,0.58,1.1864688692401741
+52,Perpendicular horizontal,5.0,0.6,1.0978624843635816
+52,Perpendicular horizontal,5.0,0.62,1.0110813736986746
+52,Perpendicular horizontal,5.0,0.64,0.9268363793872227
+52,Perpendicular horizontal,5.0,0.66,0.8460341169159105
+52,Perpendicular horizontal,5.0,0.68,0.7702080393619806
+52,Perpendicular horizontal,5.0,0.7000000000000001,0.6990921638931071
+52,Perpendicular horizontal,5.0,0.72,0.6335463154137876
+52,Perpendicular horizontal,5.0,0.74,0.5744874724915957
+52,Perpendicular horizontal,5.0,0.76,0.5213842274534648
+52,Perpendicular horizontal,5.0,0.78,0.4739581752393957
+52,Perpendicular horizontal,5.0,0.8,0.43123403775127667
+52,Perpendicular horizontal,5.0,0.8200000000000001,0.3897413907090969
+52,Perpendicular horizontal,5.0,0.84,0.3480133235547989
+52,Perpendicular horizontal,5.0,0.86,0.3064260731414898
+52,Perpendicular horizontal,5.0,0.88,0.26651778529428866
+52,Perpendicular horizontal,5.0,0.9,0.22829119276742513
+52,Perpendicular horizontal,5.0,0.92,0.18921383701444952
+52,Perpendicular horizontal,5.0,0.9400000000000001,0.1469691181319056
+52,Perpendicular horizontal,5.0,0.96,0.10610958110376248
+52,Perpendicular horizontal,5.0,0.98,0.06193227100644008
+52,Perpendicular horizontal,5.0,1.0,0.0
