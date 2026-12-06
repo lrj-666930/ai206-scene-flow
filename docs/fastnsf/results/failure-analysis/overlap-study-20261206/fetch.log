@@ -1,0 +1,14 @@
+source hf-mirror.com archive bytes 1360464444
+[('demo/val/25e5c600-36fe-3245-9cc0-40ef91620c22.h5', 511093668, 336240977), ('demo/val/index_total.pkl', 9036, 1715), ('demo/val/index_eval.pkl', 1764, 425)]
+ranges 10 / 83
+ranges 20 / 83
+ranges 30 / 83
+ranges 40 / 83
+ranges 50 / 83
+ranges 60 / 83
+ranges 70 / 83
+ranges 80 / 83
+ranges 83 / 83
+CRC checked /root/autodl-tmp/fastnsf_overlap_study/data/source/25e5c600-36fe-3245-9cc0-40ef91620c22.h5
+CRC checked /root/autodl-tmp/fastnsf_overlap_study/data/source/index_total.pkl
+CRC checked /root/autodl-tmp/fastnsf_overlap_study/data/source/index_eval.pkl

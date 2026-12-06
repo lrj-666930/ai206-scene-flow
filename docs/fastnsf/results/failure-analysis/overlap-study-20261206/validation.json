@@ -1,0 +1,10 @@
+{
+  "passed": [
+    "Scored point counts match 753/630",
+    "Both loss slices have 71 samples and no DT boundary clipping",
+    "Six trajectories each contain 1000 forward steps",
+    "All exports match minimum full-scene-loss step (latest tie)",
+    "All early-stopping replay steps independently recomputed",
+    "24 constructed GT alignments have zero nearest-point distance"
+  ]
+}

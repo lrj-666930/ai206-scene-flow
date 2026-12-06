@@ -1,0 +1,19 @@
+{
+  "scene": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+  "data_sha256": "5491a6c2d7f6890ec50962c60d3cae4bded1a0c8b7505329ab61b8a92e39c947",
+  "opensceneflow_commit": "72d2672a5dc74023a63849204c76c4d223734ff4",
+  "torch": "2.8.0+cu128",
+  "numpy": "2.3.2",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "seeds": "42069,42070,42071",
+  "iters": 1000,
+  "lr": 0.008,
+  "grid_factor": 10,
+  "min_delta": 5e-05,
+  "early_stopping": false,
+  "note": "Fresh initializations, not original archived snapshots. Fixed DT across seeds per pair; runtime includes diagnostic instrumentation.",
+  "source_hashes": {
+    "src/models/fastnsf.py": "17b06b0156e11ae75a2a7120777d6cd64a3c465a30aceb9a548a98dc045dccaa",
+    "src/models/basic/nsfp_module.py": "b1db7a31a0d0576576a72d27b1dd57482c984025889f329a63e1f410a3666c4d"
+  }
+}
