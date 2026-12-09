@@ -1,100 +1,57 @@
-# AI206 场景流估计
+# AI206 · 3D 场景流估计
 
-**[FastNSF 原论文表 2 复现](docs/fastnsf/paper-table2/README.md)** · ICCV 2023 Argoverse 全点云 Ours，212/212 样本完成。包含论文对照、逐样本证据和重跑命令。论文复现成功：我们的指标与论文原文的相差不大。
+3D 场景流估计为源点云的每个点预测到下一帧的三维位移。本项目先复现基线，再用 AV2 点云观察车辆运动漏估、诊断早停和输出选择，最后在新场景检验精度与耗时。两位组员分别负责 **FastNSF 的复现与诊断**、**SeFlow 的权重评估、数据审计与适配**。
 
-两人小组分别负责 FastNSF 和 SeFlow。两种方法都已完成 **AV2 Sensor demo val 单场景、31 对帧**，成功 31 对、失败 0 对。场景为 25e5c600-36fe-3245-9cc0-40ef91620c22，帧清单一致，纳秒时间戳保持精确字符串。归档预测已通过 CPU 复算，真值仅用于评价、绘图和事后诊断。
+| 实验 | 回答的问题 | 关键发现 | 报告与证据 |
+|---|---|---|---|
+| FastNSF · ICCV 2023 表 2 | 第一代 Argoverse 的全点云结果能复现到什么程度？ | 212/212，样本等权 EPE 0.069780 m，论文为 0.071 m | [论文对照与重跑](docs/fastnsf/paper-table2/README.md) · [逐样本表](docs/fastnsf/paper-table2/per-sample.csv) |
+| FastNSF 与 SeFlow · AV2 demo val | 两套基线在同一评分输入下表现如何？ | 单场景 31 对均完成；用同一真值复评归档预测后，点加权 EPE 为 0.092495 / 0.030830 m | [FastNSF 总览](docs/fastnsf/README.md) · [SeFlow 总览](docs/seflow/README.md) · [统一评分表](docs/seflow/results/SUMMARY.md) |
+| SeFlow · MUSA 适配 | 官方权重能否在 MTT S4000 上评估？ | 已有单场景 40 帧先导和四场景 134 帧阶段结果，全量验证尚未确认 | [阶段报告与对照](experiments/seflow-musa/2026-11-24/README.md) |
+| 双车失败诊断 | 近零预测能否复算？延迟早停是否有帮助？ | 两例旧预测均可复算；固定快照七档重跑共 14 次，改善幅度随车辆而异 | [失败分析](docs/fastnsf/results/failure-analysis/README.md) · [七档图表](docs/fastnsf/results/failure-analysis/vehicle-patience-replay/README.md) |
+| 车身重叠与最近邻 | 匹配歧义是否足以解释旧失败？ | 观察到同车错误位置近邻；沿真值方向的损失切片未显示零流局部最低点 | [几何诊断与完整证据](docs/fastnsf/results/failure-analysis/overlap-study-20261206/README.md) |
+| 五档扫描与新场景验证 | 放宽早停的精度收益和时间代价能否迁移？ | 三个新场景的平均 FD 均下降，整体点加权 EPE 上升 | [旧 31 对五档](docs/fastnsf/results/failure-analysis/patience-sweep/README.md) · [新 15 对](docs/fastnsf/results/cross-scene-validation/README.md) · [误差拆解](docs/fastnsf/results/cross-scene-validation/decomposition.md) |
+| 车辆 81 · 原快照 1000 步 | 更准的车辆预测何时出现，原规则会选哪一步？ | 第 131 步在旧停止前已改善；1000 步按原规则选第 992 步，EPE 0.125176 m | [轨迹、配置与复算](docs/fastnsf/results/failure-analysis/vehicle81-full-trajectory/README.md) |
 
-- [FastNSF 在 AV2 上的失败案例分析](docs/fastnsf/results/failure-analysis/README.md) — 从两辆车的失败案例出发，记录旧结果复算和车辆 81 的早停对照实验。
-- [FastNSF 早停耐心值对照](docs/fastnsf/results/failure-analysis/patience-sweep/README.md) — 31 对的耗时与 FD 权衡。
-- [双车七档快照重跑](docs/fastnsf/results/failure-analysis/vehicle-patience-replay/README.md) — 车辆 81、52 的七档 EPE 和耗时。
+## 方法调研与基线选择
 
-| 方法 | 已完成工作 | 当前限制 |
-|---|---|---|
-| FastNSF | 独立环境验证、首对验收、31 对逐对优化、预测导出、指标、3 张图与两例失败分析 | 重新 GPU 优化可能波动；预测尚需负责人交付 |
-| SeFlow | 31 对推理与捕获、原指标复算、9 张图、两例失败分析、源码审计与同真值复评 | 权重训练帧级排除、预处理差异原因及目标点云证据待补 |
+FastNSF 逐对拟合神经运动场，通过目标点云的距离变换计算几何损失。无需预训练权重，适合做固定初态的优化过程分析。SeFlow 使用发布权重一次前向预测场景流，自监督训练利用动态场景结构，提供一条与逐对优化不同的基线路线。团队以作者代码复现 FastNSF 表 2，在 AV2 上复用 OpenSceneFlow 的数据与评分工具。方法背景、具体版本及代码改动见 [FastNSF 作者实现与评估说明](docs/fastnsf/paper-table2/README.md)、[FastNSF AV2 实现](docs/fastnsf/README.md)和 [SeFlow 代码与权重审计](docs/seflow/README.md)。
 
-## 先查看成果
+## 原论文复现与 AV2 基线
 
-| 入口 | FastNSF | SeFlow |
-|---|---|---|
-| 数据清单与设置（A1） | [31 对清单](docs/fastnsf/manifest.csv) · [数据来源与校验](docs/fastnsf/configs/data-settings.json) | [31 对清单](docs/seflow/manifest.csv) · [数据及设置审计](docs/seflow/README.md) |
-| 环境与运行（A2、B1） | [环境、准备和运行命令](docs/fastnsf/README.md) · [实际配置](docs/fastnsf/configs/full.yaml) | [环境、运行和复算说明](docs/seflow/README.md) · [实际配置](docs/seflow/configs/effective_eval_config.yaml) |
-| 指标与开销（A3） | [原结果表](docs/fastnsf/results/SUMMARY.md) · [逐对结果](docs/fastnsf/results/per-pair.csv) | [统一评价表](docs/seflow/results/SUMMARY.md) · [原指标](docs/seflow/results/seflow-original-metrics.json) · [逐帧原记录](docs/seflow/results/per_frame_metrics.csv) |
-| 可视化（A4） | [典型图](docs/fastnsf/figures/typical_315966105460328000_315966105559861000.png) · [全部图](docs/fastnsf/figures/) | [参考图](docs/seflow/figures-original/reference_sample_00.png) · [全部图](docs/seflow/figures-original/) |
-| 失败分析（A4） | [两例及解释](docs/fastnsf/README.md) · [误差证据](docs/fastnsf/results/figure-evidence.json) | [两例及解释](docs/seflow/README.md) · [ROI 数字](docs/seflow/results/failure_cases.json) · [实例核验](docs/seflow/results/failure-audit.json) |
-| 复算与制图（B1、R1） | [临时副本复算脚本](docs/fastnsf/scripts/recompute_archive.sh) · [复算验收](docs/fastnsf/results/recompute-check.json) · [制图](docs/fastnsf/scripts/plot_predictions.py) | [原分数复算](docs/seflow/scripts/evaluate_saved.py) · [逐点核验与同真值复评](docs/seflow/scripts/compare_predictions.py) · [原出图脚本](docs/seflow/scripts/audit_figures.py) |
+- **第一代 Argoverse。** 用作者发布的预处理全点云测试归档，逐文件核验 212 份样本，在 V100 32 GB 先验收 3 对再跑全量。作者评价器按样本等权，实测 EPE **0.069780 m**、Acc5 **81.0544%**、Acc10 **90.8606%**、角误差 **0.282129 rad**。论文对应值为 0.071 m、80.05%、90.71%、0.289 rad。 [版本、数据和重跑命令](docs/fastnsf/paper-table2/README.md)
+- **AV2 demo val。** 两种方法在同一场景完成 31 对。统一评分采用 FastNSF H5 真值、类别与计分掩码，FastNSF / SeFlow 的 Three-way EPE 为 **0.197278 / 0.070167 m**，Mean Dynamic BNEPE 为 **0.656426 / 0.310174**（无单位）。SeFlow 原评估 Three-way 为 **0.072151 m**，单独留档。模型实际读取的 SeFlow 目标点云和权重训练帧级排除仍待核验，两种方法的原计时条件也不同。 [统一表与原指标](docs/seflow/results/SUMMARY.md) · [逐对对齐](docs/seflow/results/pair-alignment.json) · [训练重叠审计](docs/seflow/configs/training_overlap_audit.json)
+- **SeFlow 论文设置相关适配。** 官方权重在 MTT S4000 的先导和部分验证属于不同批次。四场景结果的论文参考值及可比范围见[阶段对照](experiments/seflow-musa/2026-11-24/comparison.md)。
 
-## 结果摘要与可比范围
+## AV2 失败案例与原因分析
 
-### 原始评估记录
+两辆车的旧预测接近静止，真值位移约 2 m。归档复算把预测、点索引和车辆掩码对齐，车辆 81 和 52 的平均三维 EPE 分别约 **2.035 m**（753 点）和 **2.031 m**（630 点）。[车辆 81 案例卡](docs/fastnsf/results/failure-vehicle-81.md) · [车辆 52 复算](docs/fastnsf/results/failure-analysis/vehicle-52-metrics.json) · [两例原图和复算流程](docs/fastnsf/results/failure-analysis/README.md)
 
-以下分别来自两种方法的原归档。SeFlow 原真值与 FastNSF H5 有差异，保留来源数字供追溯，这两行不据此作直接精度结论。
+按原顺序到第 19 对的共享初态 A/B 重现了车辆 81 的近零预测，patience 10 → 50 使 EPE 从 **2.003946 降到 0.663165 m**。最新版双车图来自两份固定快照各独立跑七档。车辆 52 的 10 → 20 从 **2.037710 降到 0.069063 m**。下图只评价两辆车的固定车辆点。[同初态 A/B 与七档重跑证据](docs/fastnsf/results/failure-analysis/vehicle-patience-replay/README.md)
 
-| 方法与口径 | 点加权 EPE ↓ (m) | Three-way EPE ↓ (m) | FD ↓ (m) | FS ↓ (m) | BS ↓ (m) | Mean Dynamic BNEPE ↓ |
-|---|---:|---:|---:|---:|---:|---:|
-| FastNSF · 原归档真值 | 0.092495 | 0.197278 | 0.520591 | 0.057877 | 0.013368 | 0.656426 |
-| SeFlow · 原捕获真值 | 0.035102 | 0.072151 | 0.152733 | 0.055318 | 0.008401 | 0.310316 |
+![车辆 81 和 52 的固定快照七档重跑](docs/fastnsf/results/failure-analysis/vehicle-patience-replay/vehicle-patience.png)
 
-### 统一真值与掩码复评
+在独立的 RTX 4080 SUPER 实验中，**点云叠加与最近邻**检查源点会匹配到车身何处；**损失切片**比较沿真值方向的精确近邻和距离变换代价；**六条新初始化轨迹及早停回放**检查早停是否会截断恢复运动；**24 组可控平移**检验只复制和平移车身点时是否仍有歧义。观察到的车身重叠与同车错位匹配可能影响优化，其是否直接导致旧失败仍待验证。该实验的早停数字来自离线回放，新初始化与距离图也不同于旧 V100 快照。 [叠加图、损失切片、回放与平移证据](docs/fastnsf/results/failure-analysis/overlap-study-20261206/README.md)
 
-两行采用同一套固定提交的评价器、同一源点、FastNSF H5 真值、类别、有效标记和实际计分掩码。SeFlow 使用保存的原预测重新评分。该表支持这批归档预测在相同评分输入下的直接精度比较。SeFlow NPZ 未保存模型实际读取的目标点云，因此统一模型输入后重新推理仍待核验。[完整复评数值](docs/seflow/results/comparison.json) · [逐对对齐证据](docs/seflow/results/pair-alignment.json)
+## 改动、验证与代价
 
-| 方法与口径 | 点加权 EPE ↓ (m) | Three-way EPE ↓ (m) | FD ↓ (m) | FS ↓ (m) | BS ↓ (m) | Mean Dynamic BNEPE ↓ |
-|---|---:|---:|---:|---:|---:|---:|
-| FastNSF | 0.092495 | 0.197278 | 0.520591 | 0.057877 | 0.013368 | 0.656426 |
-| SeFlow · 同真值复评 | 0.030830 | 0.070167 | 0.152779 | 0.055514 | 0.002207 | 0.310174 |
+1. **旧场景选参。** 对 31 对逐对共享初态，测试五档 patience。按既定误差与耗时规则选出候选 50。相对 10，帧对等权 FD 从 **0.512995 降到 0.243264 m**，平均优化多 **2.120389 s/对**。 [配置、散点图和表](docs/fastnsf/results/failure-analysis/patience-sweep/README.md)
+2. **新场景验证。** 预先冻结三个验证场景各五对，在 V100 32 GB 上完成 30 次运行。10 → 50 的帧对等权 FD 为 **0.338282 → 0.154729 m**（14 对改善、1 对退化）；整体点加权 EPE 为 **0.053009 → 0.062816 m**，GPU 优化循环平均多 **4.523531 s/对**。 [清单、配置和结果](docs/fastnsf/results/cross-scene-validation/README.md)
+3. **解释整体误差。** 对同一批 **854,444** 个点分解。按点加权，FD 改善贡献 **−0.010322 m**，FS 退化贡献 **+0.001358 m**，占 **83.60%** 的 BS 退化贡献 **+0.018772 m**，合计净增 **+0.009807 m**。静态背景点的数量和误差涨幅解释了整体结果。 [逐点口径、场景及帧对贡献](docs/fastnsf/results/cross-scene-validation/decomposition.md)
+4. **把停止与输出选择分开。** 车辆 81 从原第 19 对快照关闭早停跑 1000 步，前 200 步与原 70 档一致。旧规则导出第 130 步（**0.663165 m**）；第 131 步已更准（**0.499337 m**），但全场景 loss 更高。1000 步中，第 334 步的 **0.042745 m** 是事后用真值找到的最低车辆 EPE，按原全场景 loss 规则实际会选第 992 步（**0.125176 m**）。 [双轨迹图和逐步 CSV](docs/fastnsf/results/failure-analysis/vehicle81-full-trajectory/README.md)
 
-- 点加权 EPE 是全部 1,033,405 个有效评价点的三维端点 L2 误差均值，单位米。
-- Three-way EPE 先在帧间平均前景动态 FD、前景静态 FS、背景静态 BS 三个分项，再对三项等权平均，单位米。
-- Mean Dynamic BNEPE 是无单位的动态归一化端点误差。按评价器对整个子集累计类别/运动幅度桶、归一化并平均观测到的桶和类别，未简单平均逐帧 BNEPE。
-- 评价范围为源点 XY 半径 ≤35 m，叠加有效性、非 NaN 与去地面后的 eval_mask。WHEELED_VRU 动态分数为 N/A，BACKGROUND 仅累计静态桶。[FastNSF 桶计数](docs/fastnsf/results/speed-buckets.csv) · [各方法分类结果](docs/seflow/results/comparison.json)
+## 团队提出的改进方案
 
-FastNSF 在 V100 32 GB 上逐对优化均值 0.873 s/对，整轮墙钟 55.920 s。SeFlow 在共享 RTX 2080 Ti 上，排除前 5 对后的去地面处理、前向和拆包均值 49.733 ms/对，含加载、评价和导出的整轮墙钟 20.271 s。硬件、预热与计时边界不同，分别报告，不能据此计算同条件加速比。[FastNSF 开销](docs/fastnsf/results/metrics.json) · [SeFlow 计时](docs/seflow/configs/timing.json)
+**早停耐心值对照已验证。** 在本次小规模新场景验证中，放宽耐心值改善了动态前景，同时增加了静态误差和优化耗时。
 
-## 获取数据、预测和复算（B1、R1）
+**高置信静态点约束处于方案阶段。** 目标是在扣除自车运动后抑制可靠静态点的虚假位移。计划用推理时可获得的静态置信度构造约束，固定初态、预算和输出规则，对照有无约束的 FD、FS、BS、整体 EPE 和耗时，并在未参与方案选择的场景验证。相关的已测证据是[静态误差拆解](docs/fastnsf/results/cross-scene-validation/decomposition.md)。
 
-**公开数据与真值。** 使用固定修订的 OpenSceneFlow demo-data-v2.zip，提取目标场景与 val 索引。FastNSF 数据准备保留全场景 157 帧顺序，仅将清单源帧写入评价索引。获取、校验和执行命令见方法说明。[数据准备](docs/fastnsf/README.md) · [下载脚本](docs/fastnsf/scripts/fetch_scene.py) · [子集核验脚本](docs/fastnsf/scripts/prepare_subset.py)
+## 复现与证据入口
 
-**SeFlow 归档预测。** 有团队私有仓库访问权限的队友和助教可从 Release 的 Assets 下载 seflow-evidence-20261117.zip，其中含 31 份 NPZ 及原对应真值、mask、源码、日志和图。尚无权限的助教需由负责人授权。ZIP SHA-256 与领取步骤写在方法说明。[私有证据 Release](https://github.com/lrj-666930/ai206-scene-flow/releases/tag/seflow-evidence-20261117) · [领取与复算说明](docs/seflow/README.md)
+| 步骤 | 入口 |
+|---|---|
+| 环境、版本、数据预处理 | [FastNSF 表 2](docs/fastnsf/paper-table2/README.md) · [FastNSF AV2 环境与数据](docs/fastnsf/README.md) · [SeFlow 配置及来源](docs/seflow/README.md) |
+| 实际运行配置 | [FastNSF AV2 基线](docs/fastnsf/configs/full.yaml) · [SeFlow demo](docs/seflow/configs/effective_eval_config.yaml) · [跨场景](docs/fastnsf/results/cross-scene-validation/config.yaml) |
+| 离线复算与制图 | [FastNSF 归档复算](docs/fastnsf/scripts/recompute_archive.sh) · [FastNSF 图表脚本](docs/fastnsf/scripts/plot_predictions.py) · [SeFlow 归档复算](docs/seflow/scripts/evaluate_saved.py) · [统一评分](docs/seflow/scripts/compare_predictions.py) |
+| 原始预测、日志和快照 | [FastNSF 基线保管与交接](docs/fastnsf/README.md) · [车辆诊断证据索引](docs/fastnsf/results/failure-analysis/evidence-index.csv) · [跨场景归档索引](docs/fastnsf/results/cross-scene-validation/evidence.json) · [车辆 81 全轨迹索引](docs/fastnsf/results/failure-analysis/vehicle81-full-trajectory/README.md) · [SeFlow 私有 Release](https://github.com/lrj-666930/ai206-scene-flow/releases/tag/seflow-evidence-20261117) |
 
-**FastNSF 归档预测。** 完整副本在 Windows 的 D:\3D\fastnsf-results-full-20261117 与 AutoDL 的 /root/autodl-tmp/ai206-scene-flow/runs/fastnsf。当前尚无助教可自行下载的地址，负责人需交付 smoke/ 与对应 data/single/val/，或 full/ 与 data/full/val/。仅知道绝对路径不能完成交接。双方统一真值复评也需要这份 FastNSF 归档。[交接要求与命令](docs/fastnsf/README.md)
-
-**复算和重新运行。** 复算使用归档预测和对应真值，无需重新训练。FastNSF 首对与全量已在临时副本按原评价器复算一致；SeFlow 原分数已在 Windows CPU 复算，统一真值复评另行存档。重新做 FastNSF GPU 优化仍可能因 FastGeodis 非确定性产生不同预测。[重复性记录](docs/fastnsf/results/repro-verified.json) · [SeFlow 复算入口](docs/seflow/scripts/evaluate_saved.py)
-
-在本项目根目录，以下命令读取原 JSON 核对首页摘要。Windows 使用已验证的 CPU 审计环境运行，方法说明中另有完整数据和环境准备命令。
-
-~~~powershell
-$PY='D:\3D\seflow-results\audit-env\Scripts\python.exe'
-& $PY docs/fastnsf/scripts/make_summary.py docs/fastnsf/results/metrics.json docs/fastnsf/results/smoke-metrics.json
-& $PY docs/seflow/scripts/make_table.py docs/seflow/results/comparison.json
-~~~
-
-每张案例图的来源、帧对、误差和生成命令见对应方法说明。FastNSF 3 张图已从归档重建并验证一致。SeFlow 9 张原图已归档，干净机一键重建旧图和统一真值重画图仍待完善。
-
-## 开源来源、团队改动与分工（B2、R3）
-
-双方使用 OpenSceneFlow commit 72d2672a5dc74023a63849204c76c4d223734ff4。SeFlow 原包的 147 个 Git blob 已核对，实际源码只修改两处 checkpoint CPU 加载并增加捕获/环境脚本。FastNSF 原作者为 Lilac-Lee/FastNSF，集成实现复用 OpenSceneFlow 模型、加载器和 AV2 评价器。开源实现及作者权重按来源归属，报告中的实测数值来自小组运行。[OpenSceneFlow](https://github.com/KTH-RPL/OpenSceneFlow) · [FastNSF 原作者](https://github.com/Lilac-Lee/FastNSF) · [许可证](docs/seflow/LICENSE.OpenSceneFlow)
-
-负责人完成 FastNSF 环境、运行、归档和复现材料，队友完成 SeFlow 环境修复、运行、预测捕获、图与分析。团队新增了数据核验、归档复算、同真值复评和结果整理脚本。FastNSF 补丁增加导出、计时、异常记录及向 GPU 子进程传递原配置 seed，SeFlow 补丁记录 CPU 加载修改。[FastNSF 改动与来源](docs/fastnsf/README.md) · [FastNSF 补丁](docs/fastnsf/prediction-export.patch) · [SeFlow 审计与分工](docs/seflow/README.md) · [SeFlow 补丁](docs/seflow/source-changes.patch)
-
-## 待核实事项与评分边界
-
-- 双方计分点中 4,583 个真值流、4,328 个类别标签不同，预处理差异原因待排查。现有统一表是对保存预测的同真值复评，SeFlow 的实际目标点云未独立逐点核查。[差异汇总](docs/seflow/results/alignment-summary.json)
-- SeFlow checkpoint 来源与摘要有捕获记录，独立取得本体核验待补。配置写 Sensor train、demo train/val 场景无交集，但没有该权重完整实际训练帧清单，训练帧级排除尚未证实。[训练重叠审计](docs/seflow/configs/training_overlap_audit.json) · [权重来源](docs/seflow/configs/provenance.json)
-- 两种方法各有两个失败案例，方法相关解释中的早停、初始化、静态约束与最近邻歧义等仍是待验证假设。SeFlow 两例主要实例 ID 为 1、2，均来自同一场景。
-- 待补相同评价范围的论文/仓库分数对照、正式留出场景与部分交付材料。今后若用本场景调参或改方法，应另选未参与这些决定的场景做正式留出评价。
-- 当前按单场景基线归档。Part E 仍需明确研究问题、控制变量及解释深度；报告与答辩还需按评分要求整理相关工作、局限、引用与个人贡献。
-
-## 协作与目录
-
-Windows 项目副本为 D:\3D\project。开始工作前在干净工作区更新 main，创建工作分支提交，再经 PR 审阅合并。
-
-~~~bash
-git switch main
-git pull --ff-only
-git switch -c work/experiment-notes
-# 修改并按文件暂存，提交后推送
-git push -u origin HEAD
-~~~
-
-AutoDL 项目根目录为 /root/autodl-tmp/ai206-scene-flow，FastNSF 代码在 third_party/opensceneflow-fastnsf，独立环境在 envs/ai206-fastnsf，完整产物在 runs/fastnsf。实例地址以 AutoDL 控制台的当前 SSH 指令为准。GitHub 保存代码、说明、清单和小型结果，数据、完整预测、完整日志、环境本体和凭据使用仓库外存储。[实验记录模板](docs/experiment-template.md)
+标记为 Windows 或 AutoDL 的材料由对应实验负责人交付，领取后按索引校验 SHA-256。具备仓库权限的读者可直接下载 SeFlow Release 的证据包，助教可联系负责人开通访问。代码与权重来源、团队修改见两种方法的说明。新增实验沿用[记录模板](docs/experiment-template.md)，通过工作分支和 PR 审阅。
