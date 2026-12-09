@@ -1,0 +1,18 @@
+{
+  "run_autodl": "/root/autodl-tmp/ai206-scene-flow/runs/av2-cross-scene.ifNzea",
+  "full_log": "/root/autodl-tmp/ai206-scene-flow/runs/av2-cross-scene.ifNzea/full/console.log",
+  "prepare_log": "/root/autodl-tmp/ai206-scene-flow/runs/av2-cross-scene.ifNzea/prepare-retry.log",
+  "launch_log": "/root/autodl-tmp/ai206-scene-flow/runs/av2-cross-scene.ifNzea/launch.log",
+  "score_verification_log": "/root/autodl-tmp/ai206-scene-flow/runs/av2-cross-scene.ifNzea/score-verification.log",
+  "predictions": {
+    "p10": "/root/autodl-tmp/ai206-scene-flow/runs/av2-cross-scene.ifNzea/full/p10/predictions",
+    "p50": "/root/autodl-tmp/ai206-scene-flow/runs/av2-cross-scene.ifNzea/full/p50/predictions"
+  },
+  "states": "/root/autodl-tmp/ai206-scene-flow/runs/av2-cross-scene.ifNzea/full/states",
+  "data": "/root/autodl-tmp/ai206-scene-flow/runs/av2-cross-scene.ifNzea/data/val",
+  "raw": "/root/autodl-tmp/ai206-scene-flow/runs/av2-cross-scene.ifNzea/raw/sensor/val",
+  "evidence_autodl": "/root/autodl-tmp/ai206-scene-flow/runs/av2-cross-scene.ifNzea/evidence.tar",
+  "evidence_windows": "C:\\Users\\lrj\\Documents\\ChatGPT\\\u573a\u666f\u6d41project\\av2-cross-scene\\evidence\\evidence.tar",
+  "sha256": "335936aa378f3d62d4c06b1f05928ff6f5dfcdf6d674dbd00880dc961c1bf1d4",
+  "failed_pairs": 0
+}

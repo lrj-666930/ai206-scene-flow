@@ -1,0 +1,11 @@
+[93m--- WARNING [model]: VoteFlow is not imported, as it requires some lib which is not installed.
+Detail error message[0m: No module named 'pytorch3d'. Just ignore this warning if code runs without these models.
+[93m--- WARNING [model]: Model with SparseConv is not imported, as it requires spconv lib which is not installed.
+Detail error message[0m: No module named 'spconv'. Just ignore this error if code runs without these models.
+[93m--- WARNING [model]: Model with torch scatter is not imported, as it requires some lib which is not installed.
+Detail error message[0m: No module named 'mmengine'. Just ignore this warning if code runs without these models.
+--- WARNING [model]: ICPFlow is not imported, as it requires pytorch3d lib which is not installed.
+Detail error message[0m: No module named 'hdbscan'. Just ignore this warning if code runs without these models.
+FD audit e72ef05c-8b94-3885-a34f-fff3b2b954b4 315972689259670000 315972689359866000 patience=10 frozen=2577 actual=2580 rescored_prescreen=2577 changed=3 distances=[(0.04946436733007431, 0.05004493147134781), (0.04967868700623512, 0.05025650933384895), (0.04947991669178009, 0.05006030201911926)]
+FD audit e72ef05c-8b94-3885-a34f-fff3b2b954b4 315972689259670000 315972689359866000 patience=50 frozen=2577 actual=2580 rescored_prescreen=2577 changed=3 distances=[(0.04946436733007431, 0.05004493147134781), (0.04967868700623512, 0.05025650933384895), (0.04947991669178009, 0.05006030201911926)]
+Validated 15 pairs × 2 settings, including official FD CPU recomputation and shared-prefix check.
