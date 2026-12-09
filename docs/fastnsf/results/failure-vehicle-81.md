@@ -102,3 +102,6 @@ $Python = 'D:\3D\seflow-results\audit-env\Scripts\python.exe'
 $Out = Join-Path $PWD ('vehicle-81-' + [guid]::NewGuid().ToString('N'))
 & $Python -B (Join-Path $Repo 'docs\fastnsf\scripts\recompute_vehicle_81.py') $Archive --out $Out
 ```
+
+
+[车辆 81 的 1000 步全轨迹诊断](failure-analysis/vehicle81-full-trajectory/README.md)

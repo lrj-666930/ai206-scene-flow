@@ -120,3 +120,6 @@ PYTHONPATH="$S" "$FASTNSF_PYTHON" "$B/scripts/verify_results.py" "$PREP" "$PREP/
 复用 [OpenSceneFlow](https://github.com/KTH-RPL/OpenSceneFlow) 的 [固定提交](https://github.com/KTH-RPL/OpenSceneFlow/commit/72d2672a5dc74023a63849204c76c4d223734ff4)，其中 FastNSF 的原作者实现见 [Lilac-Lee/FastNSF](https://github.com/Lilac-Lee/FastNSF)。复用内容为模型、HDF5 加载器与 AV2 两套评价器。团队新增数据下载和检查、推理启动、归档复算、制图、诊断及表格脚本，见 [scripts/](scripts)。上游唯一补丁在 `src/runner.py`，增加预测导出、计时、错误记录和向 GPU 子进程传递配置原有 seed。报告数字均来自团队运行。
 
 SeFlow 目前缺实际权重摘要、训练清单和运行时配置，以及输入、掩码、评价口径和计时对齐证据。因此结果表只列 FastNSF。[SeFlow 核对记录](seflow-comparison.md)
+
+
+- [AV2 跨场景耐心值对照及误差拆解](results/cross-scene-validation/README.md) · [车辆 81 案例卡](results/failure-vehicle-81.md)

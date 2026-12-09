@@ -1,0 +1,38 @@
+{
+  "seed": 42069,
+  "excluded": [
+    "25e5c600-36fe-3245-9cc0-40ef91620c22"
+  ],
+  "official_source": "https://argoverse.s3.amazonaws.com/datasets/av2/sensor/val/",
+  "official_mask": "https://argoverse.s3.us-east-1.amazonaws.com/tasks/3d_scene_flow/zips/val-masks.zip",
+  "rank_rule": "Seeded shuffle of sorted official val IDs with >=5 published masks; take first three with >=5 FD candidates",
+  "pair_rule": "Among sorted eligible sources, choose floor(j*(N-1)/4), j=0..4; targets are adjacent sweeps",
+  "candidates_checked": [
+    {
+      "scene_id": "e0ea281b-6956-3605-b720-71b54ec87d25",
+      "downloaded_objects": 69,
+      "h5_frames": 62,
+      "official_sweeps": 156,
+      "fd_eligible_pairs": 31
+    },
+    {
+      "scene_id": "e72ef05c-8b94-3885-a34f-fff3b2b954b4",
+      "downloaded_objects": 69,
+      "h5_frames": 62,
+      "official_sweeps": 157,
+      "fd_eligible_pairs": 29
+    },
+    {
+      "scene_id": "c865c156-0f26-411c-a16c-be985333f675",
+      "downloaded_objects": 71,
+      "h5_frames": 64,
+      "official_sweeps": 159,
+      "fd_eligible_pairs": 32
+    }
+  ],
+  "fd_counts_per_scene": {
+    "c865c156-0f26-411c-a16c-be985333f675": 5,
+    "e0ea281b-6956-3605-b720-71b54ec87d25": 5,
+    "e72ef05c-8b94-3885-a34f-fff3b2b954b4": 5
+  }
+}
