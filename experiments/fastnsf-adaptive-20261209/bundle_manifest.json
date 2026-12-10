@@ -1,0 +1,10 @@
+{
+  "summary.zip": {
+    "bytes": 3853440,
+    "sha256": "667c70bbe3dedcb94800684feef34632d8b1ef231ff61b232b5262b0d3f6ea8d"
+  },
+  "predictions.zip": {
+    "bytes": 499905679,
+    "sha256": "a01f92b88cb8214e3e66bb49ebf3da8d4b8d80d3cbe29965f4cc562d645663ec"
+  }
+}

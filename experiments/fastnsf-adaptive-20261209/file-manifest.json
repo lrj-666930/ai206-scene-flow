@@ -1,0 +1,344 @@
+[
+  {
+    "original_path": ".gitattributes",
+    "repository_file": ".gitattributes",
+    "bytes": 34,
+    "sha256": "ad83196a57e0c674efddfa0711adacef647a4f181a528898798f7e81edcab483"
+  },
+  {
+    "original_path": "adaptive.py",
+    "repository_file": "adaptive.py",
+    "bytes": 19264,
+    "sha256": "d2a5553cc23f3849e01de47105192ac0543aada99ee8f947463ec74c09e8d9a2"
+  },
+  {
+    "original_path": "artifacts/environment.json",
+    "repository_file": "artifacts__environment.json",
+    "bytes": 271,
+    "sha256": "87b7c4f8a91d698847b4a102f1d3856eba6ada129e9f3a1077b0c300f3ed791e"
+  },
+  {
+    "original_path": "artifacts/feature_schema.json",
+    "repository_file": "artifacts__feature_schema.json",
+    "bytes": 726,
+    "sha256": "b628c35dad90db531015bc9de1b43972d06175e82ef230978838af1e31595980"
+  },
+  {
+    "original_path": "artifacts/inventory.json",
+    "repository_file": "artifacts__inventory.json",
+    "bytes": 1995,
+    "sha256": "d1a43ee173b59563ea0940835078a8208d90f4b969bd9f2532eb8213ef01ff0c"
+  },
+  {
+    "original_path": "artifacts/models/E_mlp.pkl",
+    "repository_file": "artifacts__models__E_mlp.pkl",
+    "bytes": 48714,
+    "sha256": "92364f21d68e47b24f6982cd81f74c4d734cc84bc95ca1484be0ffff0ab4142c"
+  },
+  {
+    "original_path": "artifacts/models/E_noprobe.pkl",
+    "repository_file": "artifacts__models__E_noprobe.pkl",
+    "bytes": 344874,
+    "sha256": "46b10383a6bf6e5dd91d88da04e378634ac9516d632c5fc3f736774df8f20a61"
+  },
+  {
+    "original_path": "artifacts/models/E_tree.pkl",
+    "repository_file": "artifacts__models__E_tree.pkl",
+    "bytes": 356054,
+    "sha256": "d9a270276ca2854084f8e0ef30c6900befbed7e04ab4c28a82e971c627692961"
+  },
+  {
+    "original_path": "artifacts/models.json",
+    "repository_file": "artifacts__models.json",
+    "bytes": 2226,
+    "sha256": "2d1a15666def6731e71653a73a35a05670d94df7ce3e83129f9fbfa3cd6c296c"
+  },
+  {
+    "original_path": "artifacts/native_baseline_verification.json",
+    "repository_file": "artifacts__native_baseline_verification.json",
+    "bytes": 706,
+    "sha256": "19e92ef8046846c45faa2e6093108c33a3814826da0a88ec90154c1c01f708bd"
+  },
+  {
+    "original_path": "artifacts/report/01_accuracy_time.png",
+    "repository_file": "artifacts__report__01_accuracy_time.png",
+    "bytes": 44321,
+    "sha256": "f992418f6f00b34b9c47f5dd13dea7a76d43968862cd95f3dd52a071d1fb43bf"
+  },
+  {
+    "original_path": "artifacts/report/01_accuracy_time.svg",
+    "repository_file": "artifacts__report__01_accuracy_time.svg",
+    "bytes": 40295,
+    "sha256": "2df70584dd90afdd31f163cd124dc0f1861c0957512fa146bac7d04dbccd3141"
+  },
+  {
+    "original_path": "artifacts/report/02_iterations.png",
+    "repository_file": "artifacts__report__02_iterations.png",
+    "bytes": 40615,
+    "sha256": "e7ccb5991f0bc9777cf16869e35ced0c7f2492636057e792cebee1834e15ee6c"
+  },
+  {
+    "original_path": "artifacts/report/02_iterations.svg",
+    "repository_file": "artifacts__report__02_iterations.svg",
+    "bytes": 39331,
+    "sha256": "23340fc9e9d96d6db6f5a2e2515a02d874734adb4452b6995dacea3b4eea1119"
+  },
+  {
+    "original_path": "artifacts/report/03_decisions.png",
+    "repository_file": "artifacts__report__03_decisions.png",
+    "bytes": 32821,
+    "sha256": "af035479eed1f2895340fb1cb77b96f530478486f7d0bdd8252b58e4265cbbff"
+  },
+  {
+    "original_path": "artifacts/report/03_decisions.svg",
+    "repository_file": "artifacts__report__03_decisions.svg",
+    "bytes": 36468,
+    "sha256": "11bc3868a722a9fbb110e94a95aa5e4bb72b9833d03e1836b390015f59456b9c"
+  },
+  {
+    "original_path": "artifacts/report/04_ablation.png",
+    "repository_file": "artifacts__report__04_ablation.png",
+    "bytes": 56386,
+    "sha256": "fcfeff6d7f171b0870139be509f24b1c5c023b2bdb3cc7ba5bc4d0779a5cec2e"
+  },
+  {
+    "original_path": "artifacts/report/04_ablation.svg",
+    "repository_file": "artifacts__report__04_ablation.svg",
+    "bytes": 39316,
+    "sha256": "495a8d89afd23471f18e91cc5848abea5813b91b662afd6fc4125fd9470ec8ae"
+  },
+  {
+    "original_path": "artifacts/report/04_vehicle_errors.png",
+    "repository_file": "artifacts__report__04_vehicle_errors.png",
+    "bytes": 109946,
+    "sha256": "b35f150dd384d42c652605c618223f3847c439d3e5d4d7b1aa88604d210fb47e"
+  },
+  {
+    "original_path": "artifacts/report/04_vehicle_errors.svg",
+    "repository_file": "artifacts__report__04_vehicle_errors.svg",
+    "bytes": 80770,
+    "sha256": "eccf01a380f3e4461f56a325e66ee4abb543abde703050b77b64e18060aab0f8"
+  },
+  {
+    "original_path": "artifacts/report/05_validation.png",
+    "repository_file": "artifacts__report__05_validation.png",
+    "bytes": 151149,
+    "sha256": "d76a562f522e582824061bd8fe52fdd39d4ce6ac569a2178e1f1ec7d01b5074d"
+  },
+  {
+    "original_path": "artifacts/report/05_validation.svg",
+    "repository_file": "artifacts__report__05_validation.svg",
+    "bytes": 148825,
+    "sha256": "cc01f98440dbb6bfe652076f90febc36988227220fc712d62a8a85ceeb56f926"
+  },
+  {
+    "original_path": "artifacts/report/06_case_52.png",
+    "repository_file": "artifacts__report__06_case_52.png",
+    "bytes": 114888,
+    "sha256": "00d0202f418820a28a996b99aeb461844a2ca00da155da417cf05b1f442bcb1b"
+  },
+  {
+    "original_path": "artifacts/report/06_case_52.svg",
+    "repository_file": "artifacts__report__06_case_52.svg",
+    "bytes": 73769,
+    "sha256": "6fb92874a79970586417c726a0a3df5c3c248a7062130db300f215062a8d0d87"
+  },
+  {
+    "original_path": "artifacts/report/06_case_81.png",
+    "repository_file": "artifacts__report__06_case_81.png",
+    "bytes": 111065,
+    "sha256": "aead9fa28862f743959121b68d5eac628b7f692d0791ea7cbd6c00d808e425d0"
+  },
+  {
+    "original_path": "artifacts/report/06_case_81.svg",
+    "repository_file": "artifacts__report__06_case_81.svg",
+    "bytes": 70548,
+    "sha256": "3ee1673b6a17f471cb1446d10f60797abded9e9aee30f646bc0db1bf9d04a3d4"
+  },
+  {
+    "original_path": "artifacts/report/06_case_categories.png",
+    "repository_file": "artifacts__report__06_case_categories.png",
+    "bytes": 100715,
+    "sha256": "36dfdaada57b6ba60c07b8a3c42b4a25c72571feba75767ec20769b2ea1e7c14"
+  },
+  {
+    "original_path": "artifacts/report/06_case_categories.svg",
+    "repository_file": "artifacts__report__06_case_categories.svg",
+    "bytes": 82864,
+    "sha256": "6b3544a6af4aad0d30345c054f8878e7195f13a21f829fc71f73a830561229b9"
+  },
+  {
+    "original_path": "artifacts/report/07_threshold_sweep.png",
+    "repository_file": "artifacts__report__07_threshold_sweep.png",
+    "bytes": 37138,
+    "sha256": "f44c71fd33484e17a88ba37d7bdcbbdb1a2532d237556b8804f5cd491501cd5d"
+  },
+  {
+    "original_path": "artifacts/report/07_threshold_sweep.svg",
+    "repository_file": "artifacts__report__07_threshold_sweep.svg",
+    "bytes": 36613,
+    "sha256": "9c59f6877a8a2d4300b592d061e6eb619f0d8389526aabea9c776564cf9f44a3"
+  },
+  {
+    "original_path": "artifacts/report/decisions.csv",
+    "repository_file": "artifacts__report__decisions.csv",
+    "bytes": 500593,
+    "sha256": "c075c05999e1044048468789a6c8765f01864a24cb395bf9dddc63bb24880bd9"
+  },
+  {
+    "original_path": "artifacts/report/integrity.json",
+    "repository_file": "artifacts__report__integrity.json",
+    "bytes": 80,
+    "sha256": "05542696e525497f419c9480cf6156d066d5ea845d8ec04a2a5fe77269039e4b"
+  },
+  {
+    "original_path": "artifacts/report/object_recovery.csv",
+    "repository_file": "artifacts__report__object_recovery.csv",
+    "bytes": 290,
+    "sha256": "3ea5168798ad1cb331c7a0fe37bf0c45999d18635351fd29df43335f3d8a1b1e"
+  },
+  {
+    "original_path": "artifacts/report/per_object.csv",
+    "repository_file": "artifacts__report__per_object.csv",
+    "bytes": 1451074,
+    "sha256": "3b7476baf99efee95fd9b9390afbf5cdbb9dd7bf6fc626dafb742ae84cd81753"
+  },
+  {
+    "original_path": "artifacts/report/per_pair.csv",
+    "repository_file": "artifacts__report__per_pair.csv",
+    "bytes": 293401,
+    "sha256": "876632db1cf537892acfba5b3cc206a3045287b90ab7a2f5b38be6d88011c1b1"
+  },
+  {
+    "original_path": "artifacts/report/per_seed_summary.csv",
+    "repository_file": "artifacts__report__per_seed_summary.csv",
+    "bytes": 1133,
+    "sha256": "ece2c9cb03b2172248acfe43a6eee488612b24783dbe4243e4eecd649ef6d4eb"
+  },
+  {
+    "original_path": "artifacts/report/summary.csv",
+    "repository_file": "artifacts__report__summary.csv",
+    "bytes": 2295,
+    "sha256": "7232e7ae347380ee58c96ae9db343cb7e5bd076f3c981288bd4005927eaaebda"
+  },
+  {
+    "original_path": "artifacts/report/threshold_sensitivity.csv",
+    "repository_file": "artifacts__report__threshold_sensitivity.csv",
+    "bytes": 356,
+    "sha256": "a3392afa56a574abe11866cca92f5aea38570c58f18648f6d4ad10f913f16d3d"
+  },
+  {
+    "original_path": "artifacts/report/training_samples.csv",
+    "repository_file": "artifacts__report__training_samples.csv",
+    "bytes": 369739,
+    "sha256": "e4d884a8998cdca933753c64f655e0579fc5c7a037d7597df0568a9e402eb494"
+  },
+  {
+    "original_path": "artifacts/report/vehicles_81_52.csv",
+    "repository_file": "artifacts__report__vehicles_81_52.csv",
+    "bytes": 977,
+    "sha256": "027cff61f0fe0541689e199161912ee0c4ddbb426be345a1d85bdc521f0fa22e"
+  },
+  {
+    "original_path": "artifacts/report/实验报告.html",
+    "repository_file": "artifacts__report__实验报告.html",
+    "bytes": 1076396,
+    "sha256": "aafeed318057ac4854fd05b89694ff461b28ed59f8420ef54916d8a8184fb120"
+  },
+  {
+    "original_path": "artifacts/report/实验报告.pdf",
+    "repository_file": "artifacts__report__实验报告.pdf",
+    "bytes": 1312904,
+    "sha256": "47117ff7e54754f18ff4c62903736e03f0d76f5fd939f0b3871d8a276de74672"
+  },
+  {
+    "original_path": "artifacts/rules.json",
+    "repository_file": "artifacts__rules.json",
+    "bytes": 306,
+    "sha256": "671978264d08e53c1f85bf4e0ecd73f14a43105e48737ff7da3ea5a370eb9844"
+  },
+  {
+    "original_path": "artifacts/split.json",
+    "repository_file": "artifacts__split.json",
+    "bytes": 18163,
+    "sha256": "32fba0727884a941d63b4499b10dea5abdbe7e2509d0137d29d11d286f4553cd"
+  },
+  {
+    "original_path": "artifacts/verification.json",
+    "repository_file": "artifacts__verification.json",
+    "bytes": 262337,
+    "sha256": "8b844bbc58c98305808d7c6e9f75b976bc1473c1bc3fbb81d7934891e3586318"
+  },
+  {
+    "original_path": "data_provenance.json",
+    "repository_file": "data_provenance.json",
+    "bytes": 1145,
+    "sha256": "734b69bcc4ff7761c03fd747bbeca2e42d8590c4f25722e9513802eef47fe12c"
+  },
+  {
+    "original_path": "experiment_version.json",
+    "repository_file": "experiment_version.json",
+    "bytes": 340,
+    "sha256": "e6d76ca8a61c8c57b2ac1a2e852eb061e7aa23d84e64aed2052140f28555df92"
+  },
+  {
+    "original_path": "fetch_data.py",
+    "repository_file": "fetch_data.py",
+    "bytes": 2318,
+    "sha256": "e88c527746b61d9529e336dcc8da9258df8e8d177b3f1f2b44c4b14d85f9d0f5"
+  },
+  {
+    "original_path": "package_results.py",
+    "repository_file": "package_results.py",
+    "bytes": 1048,
+    "sha256": "82e6e10f4ab5412b873c3a2c1fb21c4bd8ac39bbb62f85380bae446a3141d1d4"
+  },
+  {
+    "original_path": "prepare_data.py",
+    "repository_file": "prepare_data.py",
+    "bytes": 2001,
+    "sha256": "ce3ea68c47cd3d95be751ca0b2563a33ee109f00fc936003819da0de3e3f440d"
+  },
+  {
+    "original_path": "report.py",
+    "repository_file": "report.py",
+    "bytes": 24846,
+    "sha256": "7fb113121e0b724463450e2734c35ef75f8a2ff8c30a56bdfdf6d04aa9931032"
+  },
+  {
+    "original_path": "requirements.txt",
+    "repository_file": "requirements.txt",
+    "bytes": 356,
+    "sha256": "218741e24ad22737e1bb8796d028a25e69ce0a160d6931aac6f2c0754c55204c"
+  },
+  {
+    "original_path": "run.sh",
+    "repository_file": "run.sh",
+    "bytes": 558,
+    "sha256": "4b64bf8958dcfb184a6cfae658e13fc15900ffa592d33217b591a53497396ac0"
+  },
+  {
+    "original_path": "upstream/fastnsf.py",
+    "repository_file": "upstream__fastnsf.py",
+    "bytes": 9545,
+    "sha256": "17b06b0156e11ae75a2a7120777d6cd64a3c465a30aceb9a548a98dc045dccaa"
+  },
+  {
+    "original_path": "upstream/nsfp_module.py",
+    "repository_file": "upstream__nsfp_module.py",
+    "bytes": 3426,
+    "sha256": "b1db7a31a0d0576576a72d27b1dd57482c984025889f329a63e1f410a3666c4d"
+  },
+  {
+    "original_path": "verify.py",
+    "repository_file": "verify.py",
+    "bytes": 2687,
+    "sha256": "a6ffca6a97405ffbebdfe5ed16c6b31925b7660c39703e011daccb53edc69579"
+  },
+  {
+    "original_path": "verify_native.py",
+    "repository_file": "verify_native.py",
+    "bytes": 2194,
+    "sha256": "0375b6586935b8ed2886795628e2b1e8a07961047691a30ca34b1e8291b86a6f"
+  }
+]

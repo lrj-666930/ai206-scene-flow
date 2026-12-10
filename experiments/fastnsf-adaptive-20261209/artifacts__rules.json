@@ -1,0 +1,16 @@
+{
+  "C": {
+    "distance": 0.7138523459434509,
+    "change": 0.05,
+    "probe": 0.1,
+    "ratio": 0.1,
+    "validation_utility": 0.09283980320704163
+  },
+  "D": {
+    "distance": 0.8314842581748962,
+    "change": 0.05,
+    "probe": 0.3,
+    "ratio": 0.1,
+    "validation_utility": 0.09525858327973312
+  }
+}

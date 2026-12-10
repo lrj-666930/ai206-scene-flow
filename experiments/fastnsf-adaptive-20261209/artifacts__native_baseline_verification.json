@@ -1,0 +1,30 @@
+[
+  {
+    "key": "25e5c600_315966107460266000",
+    "seed": 42069,
+    "max_absolute_component_difference_m": 1.9073486328125e-06,
+    "same_stop": true,
+    "passed": true
+  },
+  {
+    "key": "25e5c600_315966107460266000",
+    "seed": 42070,
+    "max_absolute_component_difference_m": 1.9073486328125e-06,
+    "same_stop": true,
+    "passed": true
+  },
+  {
+    "key": "25e5c600_315966113460081000",
+    "seed": 42069,
+    "max_absolute_component_difference_m": 1.9073486328125e-06,
+    "same_stop": true,
+    "passed": true
+  },
+  {
+    "key": "25e5c600_315966113460081000",
+    "seed": 42070,
+    "max_absolute_component_difference_m": 1.9073486328125e-06,
+    "same_stop": true,
+    "passed": true
+  }
+]
