@@ -1,5 +1,10 @@
 # AI206 · 3D 场景流估计
 
+**新增实测：[FastNSF 学习式自适应迭代实验](experiments/fastnsf-adaptive-20261209/README.md)** · 4场景、126条完整轨迹、780次实际对照；包含小模型、12页图文报告、图表和CSV。树模型/MLP相对固定500次省时约32.3%/15.9%，同时动态误差增加，尚未保持统一延长的精度。
+
+[直接看PDF报告](experiments/fastnsf-adaptive-20261209/artifacts__report__实验报告.pdf) · [迭代次数分布图](experiments/fastnsf-adaptive-20261209/artifacts__report__02_iterations.png) · [汇总CSV](experiments/fastnsf-adaptive-20261209/artifacts__report__summary.csv)
+
+
 3D 场景流估计为源点云的每个点预测到下一帧的三维位移。本项目先复现基线，再用 AV2 点云观察车辆运动漏估、诊断早停和输出选择，最后在新场景检验精度与耗时。两位组员分别负责 **FastNSF 的复现与诊断**、**SeFlow 的权重评估、数据审计与适配**。
 
 | 实验 | 回答的问题 | 关键发现 | 报告与证据 |
