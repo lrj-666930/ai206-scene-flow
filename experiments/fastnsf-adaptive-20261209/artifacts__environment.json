@@ -1,0 +1,11 @@
+{
+  "torch": "2.8.0+cu128",
+  "numpy": "2.3.2",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "h5py": "3.16.0",
+  "FastGeodis": "1.0.5",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "vram": 33794097152,
+  "source_revision": "72d2672a5dc74023a63849204c76c4d223734ff4"
+}
