@@ -1,0 +1,43 @@
+STAGE train
+STAGE equivalence
+EQUIVALENCE 25e5c600_315966107460266000 42069
+EQUIVALENCE 25e5c600_315966107460266000 42070
+EQUIVALENCE 25e5c600_315966113460081000 42069
+EQUIVALENCE 25e5c600_315966113460081000 42070
+EQUIVALENCE 25e5c600_315966104459696000 42069
+EQUIVALENCE 25e5c600_315966104459696000 42070
+STAGE validate
+Traceback (most recent call last):
+  File "/root/autodl-tmp/fastnsf_mlp_opt/code/mlp_opt.py", line 367, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/root/autodl-tmp/fastnsf_mlp_opt/code/mlp_opt.py", line 363, in main
+    else:fn(a.source,a.out)
+         ^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/fastnsf_mlp_opt/code/mlp_opt.py", line 269, in validate
+    met,_,_=run(c,mode,seed,out/'validation'/tag,policy,config,predict=False)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/fastnsf_mlp_opt/code/mlp_opt.py", line 169, in run
+    base.dump(folder/'metrics.json',row); base.dump(folder/'decisions.json',decisions)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/fastnsf_mlp_opt/code/baseline_adaptive.py", line 27, in dump
+    p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(x,indent=2,ensure_ascii=False,allow_nan=False))
+                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/json/encoder.py", line 430, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "/root/miniconda3/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/root/miniconda3/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/root/miniconda3/lib/python3.12/json/encoder.py", line 317, in _iterencode_list
+    yield buf + _floatstr(value)
+                ^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/json/encoder.py", line 240, in floatstr
+    raise ValueError(
+ValueError: Out of range float values are not JSON compliant: -inf

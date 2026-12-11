@@ -1,3 +1,11 @@
+<!-- fastnsf-mlp-opt-20261210 -->
+## FastNSF MLP 优化实验（M0～M4）
+
+[实验目录与中文报告](experiments/fastnsf-mlp-opt-20261210/README.md) · [PDF](experiments/fastnsf-mlp-opt-20261210/artifacts__report__MLP优化实验报告.pdf) · [汇总 CSV](experiments/fastnsf-mlp-opt-20261210/artifacts__report__summary.csv) · [完整交付包与452份预测](https://github.com/lrj-666930/ai206-scene-flow/releases/tag/fastnsf-mlp-opt-20261210)
+
+报告16页、11张图，逐步解释M1～M4的改动、实测收益与代价。M1保持M0逐点预测一致，平均耗时由2.119秒降至1.749秒；当前结论仅针对本轮已研究的测试场景。
+
+
 # AI206 · 3D 场景流估计
 
 **新增实测：[FastNSF 学习式自适应迭代实验](experiments/fastnsf-adaptive-20261209/README.md)** · 4场景、126条完整轨迹、780次实际对照；包含小模型、12页图文报告、图表和CSV。树模型/MLP相对固定500次省时约32.3%/15.9%，同时动态误差增加，尚未保持统一延长的精度。

@@ -1,0 +1,26 @@
+[
+  {
+    "model": "M3",
+    "hidden": [
+      32,
+      16
+    ],
+    "training_seconds": 0.0,
+    "reused_baseline": true,
+    "train_samples": 582,
+    "val_samples": 197,
+    "validation_mae": 0.23529289641828932
+  },
+  {
+    "model": "M4",
+    "hidden": [
+      16,
+      8
+    ],
+    "training_seconds": 0.1022021472454071,
+    "reused_baseline": false,
+    "train_samples": 582,
+    "val_samples": 197,
+    "validation_mae": 0.29357729707942987
+  }
+]

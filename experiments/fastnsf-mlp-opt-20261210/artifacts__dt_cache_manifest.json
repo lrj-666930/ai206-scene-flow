@@ -1,0 +1,219 @@
+[
+  {
+    "key": "25e5c600_315966106459634000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966106459634000.pt",
+    "file_bytes": 276103093,
+    "tensor_sha256": "69fa8e6732d1e91c16aca7460eb9a8baf7a0ff5f3f797d1680962f670d7d31d9",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966104459696000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966104459696000.pt",
+    "file_bytes": 280892533,
+    "tensor_sha256": "e22015c6db6912f0cb1cb0d8852b8d56a4be5b3d3c0824b064c7e662ed1bf7c9",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966104960015000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966104960015000.pt",
+    "file_bytes": 276638197,
+    "tensor_sha256": "15105281e85b5cb001c957560014007f568ca2d28976184d9ee50a75c8e45b61",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966105460328000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966105460328000.pt",
+    "file_bytes": 276102069,
+    "tensor_sha256": "4e41778dc17896f3508673977ea302848946e38278466e744de2cf89fa234c25",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966105959983000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966105959983000.pt",
+    "file_bytes": 276371445,
+    "tensor_sha256": "f15d4e5f07404088a84577935882cb30478705a0a4bb98278aa590ae60f73d8f",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966106959953000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966106959953000.pt",
+    "file_bytes": 275567541,
+    "tensor_sha256": "342e636d86cc18cce8f32d172e5895fe886f267c5a10ff4fcaa9b94b92215fea",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966107460266000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966107460266000.pt",
+    "file_bytes": 275568053,
+    "tensor_sha256": "c3ed9921c1c64eb7b0e04569ff133cadea8307aeafa190d0dc0b54f540ccbe3b",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966107959921000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966107959921000.pt",
+    "file_bytes": 275032949,
+    "tensor_sha256": "d272ae3d9657bf3f6f4afaa0549574ad1eaee8527a4f7a92ad48c140a566989c",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966108460236000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966108460236000.pt",
+    "file_bytes": 275032949,
+    "tensor_sha256": "bc3a318178070007efc062d76436d2d3c547d79282af2ba132f29984729afc87",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966109959860000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966109959860000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "ad7b6989bf8cf9ad82e9db319ca5b4e7f115004f4bc1406fe18c7da40343aa4a",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966108959891000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966108959891000.pt",
+    "file_bytes": 275300469,
+    "tensor_sha256": "f2e8029a51dcb678118ec79094d2c457d5e5287fceebd6764be4355f0e94afb6",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966109460205000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966109460205000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "9054192397159700b81fe34de86a028660137e32b50a63eea9b7d48af847b51c",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966110460174000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966110460174000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "5dec961f3fb0ba730ea72920af8a57ca9fc56eaa18d28194ae1bf5930dc64f8d",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966112460112000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966112460112000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "849b73de80f80ac257d3147e1c4ab0be1bf1f46615bb982c76241bea7101b534",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966110959829000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966110959829000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "305add185f819de50308e27db78d3f0826eb525ce80e2ffacfdf43d6b8edd0ba",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966111460143000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966111460143000.pt",
+    "file_bytes": 275032949,
+    "tensor_sha256": "ea4c7f13971f8a0fac4f40e4cc608df8e16a892a106bc487f8d0d8db07292a97",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966112959767000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966112959767000.pt",
+    "file_bytes": 275032949,
+    "tensor_sha256": "ed38f64fdc3e337f50742a6b3600cddee797acb6e4e1a880851446227b938bf8",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966111959798000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966111959798000.pt",
+    "file_bytes": 275032949,
+    "tensor_sha256": "56ea4161901336464e9ba133cfd6fa27963cbf9f10da8c01859c95046c2f25ab",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966115460019000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966115460019000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "38fe4e7f423b636b512528e4631d0c0060324b106faf3e36ae89a31afc6893b7",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966113460081000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966113460081000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "af425ee23f9d24becffa0ef446627e6568da699c956b6acefe1990afcd86d795",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966113959736000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966113959736000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "2982d9f58e64bf930b0fbfdfa8d801666d145a6e4fcf7896bc4bc511ee517d48",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966114460050000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966114460050000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "1e58ea83e34a52cbdc164d815f22d659f08eee994346c4d5f94803a49b9ce793",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966115959674000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966115959674000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "c1d4e5fec9899af9c05ca0029845e22663ae88f7eec6d497a8f0a4549c55c69b",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966114959705000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966114959705000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "8461837a7f1cfa62493a40a26bc8e7000bbb09c2c8d6e67807871ffbf2709124",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966116459988000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966116459988000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "c8913d96aece0b4ba09b7fab0af2d61e2d5c38d70b3e8ffce1b9ba9a1a3b35cb",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966118459926000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966118459926000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "479651b01b1875e3e23f9d68a6924c1b6c7cdb28e51e435d9ab60a1a41d41e97",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966116959643000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966116959643000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "caacf0e921a0d50357e2a4c449f42066f44585db8ce478c7e20f4cc8dc8ea011",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966117459957000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966117459957000.pt",
+    "file_bytes": 275032949,
+    "tensor_sha256": "a8091ea0c9c1f05d3e35b913aeeec25f9f70d5925624cf17d07267f656fd2412",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966117959612000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966117959612000.pt",
+    "file_bytes": 275032949,
+    "tensor_sha256": "ce228eda6294bf201dd68143b95ac1b1595a1d45a639ef95db753a7a7ecc217a",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966118960244000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966118960244000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "20241fc242c80df83049d6f4907cb2d157a704a1e20570b640ee3f5fa1f69376",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  },
+  {
+    "key": "25e5c600_315966119459895000",
+    "path": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache/25e5c600_315966119459895000.pt",
+    "file_bytes": 274765685,
+    "tensor_sha256": "20bbc27a1f4f71528dad41f6f65a0e38a9f66eedb8045e806e594ff80eab8433",
+    "hash_definition": "contiguous distance-field tensor numpy bytes, not torch file bytes"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "M0": {
+    "threshold": 0.05
+  },
+  "M1": {
+    "threshold": 0.05
+  },
+  "M2": {
+    "threshold": 0.05
+  },
+  "M3": {
+    "penalty": 0.2,
+    "minimum": 80,
+    "validation_guard_passed": false
+  },
+  "M4": {
+    "penalty": 0.2,
+    "minimum": 20,
+    "validation_guard_passed": true
+  }
+}

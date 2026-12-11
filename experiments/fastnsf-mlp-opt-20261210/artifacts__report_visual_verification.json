@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "pages": 16,
+  "figures": 11,
+  "rendered_all_pages": true,
+  "visually_reviewed_all_pages": true,
+  "chinese_glyphs_legible": true,
+  "no_clipping": true,
+  "figure_labels_reviewed": true,
+  "pdf_sha256": "4e6d488d22ad28ec1121e86552f2d213f3a5bc5d1b7bec1c63ccf5eccd2c13a9"
+}

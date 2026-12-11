@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-10",
+  "baseline_source_sha256": "d2a5553cc23f3849e01de47105192ac0543aada99ee8f947463ec74c09e8d9a2",
+  "primary_baseline": "M0: archived MLP, original features and probes, fixed continuation of 160 steps",
+  "variants": {
+    "A": "Original FastNSF early stopping, no controller",
+    "B": "Fixed 500 forwards, no early stopping",
+    "M0": "Exact original MLP controller with original sklearn weights and threshold",
+    "M1": "M0 plus skipping costly feature/probe extraction during already committed continuation; preserve 20-step flow history",
+    "M2": "M1 plus one batched distance-field query for all selected groups/shifts; retain original point groups and reductions",
+    "M3": "M2 engine, existing 32/16 multi-output MLP; choose 0/20/80/160 budget using predicted gain minus cost",
+    "M4": "M3 with newly trained 16/8 MLP; select validation configuration independently"
+  },
+  "data": "Same frozen 4 scenes: 2 training scenes (24 pairs), 1 validation scene (8 pairs), 1 test scene (31 pairs)",
+  "training": "Reuse previously measured long optimization trajectories; 582 train and 197 validation candidate states; no test states used for training or configuration selection",
+  "seed": [42069, 42070],
+  "formal_timing_repeats": 2,
+  "timing_order": "Deterministically shuffled per pair, seed, repeat; identical frozen DT and initialization for all variants",
+  "cap": 500,
+  "budget_candidates": [20, 80, 160],
+  "validation_penalties": [0.03, 0.1, 0.2],
+  "validation_minimum_horizons": [20, 80],
+  "validation_selection": "Minimize mean dynamic EPE + 0.03m * runtime / M2 validation runtime, among candidates within +0.01m mean dynamic EPE of M2; report explicitly if guard is unmet",
+  "equivalence": "M1/M2 must retain actions, actual iteration count, exported best iteration and pointwise flow (absolute tolerance 1e-6m) on preselected frames for both seeds before formal run; audit full test set afterward",
+  "success_epe_m": 0.2,
+  "recoverable_failure": "A dynamic EPE >0.2m, B <=0.2m and A-B >=0.1m",
+  "damage": "Dynamic EPE worse than M0 by >0.02m",
+  "sensitivity_thresholds_m": [0.1, 0.2, 0.3],
+  "timing_includes": ["DT rebuild", "network and optimizer", "point group setup", "feature extraction", "translation probes", "controller inference"],
+  "timing_excludes": ["H5 file input", "external GT scoring", "NPZ/log disk writes"],
+  "limitations": ["Only one independent test scene", "2 optimizer seeds do not establish cross-scene generalization", "Long positive gains may be missed by a short-budget policy", "Comparison is by frame-level continuation, not individual object optimization"]
+}

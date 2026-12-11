@@ -1,0 +1,32 @@
+{
+  "rows": 868,
+  "repeats": 2,
+  "pairs": 31,
+  "seeds": [
+    42069,
+    42070
+  ],
+  "modes": [
+    "A",
+    "B",
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "profile": false,
+  "includes": [
+    "DT rebuild",
+    "optimizer",
+    "groups",
+    "features",
+    "probe",
+    "policy"
+  ],
+  "excludes": [
+    "input file loading",
+    "GT scoring",
+    "prediction disk writes"
+  ]
+}
