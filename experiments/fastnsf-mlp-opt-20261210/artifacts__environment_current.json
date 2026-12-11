@@ -1,0 +1,12 @@
+{
+  "torch": "2.8.0+cu128",
+  "numpy": "2.3.2",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "h5py": "3.16.0",
+  "FastGeodis": "1.0.5",
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER, 580.105.08, 32760 MiB",
+  "recorded_utc": "2026-12-10T10:01:30.040226+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "formal_engine_commit": "f91494a460e116e9fc9a89e477a66c150cf12bae",
+  "baseline_source_sha256": "d2a5553cc23f3849e01de47105192ac0543aada99ee8f947463ec74c09e8d9a2",
+  "source_upstream": "OpenSceneFlow 72d2672a5dc74023a63849204c76c4d223734ff4",
+  "final_driver_changes": "Optional --modes entry and second-seed vehicle81 diagnostics; default formal behavior unchanged",
+  "code_sha256": {
+    "mlp_opt.py": "c5eb09e4e1b8e781edb85ba4340be62b904b951422ad10e07d18b973b11972bd",
+    "baseline_adaptive.py": "d2a5553cc23f3849e01de47105192ac0543aada99ee8f947463ec74c09e8d9a2",
+    "audit_results.py": "4c08c24ee6972c165e3de95e757d1657df30c27a525c67d5d063ab0d710d44e9",
+    "run.sh": "500c6ce5f92da4b28a24650089115f633104a317c4d1e594a3c84a391d27557f",
+    "requirements.txt": "218741e24ad22737e1bb8796d028a25e69ce0a160d6931aac6f2c0754c55204c",
+    "make_report.py": "cdfd6c6f25ae6c9910da23dc5ce2fe12c8530c28a373b627501c8d8982a717b3",
+    "formal_engine_snapshot.py": "8353cbf8083d9f0c09d799b696cbe83c8613a675c3bcb98d2c581d07f197206e",
+    "finish_metadata.py": "58e9dd3bcac4afaa0bacfa789abf04fbce919029ec97b047bd2e595047af0b32",
+    "protocol.json": "95d4a2da7a445ba8e0b1d0c85a1c41845bd834165affae305ce990addcb349dc",
+    "upstream/fastnsf.py": "17b06b0156e11ae75a2a7120777d6cd64a3c465a30aceb9a548a98dc045dccaa",
+    "upstream/nsfp_module.py": "b1db7a31a0d0576576a72d27b1dd57482c984025889f329a63e1f410a3666c4d"
+  }
+}

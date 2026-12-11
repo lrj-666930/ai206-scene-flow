@@ -1,0 +1,12 @@
+2026-12-10T17:40:50+08:00
+name, utilization.gpu [%], clocks.current.sm [MHz], temperature.gpu, power.draw [W]
+NVIDIA GeForce RTX 4080 SUPER, 0 %, 2730 MHz, 35, 65.45 W
+pid, process_name, used_gpu_memory [MiB]
+31165, /root/miniconda3/bin/python, 2704 MiB
+ 17:40:50 up 287 days,  2:23,  0 users,  load average: 23.57, 22.07, 18.40
+   PID %CPU COMMAND
+ 31165 99.4 python
+ 32844  7.0 sshd
+  1189  2.4 supervisord
+  1213  0.1 autopanel
+     1  0.0 bash

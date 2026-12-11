@@ -1,0 +1,94 @@
+[
+  {
+    "scene": "0a8a4cfa-4902-3a76-8301-08698d6290a2",
+    "split": "train",
+    "original_frames": 156,
+    "eligible_pairs": 155,
+    "selected_pairs": 12,
+    "copied_frames": 24,
+    "original_bytes": 602483072,
+    "fields": [
+      "cluster",
+      "dufo",
+      "dufocluster",
+      "ego_motion",
+      "flow",
+      "flow_category_indices",
+      "flow_instance_id",
+      "flow_is_valid",
+      "ground_mask",
+      "lidar",
+      "lidar_dt",
+      "lidar_id",
+      "nnd",
+      "pose"
+    ]
+  },
+  {
+    "scene": "25e5c600-36fe-3245-9cc0-40ef91620c22",
+    "split": "test",
+    "original_frames": 157,
+    "eligible_pairs": 31,
+    "selected_pairs": 31,
+    "copied_frames": 62,
+    "original_bytes": 511093668,
+    "fields": [
+      "ego_motion",
+      "flow",
+      "flow_category_indices",
+      "flow_instance_id",
+      "flow_is_valid",
+      "ground_mask",
+      "lidar",
+      "lidar_dt",
+      "lidar_id",
+      "pose"
+    ]
+  },
+  {
+    "scene": "3b3570b4-7b0b-3268-a571-b0889dbf40b6",
+    "split": "val",
+    "original_frames": 157,
+    "eligible_pairs": 31,
+    "selected_pairs": 8,
+    "copied_frames": 16,
+    "original_bytes": 529027255,
+    "fields": [
+      "ego_motion",
+      "flow",
+      "flow_category_indices",
+      "flow_instance_id",
+      "flow_is_valid",
+      "ground_mask",
+      "lidar",
+      "lidar_dt",
+      "lidar_id",
+      "pose"
+    ]
+  },
+  {
+    "scene": "8de6abb6-6589-3da7-8e21-6ecc80004a36",
+    "split": "train",
+    "original_frames": 156,
+    "eligible_pairs": 155,
+    "selected_pairs": 12,
+    "copied_frames": 24,
+    "original_bytes": 596688672,
+    "fields": [
+      "cluster",
+      "dufo",
+      "dufocluster",
+      "ego_motion",
+      "flow",
+      "flow_category_indices",
+      "flow_instance_id",
+      "flow_is_valid",
+      "ground_mask",
+      "lidar",
+      "lidar_dt",
+      "lidar_id",
+      "nnd",
+      "pose"
+    ]
+  }
+]

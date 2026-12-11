@@ -1,0 +1,14 @@
+{
+  "source": "/root/autodl-tmp/fastnsf_adaptive/results",
+  "train_scenes": [
+    "0a8a4cfa-4902-3a76-8301-08698d6290a2",
+    "8de6abb6-6589-3da7-8e21-6ecc80004a36"
+  ],
+  "val_scenes": [
+    "3b3570b4-7b0b-3268-a571-b0889dbf40b6"
+  ],
+  "samples_sha256": "684dd7a6376f6a229c8c4e5a69c641ceab97a932bc6cec2f5767fbba16f4fc82",
+  "labels": "exported current dynamic EPE minus exported future EPE at 20/80/160 steps; include negative gains",
+  "no_test_selection": true,
+  "random_seed": 42069
+}

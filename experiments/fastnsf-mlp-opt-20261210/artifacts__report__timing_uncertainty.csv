@@ -1,0 +1,6 @@
+﻿mode,reference,delta_seconds,lower,upper,scope
+M1,M0,-0.36963948976969524,-0.44704925056862377,-0.29156041366213387,frame bootstrap within one sequence; temporal dependence not modeled
+M2,M0,-0.364726951736356,-0.4425561127373047,-0.28786029796221196,frame bootstrap within one sequence; temporal dependence not modeled
+M3,M0,-0.885553703703467,-1.0653239296538934,-0.6989209646028616,frame bootstrap within one sequence; temporal dependence not modeled
+M4,M0,0.48952617358055805,0.19294037263570055,0.7949616088689637,frame bootstrap within one sequence; temporal dependence not modeled
+M2,M1,0.0049125380333392855,-0.007344660419790494,0.017602863300201152,frame bootstrap within one sequence; temporal dependence not modeled

@@ -1,0 +1,138 @@
+{
+  "reference_error": 0.1458509403746575,
+  "reference_seconds": 2.494388640159741,
+  "objective": "mean dynamic EPE + 0.03m * runtime / reference runtime",
+  "accuracy_tolerance_m": 0.01,
+  "test_not_used": true,
+  "candidates": [
+    {
+      "model": "M3",
+      "penalty": 0.03,
+      "minimum": 20,
+      "epe_dynamic": 0.17309258528985083,
+      "seconds": 2.7861130053643137,
+      "utility": 0.20660115280624905,
+      "accuracy_guard": false
+    },
+    {
+      "model": "M3",
+      "penalty": 0.03,
+      "minimum": 80,
+      "epe_dynamic": 0.17055258760228753,
+      "seconds": 2.5008864437695593,
+      "utility": 0.2006307366545868,
+      "accuracy_guard": false
+    },
+    {
+      "model": "M3",
+      "penalty": 0.1,
+      "minimum": 20,
+      "epe_dynamic": 0.17081570578739047,
+      "seconds": 2.6597585575655103,
+      "utility": 0.2028046089768531,
+      "accuracy_guard": false
+    },
+    {
+      "model": "M3",
+      "penalty": 0.1,
+      "minimum": 80,
+      "epe_dynamic": 0.17078458913601935,
+      "seconds": 2.3771247225813568,
+      "utility": 0.19937425657167354,
+      "accuracy_guard": false
+    },
+    {
+      "model": "M3",
+      "penalty": 0.2,
+      "minimum": 20,
+      "epe_dynamic": 0.17629157355986536,
+      "seconds": 2.462439636234194,
+      "utility": 0.20590732304559706,
+      "accuracy_guard": false
+    },
+    {
+      "model": "M3",
+      "penalty": 0.2,
+      "minimum": 80,
+      "epe_dynamic": 0.16825715987943113,
+      "seconds": 2.0790555267594755,
+      "utility": 0.19326195055182208,
+      "accuracy_guard": false
+    },
+    {
+      "model": "M4",
+      "penalty": 0.03,
+      "minimum": 20,
+      "epe_dynamic": 0.14581109513528645,
+      "seconds": 2.957985257729888,
+      "utility": 0.18138676939197074,
+      "accuracy_guard": true
+    },
+    {
+      "model": "M4",
+      "penalty": 0.03,
+      "minimum": 80,
+      "epe_dynamic": 0.14440379361622036,
+      "seconds": 2.932004041969776,
+      "utility": 0.17966699191777302,
+      "accuracy_guard": true
+    },
+    {
+      "model": "M4",
+      "penalty": 0.1,
+      "minimum": 20,
+      "epe_dynamic": 0.14589080540463328,
+      "seconds": 2.935274821706116,
+      "utility": 0.18119334135811013,
+      "accuracy_guard": true
+    },
+    {
+      "model": "M4",
+      "penalty": 0.1,
+      "minimum": 80,
+      "epe_dynamic": 0.14589080540463328,
+      "seconds": 2.9279296074528247,
+      "utility": 0.18110500050213804,
+      "accuracy_guard": true
+    },
+    {
+      "model": "M4",
+      "penalty": 0.2,
+      "minimum": 20,
+      "epe_dynamic": 0.14438937092199922,
+      "seconds": 2.705582339083776,
+      "utility": 0.1769293965081145,
+      "accuracy_guard": true
+    },
+    {
+      "model": "M4",
+      "penalty": 0.2,
+      "minimum": 80,
+      "epe_dynamic": 0.14441979699768126,
+      "seconds": 2.751957283820957,
+      "utility": 0.17751757381779282,
+      "accuracy_guard": true
+    }
+  ],
+  "chosen": {
+    "M0": {
+      "threshold": 0.05
+    },
+    "M1": {
+      "threshold": 0.05
+    },
+    "M2": {
+      "threshold": 0.05
+    },
+    "M3": {
+      "penalty": 0.2,
+      "minimum": 80,
+      "validation_guard_passed": false
+    },
+    "M4": {
+      "penalty": 0.2,
+      "minimum": 20,
+      "validation_guard_passed": true
+    }
+  }
+}
