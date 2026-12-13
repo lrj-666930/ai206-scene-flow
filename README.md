@@ -1,3 +1,10 @@
+<!-- fastnsf-graph-controls-20261213 -->
+## FastNSF 五组 CUDA Graph 对照实验
+
+[实验目录与复现](experiments/fastnsf-graph-controls-20261213/README.md) · [中文五组对照表](experiments/fastnsf-graph-controls-20261213/CUDA图五组对照.csv) · [逐帧配对结果](experiments/fastnsf-graph-controls-20261213/配对结果.csv) · [新增对照代码](experiments/fastnsf-graph-controls-20261213/code/controls.py)
+
+同一场景、同一块 RTX 4090 D，均使用 CUDA Graph。原始早停 A_CG、学习式自适应 G3、固定 500 轮 B500_CG 的平均耗时分别为 0.340、0.933、1.295 秒，动态 EPE 分别为 0.4211、0.2335、0.2037 米。
+
 <!-- fastnsf-mlp-gpu-20261213 -->
 ## FastNSF M1 GPU 加速实验（G1～G3）
 
