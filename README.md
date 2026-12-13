@@ -1,3 +1,10 @@
+<!-- fastnsf-mlp-gpu-20261213 -->
+## FastNSF M1 GPU 加速实验（G1～G3）
+
+[实验说明与复现](experiments/fastnsf-mlp-gpu-20261213/README.md) · [中文对照表](experiments/fastnsf-mlp-gpu-20261213/artifacts/GPU加速对照表.csv) · [分步加速与分组结果](experiments/fastnsf-mlp-gpu-20261213/artifacts/逐步加速与分组.csv) · [G3 代码](experiments/fastnsf-mlp-gpu-20261213/accelerated.py)
+
+本轮 RTX 4090 D 单场景实测，G3 将同批 M1 的平均耗时从 2.441 秒降至 0.929 秒，节省 61.93%。预测逐点一致，动态 EPE 均为 0.2335 米，均救回 13/19 个可恢复组合。建图时间已计入。
+
 <!-- fastnsf-mlp-opt-20261210 -->
 ## FastNSF MLP 优化实验（M0～M4）
 

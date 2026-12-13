@@ -1,0 +1,9 @@
+{
+  "pointwise_identical": {
+    "M1": 62,
+    "A": 62,
+    "B500": 62
+  },
+  "previous_batch": "fastnsf_mlp_threshold_20261213",
+  "previous_times_used": false
+}

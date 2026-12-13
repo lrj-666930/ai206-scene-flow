@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-13",
+  "objective": "Accelerate execution with identical frozen M1 (32/16, .05, 160/160).",
+  "methods": [
+    "A",
+    "B500",
+    "M1",
+    "G1",
+    "G2",
+    "G3"
+  ],
+  "training_seed": 42069,
+  "optimizer_seeds": [
+    42069,
+    42070
+  ],
+  "timing_repeats": {
+    "A": 1,
+    "B500": 1,
+    "M1": 2,
+    "G1": 2,
+    "G2": 2,
+    "G3": 2
+  },
+  "threshold_m": 0.05,
+  "continuation_steps": 160,
+  "controller_cap": 500,
+  "original_A_cap": 5000,
+  "early_stopping": {
+    "patience": 10,
+    "min_delta": 5e-05
+  },
+  "training": "Frozen archived 32/16 M1; no training",
+  "training_data": "582 training states, 197 validation states; same archived scaler and model",
+  "decisions": "M1 fixed 160 windows with 20 step history only. Every M1 full decision uses gain160 > .05 and step <500.",
+  "timing": "Primary time includes fresh DT, initialization, controller, warm-in, graph capture, replay, all Adam steps and CPU-ready output. Additional outer timer includes AST, seeding and cleanup. H5 reading, GT scoring, prediction IO excluded.",
+  "pairing": "31 pairs x 2 optimizer seeds x (A+B500+2x4 adaptive) = 620 formal runs. Random order per frame.",
+  "initialization": "Same optimizer seed and full frozen target DT for every paired method; reuse existing independent environment, do not modify base",
+  "success_dynamic_epe_m": 0.2,
+  "significant_gain_m": 0.1,
+  "recoverable": "Matched original A EPE > 0.2, B500 EPE <= 0.2, A-B500 >= 0.1; classification uses repeat-mean references per pair and optimizer seed",
+  "rescued": "Candidate EPE <= 0.2 and A-candidate >= 0.1",
+  "degradation_m": 0.02,
+  "model_selection": "No tuning. Baselines and all execution stages reported.",
+  "limitations": "Single known test scene. Repeats are timing measurements. No assumption of speed on other hardware.",
+  "delivery": "CSV and plain comparison table only; no plots, HTML or PDF until user decides",
+  "smoke": "M1 against every accelerated variant on both seeds on validation: require bitwise same flow, steps, best step, loss, controller decisions before starting formal runs.",
+  "primary_comparisons": "Per-frame paired wall time vs fresh M1; average over both seeds and repeats; audit predictions vs M1, bootstrap frames. Deduplicate repeats in user-facing rescue table.",
+  "stages": {
+    "G1": "Eliminate per-step wall timer fences, including history-only timers; no budget cap by seconds.",
+    "G2": "G1 plus GPU running best and deferred loss readback, skip irrelevant EarlyStopping during committed extensions.",
+    "G3": "G2 plus per-run forward/DT/backward CUDA graph after three real eager steps; same eager Adam. Last backward has no update. Capture included."
+  }
+}
