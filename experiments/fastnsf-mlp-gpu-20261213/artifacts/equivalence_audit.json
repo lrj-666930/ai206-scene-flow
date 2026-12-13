@@ -1,0 +1,50 @@
+[
+  {
+    "seed": 42069,
+    "method": "G1",
+    "same_flow": true,
+    "max_diff": 0.0,
+    "same_metrics": true,
+    "same_decisions": true
+  },
+  {
+    "seed": 42069,
+    "method": "G2",
+    "same_flow": true,
+    "max_diff": 0.0,
+    "same_metrics": true,
+    "same_decisions": true
+  },
+  {
+    "seed": 42069,
+    "method": "G3",
+    "same_flow": true,
+    "max_diff": 0.0,
+    "same_metrics": true,
+    "same_decisions": true
+  },
+  {
+    "seed": 42070,
+    "method": "G1",
+    "same_flow": true,
+    "max_diff": 0.0,
+    "same_metrics": true,
+    "same_decisions": true
+  },
+  {
+    "seed": 42070,
+    "method": "G2",
+    "same_flow": true,
+    "max_diff": 0.0,
+    "same_metrics": true,
+    "same_decisions": true
+  },
+  {
+    "seed": 42070,
+    "method": "G3",
+    "same_flow": true,
+    "max_diff": 0.0,
+    "same_metrics": true,
+    "same_decisions": true
+  }
+]

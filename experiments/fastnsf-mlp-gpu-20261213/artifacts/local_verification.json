@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "sha256": "c4ecdd2b004273c3b34c8110ba642d4024690de6492f035f60fd13bee17b48f4",
+  "frame_seed_pairs": 62,
+  "recoverable": 19,
+  "rescued": 13,
+  "comparisons_vs_M1_excl_self": 434,
+  "optimized_vs_M1": 372,
+  "execution_audit": {
+    "comparisons": 496,
+    "reference": "M1 repeat 0",
+    "max_abs_difference": 0.0,
+    "same_metrics": 496,
+    "same_flow": 496,
+    "same_decisions": 496
+  },
+  "prediction_audit": {
+    "status": "passed",
+    "predictions": 620,
+    "full_source_indices": true,
+    "all_finite": true,
+    "all_GT_metrics_recomputed": true,
+    "max_cpu_gpu_EPE_difference_m": 2.7939677238464355e-07,
+    "timing_repeats_adaptive": 2,
+    "timing_repeats_reference": 1,
+    "identical_repeated_flows": true
+  }
+}
