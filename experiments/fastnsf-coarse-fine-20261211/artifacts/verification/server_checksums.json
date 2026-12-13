@@ -1,0 +1,10 @@
+{
+  "server_complete.zip": {
+    "bytes": 1179145524,
+    "sha256": "9ff2887fa6325643cbc69c3cc87e402b59cbfe68420d0f8e8d3de9fcd30e9a50"
+  },
+  "analysis_inputs.zip": {
+    "bytes": 8978564,
+    "sha256": "ea0307ee798e963df5e06c6a0c080c3e0896a89ce149a8150a97ae4b0b0ca46e"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  ".gitattributes": "d611451f9085bb84bb576b374e033b014602bd938ef006624cc3c06f4bb44cb8",
+  "audit_predictions.py": "d8e07bd693c14843dfec9fa7915e80f434bad0f25c7784402fc5caa4f70ac16c",
+  "baseline_adaptive.py": "d2a5553cc23f3849e01de47105192ac0543aada99ee8f947463ec74c09e8d9a2",
+  "core.py": "30681feb3d23213aff554293f6665fd0a5b727fb7b6d62c9301b287571dad45f",
+  "engine.py": "e7225c441f5f03de6bd473e27d7d6e66f72047cfde55d04bc663786b212e2ed5",
+  "experiment.py": "241cbaa0ddab00c59e498a9455a56b4f02edbf25dc7e4226bc2920441dd6e7ab",
+  "make_report.py": "e82de17b61f149e8dddda826c7f5df932de083e243c8453e8b603da91781dd45",
+  "models/M0.pkl": "2b4397f50c00215633c9e1f7d27f2336fea237f036afe9190f3236a7c219d39a",
+  "posthoc_cases.py": "9a7d26e03be5fdde536542d7910bcfcc78f5028b02eea8a38a242762a5eddfb4",
+  "protocol.json": "a139be04320570e2bac7572b4d724b7ca2edf1e8a89fdbd87bc0d2354834758e",
+  "README.md": "530339d6736e21e298c21ebb2a8710fdc6b2a2d90e652035e7f5c776538de73a",
+  "reference_mlp_opt.py": "c5eb09e4e1b8e781edb85ba4340be62b904b951422ad10e07d18b973b11972bd",
+  "replay_cases.py": "2cab314be0d631df9c42c6fbea2681519eb399646f6ade0ac18017761b3dac3c",
+  "requirements.txt": "218741e24ad22737e1bb8796d028a25e69ce0a160d6931aac6f2c0754c55204c",
+  "run.sh": "0495613955b61447567a2d81b6a47912ac552e5ad6083e7cad9b6f857ac813c5",
+  "split_original.json": "32fba0727884a941d63b4499b10dea5abdbe7e2509d0137d29d11d286f4553cd",
+  "test_core.py": "119390b7364894e1ec34daa06fcd42a13297bfda5ab78aa7b313542dfc0f1561",
+  "test_engine_cpu.py": "d6f5a68571eff0827c9ffd5258c191df5ce4bab46498dc65086bd8bb68bbaad6",
+  "upstream/fastnsf.py": "17b06b0156e11ae75a2a7120777d6cd64a3c465a30aceb9a548a98dc045dccaa",
+  "upstream/nsfp_module.py": "b1db7a31a0d0576576a72d27b1dd57482c984025889f329a63e1f410a3666c4d"
+}

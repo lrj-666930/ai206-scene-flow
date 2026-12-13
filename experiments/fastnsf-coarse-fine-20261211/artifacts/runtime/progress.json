@@ -1,0 +1,12 @@
+{
+  "state": "measurements_complete",
+  "started_at": 1796960771.5756412,
+  "finished_at": 1796962872.2420166,
+  "pid": 2425,
+  "counts": {
+    "validate": 336,
+    "references": 186,
+    "evaluate": 1488,
+    "diagnose": 32
+  }
+}

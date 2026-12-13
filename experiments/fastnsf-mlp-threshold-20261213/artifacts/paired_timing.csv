@@ -1,0 +1,11 @@
+﻿model,reference,paired_mean_seconds_delta,lower_95,upper_95,scope
+A,M1_160_t05,-1.6489404731997168,-2.050350779320551,-1.2660669714270627,"descriptive frame bootstrap within one known test scene, not cross-scene uncertainty"
+B500,M1_160_t05,1.4393742279630275,1.0230584364623347,1.8335675716697757,"descriptive frame bootstrap within one known test scene, not cross-scene uncertainty"
+M1_160_t05,M1_160_t05,0.0,0.0,0.0,"descriptive frame bootstrap within one known test scene, not cross-scene uncertainty"
+M1_160_t08,M1_160_t05,-0.042151564750970615,-0.13386454991714639,0.016686392957983052,"descriptive frame bootstrap within one known test scene, not cross-scene uncertainty"
+M1_160_t10,M1_160_t05,-0.10645040296461253,-0.21298661441856717,-0.0188727736349627,"descriptive frame bootstrap within one known test scene, not cross-scene uncertainty"
+M1_160_t15,M1_160_t05,-0.4004040013964949,-0.5855791875861132,-0.22777543573052586,"descriptive frame bootstrap within one known test scene, not cross-scene uncertainty"
+M1_160_80_t05,M1_160_80_t05,0.0,0.0,0.0,"descriptive frame bootstrap within one known test scene, not cross-scene uncertainty"
+M1_160_80_t08,M1_160_80_t05,-0.06265158802195783,-0.15362790992742614,-0.006239437206175121,"descriptive frame bootstrap within one known test scene, not cross-scene uncertainty"
+M1_160_80_t10,M1_160_80_t05,-0.12409473164007068,-0.22627038460228624,-0.04205730810912616,"descriptive frame bootstrap within one known test scene, not cross-scene uncertainty"
+M1_160_80_t15,M1_160_80_t05,-0.37296054944125634,-0.5440553485043159,-0.21863117899502546,"descriptive frame bootstrap within one known test scene, not cross-scene uncertainty"

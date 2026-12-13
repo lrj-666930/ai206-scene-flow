@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "predictions": 620,
+  "full_source_indices": true,
+  "all_finite": true,
+  "all_GT_metrics_recomputed": true,
+  "max_cpu_gpu_EPE_difference_m": 2.7939677238464355e-07,
+  "timing_repeat_predictions_identical": true
+}

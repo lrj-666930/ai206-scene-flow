@@ -1,0 +1,4 @@
+*.zip binary
+*.npz binary
+*.py text eol=lf
+*.cmd text eol=crlf

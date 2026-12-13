@@ -1,0 +1,35 @@
+{
+  "samples_sha256": "684dd7a6376f6a229c8c4e5a69c641ceab97a932bc6cec2f5767fbba16f4fc82",
+  "train_scenes": [
+    "0a8a4cfa-4902-3a76-8301-08698d6290a2",
+    "8de6abb6-6589-3da7-8e21-6ecc80004a36"
+  ],
+  "validation_scenes": [
+    "3b3570b4-7b0b-3268-a571-b0889dbf40b6"
+  ],
+  "test_used": false,
+  "feature_names": [
+    "iteration",
+    "loss",
+    "loss_drop_10",
+    "loss_std_10",
+    "dist_mean",
+    "dist_q90",
+    "flow_mean",
+    "flow_q90",
+    "flow_change",
+    "group_dist_max",
+    "group_dist_q90",
+    "group_flow_min",
+    "group_flow_q50",
+    "log_points",
+    "log_groups",
+    "probe_gain",
+    "probe_ratio",
+    "probe_scale",
+    "probe_direction"
+  ],
+  "negative_label_samples": 277,
+  "decision_threshold": 0.05,
+  "continuation_steps": 160
+}

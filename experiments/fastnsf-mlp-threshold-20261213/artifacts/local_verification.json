@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "runs": 620,
+  "groups": 10,
+  "schedule_gate_checks": 496,
+  "first_state_comparisons": 62,
+  "normal": 17,
+  "recoverable": 19,
+  "prediction_audit": {
+    "status": "passed",
+    "predictions": 620,
+    "full_source_indices": true,
+    "all_finite": true,
+    "all_GT_metrics_recomputed": true,
+    "max_cpu_gpu_EPE_difference_m": 2.7939677238464355e-07,
+    "timing_repeats": 1
+  },
+  "archive_sha256": "9c070a7436035ab0ac4e2d93f21b379769001c54dc0d94f387788d2b45db289e"
+}

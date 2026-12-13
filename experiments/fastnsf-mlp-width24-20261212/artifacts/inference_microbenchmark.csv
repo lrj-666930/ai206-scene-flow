@@ -1,0 +1,4 @@
+﻿model,mean_inference_us,calls
+M1_archived,178.80048719234765,2500
+MLP32_retrained,180.11909201741219,2500
+MLP24_retrained,178.57524757273495,2500

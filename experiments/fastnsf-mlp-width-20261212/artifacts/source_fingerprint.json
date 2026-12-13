@@ -1,0 +1,14 @@
+{
+  ".gitattributes": "2000ada1f099db5c0e70c8b408f6493b78936bb7e2d473047e031e3a25d95ad3",
+  "archived_mlp.py": "8353cbf8083d9f0c09d799b696cbe83c8613a675c3bcb98d2c581d07f197206e",
+  "baseline_adaptive.py": "d2a5553cc23f3849e01de47105192ac0543aada99ee8f947463ec74c09e8d9a2",
+  "core.py": "30681feb3d23213aff554293f6665fd0a5b727fb7b6d62c9301b287571dad45f",
+  "engine.py": "e7225c441f5f03de6bd473e27d7d6e66f72047cfde55d04bc663786b212e2ed5",
+  "protocol.json": "3f61ba5829c76ab6b05f77373eea03b472f9544ca0791588c3a3191bca839cc9",
+  "README.md": "70cc6c1beff04636c56cf837a36efcbda97f2fa046d911de10dbed0d922b1dcb",
+  "run_width.py": "42536f7673602b1d37c790324a3ae6b9c72ebbf870427e97d8c440bf07c6fa42",
+  "split_original.json": "32fba0727884a941d63b4499b10dea5abdbe7e2509d0137d29d11d286f4553cd",
+  "code_version.json": "4f1ae7214a925ad963d5e41cf58bc30928d4341532f3bda7f2bc77321f77d5a8",
+  "upstream/fastnsf.py": "17b06b0156e11ae75a2a7120777d6cd64a3c465a30aceb9a548a98dc045dccaa",
+  "upstream/nsfp_module.py": "b1db7a31a0d0576576a72d27b1dd57482c984025889f329a63e1f410a3666c4d"
+}

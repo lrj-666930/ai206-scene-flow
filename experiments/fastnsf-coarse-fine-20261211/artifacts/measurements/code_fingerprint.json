@@ -1,0 +1,14 @@
+{
+  "baseline_adaptive.py": "d2a5553cc23f3849e01de47105192ac0543aada99ee8f947463ec74c09e8d9a2",
+  "core.py": "30681feb3d23213aff554293f6665fd0a5b727fb7b6d62c9301b287571dad45f",
+  "engine.py": "e7225c441f5f03de6bd473e27d7d6e66f72047cfde55d04bc663786b212e2ed5",
+  "experiment.py": "241cbaa0ddab00c59e498a9455a56b4f02edbf25dc7e4226bc2920441dd6e7ab",
+  "make_report.py": "f85d353924061584ea02282d8dffa54f1c48d3c4630e0c0385d0057d5a461b9e",
+  "reference_mlp_opt.py": "c5eb09e4e1b8e781edb85ba4340be62b904b951422ad10e07d18b973b11972bd",
+  "test_core.py": "119390b7364894e1ec34daa06fcd42a13297bfda5ab78aa7b313542dfc0f1561",
+  "test_engine_cpu.py": "d6f5a68571eff0827c9ffd5258c191df5ce4bab46498dc65086bd8bb68bbaad6",
+  "upstream/fastnsf.py": "17b06b0156e11ae75a2a7120777d6cd64a3c465a30aceb9a548a98dc045dccaa",
+  "upstream/nsfp_module.py": "b1db7a31a0d0576576a72d27b1dd57482c984025889f329a63e1f410a3666c4d",
+  "protocol.json": "a139be04320570e2bac7572b4d724b7ca2edf1e8a89fdbd87bc0d2354834758e",
+  "models/M0.pkl": "2b4397f50c00215633c9e1f7d27f2336fea237f036afe9190f3236a7c219d39a"
+}

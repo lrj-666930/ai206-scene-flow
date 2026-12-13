@@ -1,0 +1,66 @@
+[
+  {
+    "model": "M1_160",
+    "hidden": [
+      32,
+      16
+    ],
+    "parameters": 1219,
+    "training_seconds": 0.0,
+    "reused_baseline": true,
+    "validation_MAE": 0.23529289641828932,
+    "model_sha256": "92364f21d68e47b24f6982cd81f74c4d734cc84bc95ca1484be0ffff0ab4142c",
+    "schedule": {
+      "first_steps": 160,
+      "later_steps": 160
+    }
+  },
+  {
+    "model": "M1_120",
+    "hidden": [
+      32,
+      16
+    ],
+    "parameters": 1219,
+    "training_seconds": 0.0,
+    "reused_baseline": true,
+    "validation_MAE": 0.23529289641828932,
+    "model_sha256": "92364f21d68e47b24f6982cd81f74c4d734cc84bc95ca1484be0ffff0ab4142c",
+    "schedule": {
+      "first_steps": 120,
+      "later_steps": 120
+    }
+  },
+  {
+    "model": "M1_80",
+    "hidden": [
+      32,
+      16
+    ],
+    "parameters": 1219,
+    "training_seconds": 0.0,
+    "reused_baseline": true,
+    "validation_MAE": 0.23529289641828932,
+    "model_sha256": "92364f21d68e47b24f6982cd81f74c4d734cc84bc95ca1484be0ffff0ab4142c",
+    "schedule": {
+      "first_steps": 80,
+      "later_steps": 80
+    }
+  },
+  {
+    "model": "M1_160_80",
+    "hidden": [
+      32,
+      16
+    ],
+    "parameters": 1219,
+    "training_seconds": 0.0,
+    "reused_baseline": true,
+    "validation_MAE": 0.23529289641828932,
+    "model_sha256": "92364f21d68e47b24f6982cd81f74c4d734cc84bc95ca1484be0ffff0ab4142c",
+    "schedule": {
+      "first_steps": 160,
+      "later_steps": 80
+    }
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "names": [
+    "iteration",
+    "loss",
+    "loss_drop_10",
+    "loss_std_10",
+    "dist_mean",
+    "dist_q90",
+    "flow_mean",
+    "flow_q90",
+    "flow_change",
+    "group_dist_max",
+    "group_dist_q90",
+    "group_flow_min",
+    "group_flow_q50",
+    "log_points",
+    "log_groups",
+    "probe_gain",
+    "probe_ratio",
+    "probe_scale",
+    "probe_direction"
+  ],
+  "horizons": [
+    20,
+    80,
+    160
+  ],
+  "continuation_window": 160,
+  "check_interval": 20,
+  "cap": 500,
+  "dynamic_threshold_m": 0.05,
+  "seed": 42069,
+  "label": "current exported dynamic EPE minus future min-DT checkpoint dynamic EPE",
+  "selection_penalty_m_per_160_steps": 0.03,
+  "scope": "scene-independent inputs; no GT or instances"
+}

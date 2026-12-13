@@ -1,0 +1,18 @@
+[
+  {
+    "seed": 42069,
+    "passed": true,
+    "pointwise_equal": true,
+    "max_abs_flow_difference": 0.0,
+    "new_steps": 500,
+    "old_steps": 500
+  },
+  {
+    "seed": 42070,
+    "passed": true,
+    "pointwise_equal": true,
+    "max_abs_flow_difference": 0.0,
+    "new_steps": 493,
+    "old_steps": 493
+  }
+]

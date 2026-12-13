@@ -1,0 +1,43 @@
+{
+  "config": {
+    "points": 8192,
+    "fraction": 0.25
+  },
+  "validation_candidates": [
+    {
+      "config": {
+        "points": 4096,
+        "fraction": 0.25
+      },
+      "epe_dynamic": 0.47895473055541515,
+      "seconds": 0.7409152353745109
+    },
+    {
+      "config": {
+        "points": 4096,
+        "fraction": 0.5
+      },
+      "epe_dynamic": 0.4862115350551903,
+      "seconds": 0.7414595105728949
+    },
+    {
+      "config": {
+        "points": 8192,
+        "fraction": 0.25
+      },
+      "epe_dynamic": 0.4774901502144833,
+      "seconds": 0.7413498366222484
+    },
+    {
+      "config": {
+        "points": 8192,
+        "fraction": 0.5
+      },
+      "epe_dynamic": 0.48341132591788966,
+      "seconds": 0.7413540125635336
+    }
+  ],
+  "selection": "validation dynamic EPE mean across all budgets, then actual mean time",
+  "test_used": false,
+  "protocol_sha256": "a139be04320570e2bac7572b4d724b7ca2edf1e8a89fdbd87bc0d2354834758e"
+}

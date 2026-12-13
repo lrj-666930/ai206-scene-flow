@@ -1,0 +1,6 @@
+{
+  "source": "/root/autodl-tmp/fastnsf_adaptive/results/dt_cache",
+  "files": 63,
+  "method": "hardlink read-only reuse",
+  "shared_bytes": 16529996939
+}

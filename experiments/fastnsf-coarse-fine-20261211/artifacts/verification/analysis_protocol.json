@@ -1,0 +1,11 @@
+{
+  "declared_before_formal_test": true,
+  "normal_extra_time": "original A success and candidate total time exceeds A reference by more than max(0.02 seconds, 5 percent of A time)",
+  "normal_extra_iterations": "reported separately; coarse and full iterations have different costs",
+  "degradation": "candidate dynamic EPE greater than uncapped A reference by more than 0.02 m; does not by itself prove extra iterations caused the harm",
+  "diagnostic_case_selection": "known 81/52 plus one original success, one A-to-B500 recoverable failure and one failure not repaired by B500, selected only for posthoc explanation; never used for policy tuning",
+  "case_labels": "not repaired by B500 is a bounded reference outcome, not proof that no future algorithm or budget can repair it",
+  "repeated_measurements": "report unique pair-seed recoverable count and repeated evaluation denominator separately",
+  "CF_scope": "budget-filling coarse-to-full optimization without the M1 continuation classifier; FULL isolates source subsampling at the same ceiling",
+  "runtime_scope": "equal budget ceilings and actual synchronized runtimes are both reported; early-stop A is not artificially padded with useful or idle work"
+}

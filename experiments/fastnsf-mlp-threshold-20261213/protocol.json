@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-13",
+  "objective": "Fixed M1 gain threshold sweep for two continuation schedules",
+  "methods": [
+    "A",
+    "B500",
+    "M1_160_t05",
+    "M1_160_t08",
+    "M1_160_t10",
+    "M1_160_t15",
+    "M1_160_80_t05",
+    "M1_160_80_t08",
+    "M1_160_80_t10",
+    "M1_160_80_t15"
+  ],
+  "training_seed": 42069,
+  "optimizer_seeds": [
+    42069,
+    42070
+  ],
+  "timing_repeats": 1,
+  "threshold_m": [
+    0.05,
+    0.08,
+    0.1,
+    0.15
+  ],
+  "continuation_steps": "schedule-specific first/later windows; at 20-step boundaries",
+  "controller_cap": 500,
+  "original_A_cap": 5000,
+  "early_stopping": {
+    "patience": 10,
+    "min_delta": 5e-05
+  },
+  "training": "Frozen archived 32/16 M1; no training",
+  "training_data": "582 training states, 197 validation states; same archived scaler and model",
+  "decisions": "At first and every later check continue iff predicted 160-step gain > threshold_m and step < 500; 160/80 changes the recheck interval only.",
+  "timing": "Same CUDA hardware; fresh DT construction, network/Adam initialization, grouping/features/probes/controller, optimization and final CPU-ready full flow included; H5 IO, GT scoring and disk writes excluded",
+  "pairing": "31 pairs x 2 seeds x 10 methods = 620 actual runs. One measurement per pair, seed and method.",
+  "initialization": "Same optimizer seed and full frozen target DT for every paired method; reuse existing independent environment, do not modify base",
+  "success_dynamic_epe_m": 0.2,
+  "significant_gain_m": 0.1,
+  "recoverable": "Matched original A EPE > 0.2, B500 EPE <= 0.2, A-B500 >= 0.1; classification uses repeat-mean references per pair and optimizer seed",
+  "rescued": "Candidate EPE <= 0.2 and A-candidate >= 0.1",
+  "degradation_m": 0.02,
+  "model_selection": "All four predeclared thresholds reported for each schedule. Exploratory on one previously studied scene.",
+  "limitations": "No cross-scene inference, no independent timing repeat. Seeds are paired within each frame.",
+  "delivery": "CSV and plain comparison table only; no plots, HTML or PDF until user decides",
+  "schedules": {
+    "M1_160_t05": {
+      "first_steps": 160,
+      "later_steps": 160,
+      "threshold_m": 0.05
+    },
+    "M1_160_t08": {
+      "first_steps": 160,
+      "later_steps": 160,
+      "threshold_m": 0.08
+    },
+    "M1_160_t10": {
+      "first_steps": 160,
+      "later_steps": 160,
+      "threshold_m": 0.1
+    },
+    "M1_160_t15": {
+      "first_steps": 160,
+      "later_steps": 160,
+      "threshold_m": 0.15
+    },
+    "M1_160_80_t05": {
+      "first_steps": 160,
+      "later_steps": 80,
+      "threshold_m": 0.05
+    },
+    "M1_160_80_t08": {
+      "first_steps": 160,
+      "later_steps": 80,
+      "threshold_m": 0.08
+    },
+    "M1_160_80_t10": {
+      "first_steps": 160,
+      "later_steps": 80,
+      "threshold_m": 0.1
+    },
+    "M1_160_80_t15": {
+      "first_steps": 160,
+      "later_steps": 80,
+      "threshold_m": 0.15
+    }
+  },
+  "smoke": "160/160 at 0.05 vs archived M1 on validation, both seeds. All others one seed.",
+  "primary_comparisons": "Each threshold versus its own 0.05 baseline. Paired bootstrap by frame."
+}

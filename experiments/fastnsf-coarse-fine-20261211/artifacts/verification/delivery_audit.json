@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "predictions": 2068,
+  "stages": {
+    "audit_reference": 18,
+    "diagnose": 36,
+    "evaluate": 1488,
+    "references": 186,
+    "smoke": 4,
+    "validate": 336
+  },
+  "frame_pairs": 39,
+  "source_indices_full_cloud": true,
+  "all_flows_finite": true,
+  "exported_best_steps_match": true,
+  "all_GT_metrics_recomputed": true,
+  "max_EPE_cpu_gpu_difference_m": 3.3527612686157227e-07,
+  "tolerance_m": 1e-05,
+  "server_snapshot_sha256": "9ff2887fa6325643cbc69c3cc87e402b59cbfe68420d0f8e8d3de9fcd30e9a50"
+}

@@ -1,0 +1,13 @@
+{
+  "measurement_commit": "8dca5ec00882a735ba7db5cf13c97567a29de7ae",
+  "measured_source": "measurement_source.zip",
+  "report_pages": 19,
+  "report_figures": 16,
+  "all_predictions": 2068,
+  "formal_runs": 1488,
+  "complete_predictions_location": "Full delivery archive, measurements/*/prediction.npz",
+  "full_archive_committed_to_git": false,
+  "protocol_status_note": "protocol.json preserves the original preregistered_not_measured snapshot. Actual completion is recorded by audits, CSV and runtime/progress.json.",
+  "replay_note": "20 reconstructed formal endpoints match exactly; replay elapsed time is never used as formal time.",
+  "publication": "Independent local branch; new coarse-fine results not pushed or merged."
+}
