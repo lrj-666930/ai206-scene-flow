@@ -1,0 +1,29 @@
+{
+  "selection": "Posthoc display only; no test tuning",
+  "cases": [
+    {
+      "key": "25e5c600_315966104459696000",
+      "category": "original_success"
+    },
+    {
+      "key": "25e5c600_315966104960015000",
+      "category": "original_success"
+    },
+    {
+      "key": "25e5c600_315966105959983000",
+      "category": "not_repaired_by_B500"
+    },
+    {
+      "key": "25e5c600_315966107460266000",
+      "category": "recoverable_by_B500"
+    },
+    {
+      "key": "25e5c600_315966113460081000",
+      "category": "recoverable_by_B500"
+    }
+  ],
+  "missing_categories": [],
+  "additional_keys": [
+    "25e5c600_315966105959983000"
+  ]
+}

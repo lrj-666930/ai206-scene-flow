@@ -1,3 +1,19 @@
+## FastNSF 一键复现
+
+**[中文教程与一键入口](reproduction/README.md) · [下载复现包](https://github.com/lrj-666930/ai206-scene-flow/releases/tag/fastnsf-reproduce-20261213) · [查看 CPU 复算结果](reproduction/checked_metrics.csv)**
+
+下载 FastNSF_reproduce.zip 放到源码的 reproduction 目录。安装 Python 3.12，进入该目录双击 verify.cmd 或执行 python one_click.py。首次需联网获取示例点云。普通电脑可复核六批 3,844 条运行记录，另可选复算粗算精修的 2,068 份预测。GPU 测速请按教程单独运行。
+
+|历史实验|代码与说明|直接查看|
+|---|---|---|
+|少点粗算到全点精修|[实验目录](experiments/fastnsf-coarse-fine-20261211/README.md)|[结果](experiments/fastnsf-coarse-fine-20261211/artifacts/report/少点到全点实验报告.pdf)|
+|MLP 64/32|[实验目录](experiments/fastnsf-mlp-width-20261212/README.md)|[结果](experiments/fastnsf-mlp-width-20261212/artifacts/64_32对照表.csv)|
+|MLP 24/12|[实验目录](experiments/fastnsf-mlp-width24-20261212/README.md)|[结果](experiments/fastnsf-mlp-width24-20261212/artifacts/24_12对照表.csv)|
+|首次 160 后续 80 等追加窗口|[实验目录](experiments/fastnsf-mlp-budget-20261212/README.md)|[结果](experiments/fastnsf-mlp-budget-20261212/artifacts/追加轮数对照表.csv)|
+|提高追加门槛|[实验目录](experiments/fastnsf-mlp-threshold-20261213/README.md)|[结果](experiments/fastnsf-mlp-threshold-20261213/artifacts/追加门槛对照表.csv)|
+
+---
+
 <!-- fastnsf-graph-controls-20261213 -->
 ## FastNSF 五组 CUDA Graph 对照实验
 

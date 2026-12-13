@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "formal_runs": 744,
+  "groups": 6,
+  "controller_schedule_checks": 496,
+  "identical_initial_trigger_checks": 124,
+  "original_M1_pointwise_equivalence": true,
+  "all_prediction_CPU_audit": true,
+  "exact_same_frozen_model": true,
+  "archive_sha256": "0e993f167caca7d3aba77f7c5dce2b8f2fcd7f8d2a9239365cf7cbda2cc7ff59",
+  "no_figures_or_report_generated": true,
+  "baseline_crossbatch_pointwise_checks": 124,
+  "baseline_crossbatch_identical": true,
+  "CPU_schedule_tests": 5
+}

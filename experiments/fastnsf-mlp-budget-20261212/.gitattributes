@@ -1,0 +1,3 @@
+*.sh text eol=lf
+# Preserve the pinned upstream source byte-for-byte, including its whitespace.
+upstream/*.py -text -whitespace

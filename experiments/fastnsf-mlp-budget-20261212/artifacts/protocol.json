@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-12",
+  "objective": "Fixed 32/16 M1 commitment interval comparison; no retraining or threshold tuning",
+  "methods": [
+    "A",
+    "B500",
+    "M1_160",
+    "M1_120",
+    "M1_80",
+    "M1_160_80"
+  ],
+  "training_seed": 42069,
+  "optimizer_seeds": [
+    42069,
+    42070
+  ],
+  "timing_repeats": 2,
+  "threshold_m": 0.05,
+  "continuation_steps": "schedule-specific first/later windows; at 20-step boundaries",
+  "controller_cap": 500,
+  "original_A_cap": 5000,
+  "early_stopping": {
+    "patience": 10,
+    "min_delta": 5e-05
+  },
+  "training": "No retraining. Exact archived M1 weights and scaler shared by all four schedules.",
+  "training_data": "Archived 582 train states from 2 scenes; 197 validation states from 1 separate scene; identical sample order/scaler fit/train settings for both retrained models; no test tuning",
+  "decisions": "Frozen long-horizon (160-step) gain prediction > 0.05 triggers continuation. Only commitment interval changes. Shorter intervals do NOT mean the output predicts an 80/120-step gain.",
+  "timing": "Same CUDA hardware; fresh DT construction, network/Adam initialization, grouping/features/probes/controller, optimization and final CPU-ready full flow included; H5 IO, GT scoring and disk writes excluded",
+  "pairing": "31 exact test pairs x 2 optimizer seeds x 2 timing repeats x 6 methods = 744 formal GPU runs",
+  "initialization": "Same optimizer seed and full frozen target DT for every paired method; reuse existing independent environment, do not modify base",
+  "success_dynamic_epe_m": 0.2,
+  "significant_gain_m": 0.1,
+  "recoverable": "Matched original A EPE > 0.2, B500 EPE <= 0.2, A-B500 >= 0.1; classification uses repeat-mean references per pair and optimizer seed",
+  "rescued": "Candidate EPE <= 0.2 and A-candidate >= 0.1",
+  "degradation_m": 0.02,
+  "model_selection": "No schedule or threshold tuning on test results; all four predeclared schedules reported.",
+  "limitations": "One known test scene; optimizer seeds/repeats are not new scenes. One training seed. No generalization or monotonic speed-width claim.",
+  "delivery": "CSV and plain comparison table only; no plots, HTML or PDF until user decides",
+  "schedules": {
+    "M1_160": [
+      160,
+      160
+    ],
+    "M1_120": [
+      120,
+      120
+    ],
+    "M1_80": [
+      80,
+      80
+    ],
+    "M1_160_80": [
+      160,
+      80
+    ]
+  },
+  "smoke": "160/160 must match the archived M1 pointwise on 2 seeds before formal testing",
+  "primary_comparisons": "Each schedule vs M1_160: dynamic EPE, actual end-to-end time, rescue, full-check overhead and counts, P95, extra normal iterations"
+}

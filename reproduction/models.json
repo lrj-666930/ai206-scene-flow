@@ -1,0 +1,92 @@
+[
+  {
+    "model": "E_tree",
+    "training_seconds": 0.2981022410094738,
+    "train_samples": 582,
+    "validation_samples": 197,
+    "validation_mae": 0.10675087616189607,
+    "threshold": 0.02,
+    "threshold_candidates": [
+      {
+        "threshold": 0.02,
+        "utility": 0.08690713071581069,
+        "trigger_rate": 0.6802030456852792
+      },
+      {
+        "threshold": 0.05,
+        "utility": 0.08108006613508698,
+        "trigger_rate": 0.5634517766497462
+      },
+      {
+        "threshold": 0.1,
+        "utility": 0.07433813939088492,
+        "trigger_rate": 0.47715736040609136
+      },
+      {
+        "threshold": 0.2,
+        "utility": 0.03649228226336731,
+        "trigger_rate": 0.24873096446700507
+      }
+    ]
+  },
+  {
+    "model": "E_mlp",
+    "training_seconds": 0.11103175580501556,
+    "train_samples": 582,
+    "validation_samples": 197,
+    "validation_mae": 0.23529289641828932,
+    "threshold": 0.05,
+    "threshold_candidates": [
+      {
+        "threshold": 0.02,
+        "utility": 0.0900265007159734,
+        "trigger_rate": 0.8730964467005076
+      },
+      {
+        "threshold": 0.05,
+        "utility": 0.09062612047579688,
+        "trigger_rate": 0.8274111675126904
+      },
+      {
+        "threshold": 0.1,
+        "utility": 0.08790759474946762,
+        "trigger_rate": 0.7715736040609137
+      },
+      {
+        "threshold": 0.2,
+        "utility": 0.0770745881726294,
+        "trigger_rate": 0.5989847715736041
+      }
+    ]
+  },
+  {
+    "model": "E_noprobe",
+    "training_seconds": 0.29492269083857536,
+    "train_samples": 582,
+    "validation_samples": 197,
+    "validation_mae": 0.1132385607977088,
+    "threshold": 0.02,
+    "threshold_candidates": [
+      {
+        "threshold": 0.02,
+        "utility": 0.08204763766548354,
+        "trigger_rate": 0.6345177664974619
+      },
+      {
+        "threshold": 0.05,
+        "utility": 0.08031261085480602,
+        "trigger_rate": 0.5634517766497462
+      },
+      {
+        "threshold": 0.1,
+        "utility": 0.07173647898102774,
+        "trigger_rate": 0.47715736040609136
+      },
+      {
+        "threshold": 0.2,
+        "utility": 0.04565951578281252,
+        "trigger_rate": 0.3197969543147208
+      }
+    ]
+  }
+]

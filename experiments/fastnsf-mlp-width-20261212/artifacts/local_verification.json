@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "formal_runs": 620,
+  "models": 5,
+  "pairs": 31,
+  "optimizer_seeds": 2,
+  "timing_repeats": 2,
+  "original_M1_equivalence_passed": true,
+  "retrained32_matches_original_validation_outputs": true,
+  "hidden_width_only_changed": true,
+  "all_prediction_CPU_audit_passed": true,
+  "CPU_GPU_max_difference_m": 2.7939677238464355e-07,
+  "repeat_predictions_identical": true,
+  "archive_sha256": "a9b55c192284b4774e174816888539cc9ca6fd7e3fd8b31a815586b2bf961fde",
+  "figures_and_reports_generated": false,
+  "retrained32_pointwise_control_checks": 124,
+  "retrained32_all_pointwise_identical": true
+}

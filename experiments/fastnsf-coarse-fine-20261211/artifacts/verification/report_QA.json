@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "PDF_pages": 19,
+  "figure_count": 16,
+  "HTML_embedded_PNG": 16,
+  "summary_rows": 12,
+  "formal_runs": 1488,
+  "markdown_links": "all checked links resolve",
+  "python_compile": "passed",
+  "visual_QA": "all 19 latest Poppler-rendered pages inspected; no clipping or missing Chinese glyphs"
+}
