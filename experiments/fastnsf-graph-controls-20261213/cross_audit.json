@@ -1,0 +1,9 @@
+{
+  "pointwise_identical": {
+    "G3": 62,
+    "A": 62,
+    "B500": 62
+  },
+  "previous_batch": "fastnsf_mlp_gpu_20261213",
+  "previous_times_used": false
+}
