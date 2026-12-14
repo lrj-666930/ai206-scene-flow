@@ -1,6 +1,32 @@
-# FastNSF 一键复现与环境配置
+# G3 一键复现 · M1 自适应迭代 + CUDA Graph
 
-## 第一次使用
+**[下载 G3 一体包](https://github.com/lrj-666930/ai206-scene-flow/releases/download/fastnsf-reproduce-20261213/FastNSF_G3.zip) · [直接看五组结果](G3_summary.csv) · [G3 实现](../experiments/fastnsf-graph-controls-20261213/code/accelerated.py)**
+
+G3 用训练好的 32/16 MLP 预测再算 160 轮的收益。预测超过 0.05 米时，M1 继续优化并跳过这段时间内的重复完整检查。CUDA Graph 重放重复的 GPU 计算，减少每轮调度开销。包内含冻结模型、代码、预测和运行记录，无需重新训练或登录旧服务器。
+
+| 同批对照 | 动态 EPE ↓ | 平均耗时 ↓ | 救回数 ↑ |
+|---|---:|---:|---:|
+| **G3（最终方法）** | **0.2335 m** | **0.933 s** | **13/19** |
+| A_CG 原始早停 + CUDA Graph | 0.4211 m | 0.340 s | 0/19 |
+| B500_CG 固定 500 轮 + CUDA Graph | 0.2037 m | 1.295 s | 19/19 |
+
+在同一测试场景的 31 个帧对上，G3 相比 A_CG 动态误差降低 44.5%，每对多用约 0.59 秒。相比 B500_CG 平均用时减少约 28%，少救回 6 例。两个种子、两轮计时，按帧对和种子去重。19 是固定 500 轮能救回的失败组合数，定义见下文。
+
+### 普通电脑先核对精度
+
+1. 登录有权限的 GitHub 账号，只下载 **FastNSF_G3.zip** 并完整解压。里面的 FastNSF_reproduce.zip 保持压缩。安装 64 位 Python 3.12。
+2. 进入 G3 文件夹，Windows 双击 **verify.cmd**，或在终端执行 `python one_click.py`。首次需联网安装依赖并下载约 1.36 GB 示例数据，建议留出 5 GB 空间。已下载原始数据可用 `python one_click.py --zip "/path/to/demo-data-v2.zip"`。
+3. 看到 PASS 后打开 **runtime/G3_summary.csv**。第一行是 G3，随后是四个基线。CPU 根据归档逐点预测和真值重新计算精度与救回数，时间列沿用 RTX 4090 D 的历史测量。
+
+### NVIDIA GPU 重新测量精度和速度
+
+在 Linux 按下文 GPU 环境说明装好依赖后，在 G3 目录执行 `python one_click.py --gpu`。程序使用当前 Python 环境，准备数据和距离场，通过等价性检查后执行 G3 与四个对照共 620 次。输出 runtime/G3_summary.csv 和 runtime/FastNSF/rerun/graph_controls/results/comparison.csv。再次运行可用 `--runtime run2` 保留旧输出。耗时取决于硬件，重建距离场也可能影响结果。新入口已在 CPU 实测，尚未在新 GPU 上完整重跑。
+
+---
+
+## 完整项目复现与环境配置
+
+### 分开下载复现包与历史工具（已下载 G3 包可跳过基础复核）
 
 1. 登录有仓库读取权限的 GitHub 账号，从[复现版本](https://github.com/lrj-666930/ai206-scene-flow/releases/tag/fastnsf-reproduce-20261213)下载 `FastNSF_reproduce.zip`。保留原文件名，无需解压。拿到仓库源码，或下载并解压同页的 `FastNSF_tools.zip`。两种方式任选一种。
 2. 安装 64 位 Python 3.12，进入源码中的 `reproduction` 目录，把复现包放在这里。首次运行需联网安装依赖和下载约 1.36 GB 的 [OpenSceneFlow demo 固定版本](https://huggingface.co/kin-zhang/OpenSceneFlow/blob/e16957f1b6093c912c7f90844b8a023e419145ff/demo-data-v2.zip)。请遵守数据源使用条件。建议先留出 5 GB 磁盘。原始 H5 和服务器凭据不随包发布。
