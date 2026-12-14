@@ -2,7 +2,7 @@
 
 **[① 下载 G3 一体包](https://github.com/lrj-666930/ai206-scene-flow/releases/download/fastnsf-reproduce-20261213/FastNSF_G3.zip) · [② 中文复现教程](reproduction/README.md) · [③ 五组结果表](reproduction/G3_summary.csv)**
 
-G3 将 M1 的学习式自适应迭代与 CUDA Graph 加速结合。在 AV2 单个测试场景的 31 个帧对上，G3 的**动态 EPE 为 0.2335 米，平均耗时 0.933 秒，救回 13/19 个可恢复失败组合**。
+G3 将 M1 的学习式自适应迭代与 CUDA Graph 加速结合。在 AV2 单个测试场景的 31 个帧对上，G3 的**动态 EPE 为 0.2335 米，将原FastNSF模型的动态EPE降低了44.55%，G3平均耗时 0.933 秒，仅比原FastNSF模型慢约0.14秒，且救回 13/19 个可恢复失败组合,失败救回率68.42%**。
 
 - **普通电脑复核精度**　登录有仓库权限的账号，下载并解压 FastNSF_G3.zip。安装 Python 3.12，进入 G3 文件夹，双击 verify.cmd 或执行 `python one_click.py`。首次会下载约 1.36 GB 示例数据。看到 PASS 后打开 `runtime/G3_summary.csv`，第一行即 G3。时间列沿用原 RTX 4090 D 记录。
 - **GPU 重跑并测速**　按教程配置 Linux 与 CUDA 环境后执行 `python one_click.py --gpu`，同时运行 G3 和四个对照。无需旧服务器或重新训练模型。
