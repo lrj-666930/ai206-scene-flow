@@ -109,3 +109,6 @@ FastNSF 逐对拟合神经运动场，通过目标点云的距离变换计算几
 | 原始预测、日志和快照 | [FastNSF 基线保管与交接](docs/fastnsf/README.md) · [车辆诊断证据索引](docs/fastnsf/results/failure-analysis/evidence-index.csv) · [跨场景归档索引](docs/fastnsf/results/cross-scene-validation/evidence.json) · [车辆 81 全轨迹索引](docs/fastnsf/results/failure-analysis/vehicle81-full-trajectory/README.md) · [SeFlow 私有 Release](https://github.com/lrj-666930/ai206-scene-flow/releases/tag/seflow-evidence-20261117) |
 
 标记为 Windows 或 AutoDL 的材料由对应实验负责人交付，领取后按索引校验 SHA-256。具备仓库权限的读者可直接下载 SeFlow Release 的证据包，助教可联系负责人开通访问。代码与权重来源、团队修改见两种方法的说明。新增实验沿用[记录模板](docs/experiment-template.md)，通过工作分支和 PR 审阅。
+
+
+[双车互补基线对照](docs/seflow/results/vehicle-comparison/README.md) · 对同一批计分点复算归档预测，SeFlow 在车辆 81 和 52 上的 EPE 分别为 0.244 m 和 0.125 m。结论限于这两个 FastNSF 失败案例，两组结果均来自归档。

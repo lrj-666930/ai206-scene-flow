@@ -66,3 +66,6 @@ $Run = 'D:\已解压的诊断证据'
 ```
 
 已有诊断入口分别位于 [独立距离图](native/run_ab.sh)、[共用距离图](fixed-dt/run_ab.sh)与 [原顺序](sequence/run_sequence.sh)。这些是 AutoDL 运行脚本，依赖原环境和原 AV2 归档，配套 Python 文件和输入哈希清单位于各自同目录。脚本、补丁与日志按各轮原样保存。
+
+
+[双车互补基线对照](../../../seflow/results/vehicle-comparison/README.md) · 对同一批计分点复算归档预测，SeFlow 在车辆 81 和 52 上的 EPE 分别为 0.244 m 和 0.125 m。结论限于这两个 FastNSF 失败案例，两组结果均来自归档。
