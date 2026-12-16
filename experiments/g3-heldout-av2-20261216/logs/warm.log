@@ -1,0 +1,6 @@
+float64 4.440892098500626e-16
+float32 7.568677182212546e-07
+[[ 2.50573264 -5.2928368  -1.1436221 ]]
+<env>/lib/python3.8/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+passed

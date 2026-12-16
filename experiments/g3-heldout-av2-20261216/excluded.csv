@@ -1,0 +1,10 @@
+scene,role
+0a8a4cfa-4902-3a76-8301-08698d6290a2,train
+25e5c600-36fe-3245-9cc0-40ef91620c22,test
+3b3570b4-7b0b-3268-a571-b0889dbf40b6,val
+8de6abb6-6589-3da7-8e21-6ecc80004a36,train
+c865c156-0f26-411c-a16c-be985333f675,previous cross-scene
+e0ea281b-6956-3605-b720-71b54ec87d25,previous cross-scene
+e72ef05c-8b94-3885-a34f-fff3b2b954b4,previous cross-scene
+02678d04-cc9f-3148-9f95-1ba66347dff9,SeFlow
+20dd185d-b4eb-3024-a17a-b4e5d8b15b65,SeFlow
