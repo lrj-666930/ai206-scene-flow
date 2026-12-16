@@ -8,7 +8,7 @@
 
 原始源码包 147 个 Git blob 全部匹配 OpenSceneFlow commit 72d2672a5dc74023a63849204c76c4d223734ff4。队友“无法解析 commit”的旧说明已有补证。实际源码只改 eval.py 两处 map_location=cpu，并新增环境/捕获/运行脚本。加载器和评价器与原始包一致。[版本审计](results/version-audit.json) · [补丁](source-changes.patch)
 
-权重来自 https://zenodo.org/records/13744999/files/seflow_best.ckpt ，队友捕获的 SHA-256 为 9040ff180e925a8b0215a08ec470b97c6197aa8ceddf0f65f56932506b5ea9aa，与此前公开发布摘要一致。本次材料无 checkpoint 本体，独立下载核验待补。权重配置写 Sensor train，论文说明 train/val 分开，demo 场景无交集。但权重实际训练帧清单缺失，不能认定帧级排除已通过。[来源](configs/provenance.json) · [重叠审计](configs/training_overlap_audit.json)
+权重来自 https://zenodo.org/records/13744999/files/seflow_best.ckpt ，捕获的 SHA-256 为 9040ff180e925a8b0215a08ec470b97c6197aa8ceddf0f65f56932506b5ea9aa，与此前公开发布摘要一致。本次材料无 checkpoint 本体，独立下载核验待补。权重配置写 Sensor train，论文说明 train/val 分开，demo 场景无交集。但权重实际训练帧清单缺失，不能认定帧级排除已通过。[来源](configs/provenance.json) · [重叠审计](configs/training_overlap_audit.json)
 
 ## A2、A3 完整运行与统一复评
 
