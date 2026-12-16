@@ -1,5 +1,7 @@
 # 最终方法 G3 · 一键复现
 
+**独立场景验证（3 个新场景）**　[CPU 一键复核](experiments/g3-heldout-av2-20261216/CPU.md) · [预测与决策下载](https://github.com/lrj-666930/ai206-scene-flow/releases/tag/g3-heldout-av2-20261216) · [实测结果](experiments/g3-heldout-av2-20261216/results/summary.csv) · [GPU 重跑](experiments/g3-heldout-av2-20261216/README.md)
+
 **[① 下载 G3 一体包](https://github.com/lrj-666930/ai206-scene-flow/releases/download/fastnsf-reproduce-20261213/FastNSF_G3.zip) · [② 中文复现教程](reproduction/README.md) · [③ 五组结果表](reproduction/G3_summary.csv)**
 
 G3 将 M1 的学习式自适应迭代与 CUDA Graph 加速结合。在 AV2 单个测试场景的 31 个帧对上，G3 的**动态 EPE 为 0.2335 米，将原FastNSF模型的动态EPE降低了44.55%，G3平均耗时 0.933 秒，仅比原FastNSF模型慢约0.14秒，且救回 13/19 个可恢复失败组合,失败救回率68.42%**。

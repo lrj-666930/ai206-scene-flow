@@ -12,7 +12,7 @@
 - 旧场景首个测试帧仅用于 6 项 [图执行等价验证](validation.json)。每对先预热 3 轮，正式每次前 3 轮正常执行，第 4 轮建图，Adam 在图外。三个方法、两种子、两重复在帧对内打乱。相同种子重建初始参数，同一对共用冻结距离场，每次仍计新建成本。同步 GPU 后从建网计至最佳预测回传，含控制和建图，排除读盘、预热、评分、保存及清理。P95 取 60 次原始时间分位数。
 - 每组按 15 对 × 2 种子计分。逐点预测两次 SHA256 一致。每种子 777338 / 815752 个有效非地面点评分。覆盖范围与 [第一步](../../reproduction/table10_cpu/) 一致。整体 EPE 先按评分点平均，再按组合等权。FD/FS/BS 分别为动态前景、静态前景、静态背景，Three-way 为三者均值。动态 BNEPE 先汇总类别与速度桶内的误差和真值位移，再按非空桶、非空类别平均，不能平均逐帧 BNEPE。legacy_check.csv 为相同 CPU 环境核对旧预测的结果，未混入新场景。
 - 场景 2ff4f798、种子 42069，起始时间 315974486059905000 时 G3 从 114 轮延至 500 轮，FD 从 0.771 降至 0.215 m。315974478059539000 时在 139 轮停止，FD 仍为 0.638 m，固定 500 轮达到 0.202 m。种子 42070 在 315974474560006000 追加后 FD 从 0.049 升至 0.139 m。
-- 复核 134 次决策与原 pickle 推理一致。训练环境与本次 scikit-learn 版本不同，export.py 将原 StandardScaler 和 MLP 的参数无训练地转为数组，bench.py 恢复前向。原始日志见 logs/，控制器逐次收益见 results/decisions.csv。独立输入 H5、预测、完整原始决策保存在本地 held_predictions.zip、heldlogs.zip，未入库。
+- 复核 134 次决策与原 pickle 推理一致。训练环境与本次 scikit-learn 版本不同，export.py 将原 StandardScaler 和 MLP 的参数无训练地转为数组，bench.py 恢复前向。原始日志见 logs/，控制器逐次收益见 results/decisions.csv。独立输入 H5 保留在本地。纯预测和逐次决策已发布到 [Release](https://github.com/lrj-666930/ai206-scene-flow/releases/tag/g3-heldout-av2-20261216)，可按 [CPU 复核说明](CPU.md) 核对。
 
 ## 从空目录运行
 
