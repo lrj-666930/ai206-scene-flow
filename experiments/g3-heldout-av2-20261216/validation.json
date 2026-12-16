@@ -1,0 +1,62 @@
+[
+  {
+    "model": "A_CG",
+    "seed": 42069,
+    "same_flow": true,
+    "max_diff": 0.0,
+    "same_steps": true,
+    "same_best": true,
+    "same_loss": true,
+    "same_updates": true
+  },
+  {
+    "model": "B500_CG",
+    "seed": 42069,
+    "same_flow": true,
+    "max_diff": 0.0,
+    "same_steps": true,
+    "same_best": true,
+    "same_loss": true,
+    "same_updates": true
+  },
+  {
+    "model": "G3",
+    "seed": 42069,
+    "same_flow": true,
+    "max_diff": 0.0,
+    "same_steps": true,
+    "same_best": true,
+    "same_loss": true,
+    "same_updates": true
+  },
+  {
+    "model": "A_CG",
+    "seed": 42070,
+    "same_flow": true,
+    "max_diff": 0.0,
+    "same_steps": true,
+    "same_best": true,
+    "same_loss": true,
+    "same_updates": true
+  },
+  {
+    "model": "B500_CG",
+    "seed": 42070,
+    "same_flow": true,
+    "max_diff": 0.0,
+    "same_steps": true,
+    "same_best": true,
+    "same_loss": true,
+    "same_updates": true
+  },
+  {
+    "model": "G3",
+    "seed": 42070,
+    "same_flow": true,
+    "max_diff": 0.0,
+    "same_steps": true,
+    "same_best": true,
+    "same_loss": true,
+    "same_updates": true
+  }
+]
