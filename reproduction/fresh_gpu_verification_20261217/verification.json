@@ -1,0 +1,14 @@
+{
+  "source_commit": "9f7470114647372a6e3b69b0299bbb0c1eb0070d",
+  "complete_formal_gpu_runs": 1544,
+  "archived_cpu_record_checks": 6092,
+  "archived_cpu_count_excludes_standard_rescore_duplicates": true,
+  "all_background_jobs_stopped": true,
+  "budget_stop_requested_by_user": true,
+  "new_prediction_release_uploaded": false,
+  "raw_predictions_location": "保留在用户实例数据盘，尚未发布新的Release；本证据包仅含哈希、逐次指标和审计",
+  "official_argoverse_sha256": "8bd0759fbf1847df729bdfb464b8aac58e1f0b41543b598f5683cc5380c445c5",
+  "official_seflow_sha256": "9040ff180e925a8b0215a08ec470b97c6197aa8ceddf0f65f56932506b5ea9aa",
+  "previous_device_partial_runs": 138,
+  "stopped_threshold_partial_metrics": 11
+}

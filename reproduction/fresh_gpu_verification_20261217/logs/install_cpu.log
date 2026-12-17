@@ -1,0 +1,11 @@
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+Collecting numpy==2.3.2 (from -r repo/reproduction/requirements-cpu.txt (line 1))
+  Downloading numpy-2.3.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 802.8 kB/s  0:00:20
+Collecting h5py==3.16.0 (from -r repo/reproduction/requirements-cpu.txt (line 2))
+  Downloading h5py-3.16.0-cp312-cp312-manylinux_2_28_x86_64.whl (5.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.4/5.4 MB 770.6 kB/s  0:00:06
+Installing collected packages: numpy, h5py
+
+Successfully installed h5py-3.16.0 numpy-2.3.2
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.

@@ -1,0 +1,20 @@
+{
+  "A_CG": {
+    "runs": 60,
+    "steps_changed": 60,
+    "best_step_changed": 60,
+    "dt_files_changed": 60
+  },
+  "B500_CG": {
+    "runs": 60,
+    "steps_changed": 0,
+    "best_step_changed": 58,
+    "dt_files_changed": 60
+  },
+  "G3": {
+    "runs": 60,
+    "steps_changed": 52,
+    "best_step_changed": 60,
+    "dt_files_changed": 60
+  }
+}

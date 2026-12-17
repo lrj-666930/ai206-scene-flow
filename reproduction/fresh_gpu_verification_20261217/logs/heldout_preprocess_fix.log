@@ -1,0 +1,11 @@
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+Collecting tqdm
+  Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Collecting fire
+  Downloading fire-0.7.1-py3-none-any.whl (115 kB)
+Collecting termcolor (from fire)
+  Downloading termcolor-3.4.0-py3-none-any.whl (11 kB)
+Installing collected packages: tqdm, termcolor, fire
+
+Successfully installed fire-0.7.1 termcolor-3.4.0 tqdm-4.70.1
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.

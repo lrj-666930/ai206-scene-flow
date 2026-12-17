@@ -1,0 +1,264 @@
+Channels:
+ - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+ - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free
+ - https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/pytorch
+ - defaults
+Platform: linux-64
+Collecting package metadata (repodata.json): ...working... done
+Solving environment: ...working... done
+
+## Package Plan ##
+
+  environment location: /root/autodl-tmp/fresh_verify_20261217/env_hold
+
+  added / updated specs:
+    - pip
+    - python=3.8.10
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    libffi-3.3                 |       he6710b0_2          50 KB  https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+    libstdcxx-ng-15.2.0        |       hc03a8fd_8          28 KB  https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+    openssl-1.1.1w             |       h7f8727e_0         3.7 MB  https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+    pip-24.2                   |   py38h06a4308_0         2.2 MB  https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+    python-3.8.10              |       h12debd9_8        57.7 MB  https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+    setuptools-75.1.0          |   py38h06a4308_0         1.7 MB  https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+    wheel-0.44.0               |   py38h06a4308_0         108 KB  https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+    ------------------------------------------------------------
+                                           Total:        65.5 MB
+
+The following NEW packages will be INSTALLED:
+
+  _libgcc_mutex      anaconda/pkgs/main/linux-64::_libgcc_mutex-0.1-main 
+  _openmp_mutex      anaconda/pkgs/main/linux-64::_openmp_mutex-5.1-52_gnu 
+  ca-certificates    anaconda/pkgs/main/noarch::ca-certificates-2026.12.3-h59cdc77_0 
+  ld_impl_linux-64   anaconda/pkgs/main/linux-64::ld_impl_linux-64-2.44-h9e0c5a2_3 
+  libffi             anaconda/pkgs/main/linux-64::libffi-3.3-he6710b0_2 
+  libgcc             anaconda/pkgs/main/linux-64::libgcc-15.2.0-h69a1729_8 
+  libgcc-ng          anaconda/pkgs/main/linux-64::libgcc-ng-15.2.0-h166f726_8 
+  libstdcxx          anaconda/pkgs/main/linux-64::libstdcxx-15.2.0-h39759b7_8 
+  libstdcxx-ng       anaconda/pkgs/main/linux-64::libstdcxx-ng-15.2.0-hc03a8fd_8 
+  libxcb             anaconda/pkgs/main/linux-64::libxcb-1.17.0-h9b100fa_0 
+  libzlib            anaconda/pkgs/main/linux-64::libzlib-1.3.2-h47b2149_0 
+  ncurses            anaconda/pkgs/main/linux-64::ncurses-6.6-hfaaeb4e_0 
+  openssl            anaconda/pkgs/main/linux-64::openssl-1.1.1w-h7f8727e_0 
+  pip                anaconda/pkgs/main/linux-64::pip-24.2-py38h06a4308_0 
+  pthread-stubs      anaconda/pkgs/main/linux-64::pthread-stubs-0.3-h47b2149_2 
+  python             anaconda/pkgs/main/linux-64::python-3.8.10-h12debd9_8 
+  readline           anaconda/pkgs/main/linux-64::readline-8.3-hc2a1206_0 
+  setuptools         anaconda/pkgs/main/linux-64::setuptools-75.1.0-py38h06a4308_0 
+  sqlite             anaconda/pkgs/main/linux-64::sqlite-3.54.1-h795bf6d_0 
+  tk                 anaconda/pkgs/main/linux-64::tk-8.6.15-h54e0aa7_0 
+  wheel              anaconda/pkgs/main/linux-64::wheel-0.44.0-py38h06a4308_0 
+  xorg-libx11        anaconda/pkgs/main/linux-64::xorg-libx11-1.8.14-h65de747_0 
+  xorg-libxau        anaconda/pkgs/main/linux-64::xorg-libxau-1.0.12-h9b100fa_0 
+  xorg-libxdmcp      anaconda/pkgs/main/linux-64::xorg-libxdmcp-1.1.5-h9b100fa_0 
+  xorg-xorgproto     anaconda/pkgs/main/linux-64::xorg-xorgproto-2025.1-h47b2149_0 
+  xz                 anaconda/pkgs/main/linux-64::xz-5.8.4-h140a991_0 
+  zlib               anaconda/pkgs/main/linux-64::zlib-1.3.2-h47b2149_0 
+
+
+
+Downloading and Extracting Packages: ...working... done
+Preparing transaction: ...working... done
+Verifying transaction: ...working... done
+Executing transaction: ...working... done
+#
+# To activate this environment, use
+#
+#     $ conda activate /root/autodl-tmp/fresh_verify_20261217/env_hold
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+Collecting setuptools==69.5.1
+  Using cached http://mirrors.aliyun.com/pypi/packages/f7/29/13965af254e3373bceae8fb9a0e6ea0d0e571171b80d6646932131d6439b/setuptools-69.5.1-py3-none-any.whl (894 kB)
+Requirement already satisfied: wheel in ./env_hold/lib/python3.8/site-packages (0.44.0)
+Collecting ninja
+  Using cached http://mirrors.aliyun.com/pypi/packages/6e/53/ebfed7b689c338dd8ebeec9c0730c8d56821292f14e2536e5f3ef1a05744/ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (183 kB)
+Collecting numpy==1.24.2
+  Downloading http://mirrors.aliyun.com/pypi/packages/9c/ee/77768cade9607687fadbcc1dcbb82dba0554154b3aa641f9c17233ffabe8/numpy-1.24.2-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.3/17.3 MB 453.6 kB/s eta 0:00:00
+Collecting h5py==3.11.0
+  Downloading http://mirrors.aliyun.com/pypi/packages/86/43/fd0bd74462b3c3fb35d98568935d3e5a435c8ec24d45ef408ac8869166af/h5py-3.11.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (5.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 402.7 kB/s eta 0:00:00
+Collecting scikit-learn==1.3.2
+  Downloading http://mirrors.aliyun.com/pypi/packages/3f/48/6fdd99f5717045f9984616b5c2ec683d6286d30c0ac234563062132b83ab/scikit_learn-1.3.2-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (11.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.1/11.1 MB 351.6 kB/s eta 0:00:00
+Collecting pandas==2.0.3
+  Downloading http://mirrors.aliyun.com/pypi/packages/f8/7f/5b047effafbdd34e52c9e2d7e44f729a0655efafb22198c45cf692cdc157/pandas-2.0.3-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 332.6 kB/s eta 0:00:00
+Collecting pyarrow==17.0.0
+  Downloading http://mirrors.aliyun.com/pypi/packages/e6/c1/4c6bcdf7a820034aa91a8b4d25fef38809be79b42ca7aaa16d4680b0bbac/pyarrow-17.0.0-cp38-cp38-manylinux_2_28_x86_64.whl (40.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.0/40.0 MB 209.7 kB/s eta 0:00:00
+Collecting scipy==1.10.1
+  Downloading http://mirrors.aliyun.com/pypi/packages/69/f0/fb07a9548e48b687b8bf2fa81d71aba9cfc548d365046ca1c791e24db99d/scipy-1.10.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (34.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 34.5/34.5 MB 253.8 kB/s eta 0:00:00
+Collecting rich==14.3.4
+  Downloading http://mirrors.aliyun.com/pypi/packages/b3/76/6d163cfac87b632216f71879e6b2cf17163f773ff59c00b5ff4900a80fa3/rich-14.3.4-py3-none-any.whl (310 kB)
+Collecting opencv-python==4.11.0.86
+  Using cached http://mirrors.aliyun.com/pypi/packages/2c/8b/90eb44a40476fa0e71e05a0283947cfd74a5d36121a11d926ad6f3193cc4/opencv_python-4.11.0.86-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (63.0 MB)
+Collecting tabulate
+  Downloading http://mirrors.aliyun.com/pypi/packages/40/44/4a5f08c96eb108af5cb50b41f76142f0afa346dfa99d5296fe7202a11854/tabulate-0.9.0-py3-none-any.whl (35 kB)
+Collecting joblib>=1.1.1 (from scikit-learn==1.3.2)
+  Downloading http://mirrors.aliyun.com/pypi/packages/91/29/df4b9b42f2be0b623cbd5e2140cafcaa2bef0759a00b7b70104dcfe2fb51/joblib-1.4.2-py3-none-any.whl (301 kB)
+Collecting threadpoolctl>=2.0.0 (from scikit-learn==1.3.2)
+  Downloading http://mirrors.aliyun.com/pypi/packages/4b/2c/ffbf7a134b9ab11a67b0cf0726453cedd9c5043a4fe7a35d1cefa9a1bcfb/threadpoolctl-3.5.0-py3-none-any.whl (18 kB)
+Collecting python-dateutil>=2.8.2 (from pandas==2.0.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/5a/17/cebee01d1c0c1441174cf0456ddc91b280d79acb65340c05e41d77866ee8/python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+Collecting pytz>=2020.1 (from pandas==2.0.3)
+  Using cached http://mirrors.aliyun.com/pypi/packages/b6/25/564f3fc5b70c1398d706c51f2b1470d0ea0b1b2f96fee67877b6f5bdf3b6/pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Collecting tzdata>=2022.1 (from pandas==2.0.3)
+  Using cached http://mirrors.aliyun.com/pypi/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Collecting markdown-it-py>=2.2.0 (from rich==14.3.4)
+  Downloading http://mirrors.aliyun.com/pypi/packages/42/d7/1ec15b46af6af88f19b8e5ffea08fa375d433c998b8a7639e76935c14f1f/markdown_it_py-3.0.0-py3-none-any.whl (87 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich==14.3.4)
+  Downloading http://mirrors.aliyun.com/pypi/packages/c7/21/705964c7812476f378728bdf590ca4b771ec72385c533964653c68e86bdc/pygments-2.19.2-py3-none-any.whl (1.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 264.5 kB/s eta 0:00:00
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich==14.3.4)
+  Using cached http://mirrors.aliyun.com/pypi/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Collecting six>=1.6 (from python-dateutil>=2.8.2->pandas==2.0.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl (11 kB)
+Installing collected packages: pytz, tzdata, threadpoolctl, tabulate, six, setuptools, pygments, numpy, ninja, mdurl, joblib, scipy, python-dateutil, pyarrow, opencv-python, markdown-it-py, h5py, scikit-learn, rich, pandas
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 75.1.0
+    Uninstalling setuptools-75.1.0:
+      Successfully uninstalled setuptools-75.1.0
+Successfully installed h5py-3.11.0 joblib-1.4.2 markdown-it-py-3.0.0 mdurl-0.1.2 ninja-1.13.2 numpy-1.24.2 opencv-python-4.11.0.86 pandas-2.0.3 pyarrow-17.0.0 pygments-2.19.2 python-dateutil-3.0.0 pytz-2026.6 rich-14.3.4 scikit-learn-1.3.2 scipy-1.10.1 setuptools-69.5.1 six-1.17.0 tabulate-0.9.0 threadpoolctl-3.5.0 tzdata-2026.6
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Looking in indexes: https://download.pytorch.org/whl/cu118
+Collecting torch==2.0.0
+  Downloading https://download-r2.pytorch.org/whl/cu118/torch-2.0.0%2Bcu118-cp38-cp38-linux_x86_64.whl (2267.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 GB 5.5 MB/s eta 0:00:00
+Collecting filelock (from torch==2.0.0)
+  Downloading filelock-3.16.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting typing-extensions (from torch==2.0.0)
+  Downloading typing_extensions-4.13.2-py3-none-any.whl.metadata (3.0 kB)
+Collecting sympy (from torch==2.0.0)
+  Downloading sympy-1.13.3-py3-none-any.whl.metadata (12 kB)
+Collecting networkx (from torch==2.0.0)
+  Downloading networkx-3.1-py3-none-any.whl.metadata (5.3 kB)
+Collecting jinja2 (from torch==2.0.0)
+  Using cached https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting triton==2.0.0 (from torch==2.0.0)
+  Downloading https://download-r2.pytorch.org/whl/triton-2.0.0-1-cp38-cp38-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (63.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63.2/63.2 MB 6.2 MB/s eta 0:00:00
+Collecting cmake (from triton==2.0.0->torch==2.0.0)
+  Downloading https://download.pytorch.org/whl/cmake-3.25.0-py2.py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (23.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 23.7/23.7 MB 5.1 MB/s eta 0:00:00
+Collecting lit (from triton==2.0.0->torch==2.0.0)
+  Downloading https://download.pytorch.org/whl/lit-15.0.7.tar.gz (132 kB)
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Collecting MarkupSafe>=2.0 (from jinja2->torch==2.0.0)
+  Downloading https://download.pytorch.org/whl/MarkupSafe-2.1.5-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (26 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy->torch==2.0.0)
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Downloading filelock-3.16.1-py3-none-any.whl (16 kB)
+Using cached https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading networkx-3.1-py3-none-any.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 3.5 MB/s eta 0:00:00
+Downloading sympy-1.13.3-py3-none-any.whl (6.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 2.2 MB/s eta 0:00:00
+Downloading typing_extensions-4.13.2-py3-none-any.whl (45 kB)
+Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Building wheels for collected packages: lit
+  Building wheel for lit (setup.py): started
+  Building wheel for lit (setup.py): finished with status 'done'
+  Created wheel for lit: filename=lit-15.0.7-py3-none-any.whl size=89989 sha256=d22bac9bcd5bedd694f8cbd742f05973f65e2021482e80a64a68d468c41ec0f2
+  Stored in directory: /root/.cache/pip/wheels/c2/69/d7/7667467c9aee50773790fbdf876e4a2f25452d85e821f8af8d
+Successfully built lit
+Installing collected packages: mpmath, lit, cmake, typing-extensions, sympy, networkx, MarkupSafe, filelock, jinja2, triton, torch
+Successfully installed MarkupSafe-2.1.5 cmake-3.25.0 filelock-3.16.1 jinja2-3.1.6 lit-15.0.7 mpmath-1.3.0 networkx-3.1 sympy-1.13.3 torch-2.0.0+cu118 triton-2.0.0 typing-extensions-4.13.2
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+Collecting FastGeodis==1.0.4
+  Downloading http://mirrors.aliyun.com/pypi/packages/b3/c4/991423bda0cbafd59a54442baf9e09f20d8010841cbb1052622e78bf4161/FastGeodis-1.0.4.tar.gz (42 kB)
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: FastGeodis
+  Building wheel for FastGeodis (pyproject.toml): started
+  Building wheel for FastGeodis (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Building wheel for FastGeodis (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [67 lines of output]
+      setup.py with torch 2.0.0+cu118
+      BUILD_CPP=True, BUILD_CUDA=True, TORCH_VERSION=20000.
+      running bdist_wheel
+      running build
+      running build_py
+      creating build
+      creating build/lib.linux-x86_64-cpython-38
+      creating build/lib.linux-x86_64-cpython-38/FastGeodis
+      copying FastGeodis/__init__.py -> build/lib.linux-x86_64-cpython-38/FastGeodis
+      running build_ext
+      <string>:8: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+      /root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/torch/utils/cpp_extension.py:476: UserWarning: Attempted to use ninja as the BuildExtension backend but we could not find ninja.. Falling back to using the slow distutils backend.
+        warnings.warn(msg.format('we could not find ninja.'))
+      Traceback (most recent call last):
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 353, in <module>
+          main()
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 335, in main
+          json_out['return_val'] = hook(**hook_input['kwargs'])
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 251, in build_wheel
+          return _build_backend().build_wheel(wheel_directory, config_settings,
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/build_meta.py", line 410, in build_wheel
+          return self._build_with_temp_dir(
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/build_meta.py", line 395, in _build_with_temp_dir
+          self.run_setup()
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/build_meta.py", line 311, in run_setup
+          exec(code, locals())
+        File "<string>", line 126, in <module>
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/__init__.py", line 104, in setup
+          return distutils.core.setup(**attrs)
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/_distutils/core.py", line 184, in setup
+          return run_commands(dist)
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/_distutils/core.py", line 200, in run_commands
+          dist.run_commands()
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/_distutils/dist.py", line 969, in run_commands
+          self.run_command(cmd)
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/dist.py", line 967, in run_command
+          super().run_command(command)
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/_distutils/dist.py", line 988, in run_command
+          cmd_obj.run()
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/wheel/_bdist_wheel.py", line 378, in run
+          self.run_command("build")
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/_distutils/cmd.py", line 316, in run_command
+          self.distribution.run_command(command)
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/dist.py", line 967, in run_command
+          super().run_command(command)
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/_distutils/dist.py", line 988, in run_command
+          cmd_obj.run()
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/_distutils/command/build.py", line 132, in run
+          self.run_command(cmd_name)
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/_distutils/cmd.py", line 316, in run_command
+          self.distribution.run_command(command)
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/dist.py", line 967, in run_command
+          super().run_command(command)
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/_distutils/dist.py", line 988, in run_command
+          cmd_obj.run()
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/command/build_ext.py", line 91, in run
+          _build_ext.run(self)
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/setuptools/_distutils/command/build_ext.py", line 359, in run
+          self.build_extensions()
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/torch/utils/cpp_extension.py", line 499, in build_extensions
+          _check_cuda_version(compiler_name, compiler_version)
+        File "/root/autodl-tmp/fresh_verify_20261217/env_hold/lib/python3.8/site-packages/torch/utils/cpp_extension.py", line 387, in _check_cuda_version
+          raise RuntimeError(CUDA_MISMATCH_MESSAGE.format(cuda_str_version, torch.version.cuda))
+      RuntimeError:
+      The detected CUDA version (12.8) mismatches the version that was used to compile
+      PyTorch (11.8). Please make sure to use the same CUDA versions.
+      
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for FastGeodis
+Failed to build FastGeodis
+ERROR: ERROR: Failed to build installable wheels for some pyproject.toml based projects (FastGeodis)

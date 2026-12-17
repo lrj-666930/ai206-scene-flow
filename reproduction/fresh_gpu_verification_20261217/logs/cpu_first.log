@@ -1,0 +1,30 @@
+Done testing
+G3/G3/G3_summary.csv
+G3/G3/requirements-cpu.txt
+G3/G3/requirements-train.txt
+G3/G3/verify.cmd
+G3/G3/one_click.py
+G3/G3/restore_dt.py
+G3/G3/FastNSF_reproduce.zip
+G3/G3/README.md
+2026-12-17T14:36:38+08:00
+verified 0a8a4cfa-4902-3a76-8301-08698d6290a2.h5
+verified 25e5c600-36fe-3245-9cc0-40ef91620c22.h5
+verified 3b3570b4-7b0b-3268-a571-b0889dbf40b6.h5
+verified 8de6abb6-6589-3da7-8e21-6ecc80004a36.h5
+Prediction files OK. 220 unique files, 3844 run IDs across six experiments.
+A          Dynamic EPE 0.421072 m, rescued 0/19
+A_CG       Dynamic EPE 0.421072 m, rescued 0/19
+B500       Dynamic EPE 0.203747 m, rescued 19/19
+B500_CG    Dynamic EPE 0.203747 m, rescued 19/19
+G3         Dynamic EPE 0.233503 m, rescued 13/19
+PASS. Max per-run EPE difference in meters: 2.7939677238464355e-07
+G3 = M1 + CUDA Graph
+CPU verification | times from archived RTX 4090 D runs
+G3         dynamic EPE 0.2335 m | rescued 13/19 | 0.933 s
+A_CG       dynamic EPE 0.4211 m | rescued 0/19 | 0.340 s
+B500_CG    dynamic EPE 0.2037 m | rescued 19/19 | 1.295 s
+A          dynamic EPE 0.4211 m | rescued 0/19 | 0.788 s
+B500       dynamic EPE 0.2037 m | rescued 19/19 | 3.885 s
+Results: /root/autodl-tmp/fresh_verify_20261217/G3/G3/runtime/G3_summary.csv
+2026-12-17T14:36:59+08:00

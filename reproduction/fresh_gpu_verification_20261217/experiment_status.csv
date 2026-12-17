@@ -1,0 +1,10 @@
+experiment,kind,runs,status,limitation
+table10_main,fresh_gpu,620,完整重新运行，存在数值差异,32份重建DT张量均不同；主要折中结论成立
+table10_heldout,fresh_gpu,180,完整重新运行，部分原结论未复现,G3 Three-way优于B500_CG的历史排序未复现
+commitment_window,fresh_gpu,744,完整重新运行，存在数值差异,克隆实例独立同机批次；未混入旧138条部分计时
+six_archived_batches,archived_cpu_rescore,3844,仅完成归档指标复算,220份唯一预测映射3844条记录；时间为历史值
+coarse_archived,archived_cpu_rescore,2068,仅完成归档指标复算,1052份唯一预测；未完成本次新GPU粗算精修
+heldout_archived,archived_cpu_rescore,180,仅完成归档指标复算,78份唯一预测；标准指标容差1e-6
+paper212,not_run,0,因预算约束未重新运行,前期网络受阻；最终本地取得并验证公开数据，但用户要求停止付费GPU
+seflow_common31,not_run,0,因预算约束未重新运行,最终本地取得并验证官方权重；未推理，实际训练帧清单仍缺
+remaining_p2,not_completed,0,按用户预算要求停止,门槛批次中止；MLP/G1–G3/宽度/粗算/初版/几何队列已停止；预备脚本未作为成功证据

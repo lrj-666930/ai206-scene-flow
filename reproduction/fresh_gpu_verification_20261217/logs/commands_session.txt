@@ -1,0 +1,165 @@
+    1  export TERM=dumb; stty -echo; date -Is; nvidia-smi; cat /etc/os-release; lscpu | head -20; free -h; df -h / /root/autodl-tmp; command -v python python3 conda nvcc tmux; python -V; conda --version; python -c "import torch; print(torch.__version__, torch.version.cuda)"; git ls-remote https://github.com/lrj-666930/ai206-scene-flow.git refs/heads/main
+    2  mkdir -p /root/autodl-tmp/fresh_verify_20261217; cd /root/autodl-tmp/fresh_verify_20261217; git clone https://github.com/lrj-666930/ai206-scene-flow.git repo > clone.log 2>&1; cd repo; git rev-parse HEAD; find .. -name AGENTS.md; cat reproduction/README.md; cat reproduction/table10_cpu/README.md; cat experiments/g3-heldout-av2-20261216/README.md; cat experiments/g3-heldout-av2-20261216/CPU.md
+    3  cd /root/autodl-tmp/fresh_verify_20261217; mkdir -p evidence assets; (date -Is; nvidia-smi -q; cat /etc/os-release; cat /sys/fs/cgroup/memory.max; cat /sys/fs/cgroup/cpu.max; df -h; python -V; conda --version; python -m pip freeze) > evidence/environment_initial.txt 2>&1; git -C repo rev-parse HEAD > evidence/source_commit.txt; cat repo/experiments/g3-heldout-av2-20261216/rerun.sh; cat repo/reproduction/requirements-cpu.txt; cat repo/reproduction/requirements-train.txt; curl -IL --connect-timeout 15 --max-time 30 https://github.com/lrj-666930/ai206-scene-flow/releases/download/fastnsf-reproduce-20261213/FastNSF_G3.zip 2>&1 | tail -15; nohup curl -fL --retry 4 https://github.com/lrj-666930/ai206-scene-flow/releases/download/fastnsf-reproduce-20261213/FastNSF_G3.zip -o assets/FastNSF_G3.zip > evidence/download_g3.log 2>&1 < /dev/null &
+    4  cd /root/autodl-tmp/fresh_verify_20261217; nohup conda create -y -p /root/autodl-tmp/fresh_verify_20261217/env_cpu python=3.12 > evidence/create_cpu.log 2>&1 < /dev/null &
+    5  ls -lh assets; tail -c 300 evidence/download_g3.log; cat repo/docs/fastnsf/paper-table2/README.md | head -100; find repo/docs/seflow repo/docs/fastnsf -maxdepth 1 -iname '*readme*'; cat repo/experiments/g3-heldout-av2-20261216/prepare_hold.py | head -90
+    6  tail -12 evidence/create_cpu.log; ls -lh assets; command -v gcc g++ make; ls /usr/local; cat repo/reproduction/one_click.py | head -100; curl -s --max-time 20 https://api.github.com/repos/lrj-666930/ai206-scene-flow/releases/tags/fastnsf-reproduce-20261213 > evidence/release_g3.json; python -c "import json; d=json.load(open('evidence/release_g3.json')); print([(a['name'],a['size']) for a in d.get('assets',[])])"
+    7  tail -20 evidence/create_cpu.log; /usr/local/cuda-12.8/bin/nvcc --version; cat repo/docs/seflow/README.md | head -75; cat repo/experiments/fastnsf-graph-controls-20261213/README.md | head -80; cat repo/docs/fastnsf/README.md | head -55; du -sh repo; ps -p 1841 -o pid,etime,args
+    8  cd /root/autodl-tmp/fresh_verify_20261217; nohup env_cpu/bin/python -m pip install -r repo/reproduction/requirements-cpu.txt > evidence/install_cpu.log 2>&1 < /dev/null &
+    9  nohup curl -fL --retry 4 'https://huggingface.co/kin-zhang/OpenSceneFlow/resolve/e16957f1b6093c912c7f90844b8a023e419145ff/demo-data-v2.zip' -o assets/demo-data-v2.zip > evidence/download_demo.log 2>&1 < /dev/null &
+   10  nohup git -c core.autocrlf=false clone https://github.com/KTH-RPL/OpenSceneFlow.git OSF > evidence/clone_osf.log 2>&1 < /dev/null &
+   11  mkdir -p first_attempt_graph; cd first_attempt_graph; cp -r ../repo/experiments/fastnsf-graph-controls-20261213/code .; date -Is > ../evidence/first_attempt_graph.log; /root/autodl-tmp/fastnsf_coarse_fine_20261211/env/bin/python -B -u code/run_controls.py --out "$PWD/repro/results" >> ../evidence/first_attempt_graph.log 2>&1; echo exit=$? >> ../evidence/first_attempt_graph.log; cd ..; cat evidence/first_attempt_graph.log; ls -lh assets
+   12  tail -12 evidence/install_cpu.log; tail -c 250 evidence/download_demo.log; tail -c 200 evidence/download_g3.log; ls -lh assets; ls OSF 2>/dev/null | head; /root/autodl-tmp/fresh_verify_20261217/env_cpu/bin/python -V
+   13  cd /root/autodl-tmp/fresh_verify_20261217; curl -IL --connect-timeout 10 --max-time 20 https://hf-mirror.com/kin-zhang/OpenSceneFlow/resolve/e16957f1b6093c912c7f90844b8a023e419145ff/demo-data-v2.zip > evidence/hf_mirror_probe.txt 2>&1; tail -8 evidence/hf_mirror_probe.txt; curl -fL --range 0-1048575 --connect-timeout 10 --max-time 20 'https://github.com/lrj-666930/ai206-scene-flow/releases/download/fastnsf-reproduce-20261213/FastNSF_G3.zip?[query-redacted] -o assets/range_test -D evidence/range_headers.txt > evidence/range_test.log 2>&1; tail -4 evidence/range_test.log; grep -i 'content-range\|content-length' evidence/range_headers.txt; tail -5 evidence/clone_osf.log
+   14  test -f /etc/network_turbo && echo platform_network_acceleration_available; grep -E '^HTTP/|^location:' -i evidence/hf_mirror_probe.txt; ls -lh assets; ls /etc | grep -E 'network|proxy'; cat /sys/fs/cgroup/memory.max /sys/fs/cgroup/cpu.max 2>/dev/null; ps -eo pid,etime,comm | grep -E 'git|curl'; curl -I --max-time 15 https://argoverse.s3.us-east-1.amazonaws.com/tasks/3d_scene_flow/zips/val-masks.zip 2>&1 | tail -6
+   15  source /etc/network_turbo >/dev/null 2>&1; curl -IL --connect-timeout 10 --max-time 20 https://github.com/lrj-666930/ai206-scene-flow/releases/download/fastnsf-reproduce-20261213/FastNSF_G3.zip 2>&1 | grep -E '^HTTP/|content-length'; nohup curl -fL --retry 4 --connect-timeout 15 --max-time 3600 https://hf-mirror.com/kin-zhang/OpenSceneFlow/resolve/e16957f1b6093c912c7f90844b8a023e419145ff/demo-data-v2.zip -o assets/demo-data-v2.zip > evidence/download_demo_mirror.log 2>&1 < /dev/null &
+   16  nohup git -c core.autocrlf=false clone https://github.com/KTH-RPL/OpenSceneFlow.git OSF > evidence/clone_osf_retry.log 2>&1 < /dev/null &
+   17  nohup curl -fL --retry 4 --connect-timeout 15 --max-time 1800 https://github.com/lrj-666930/ai206-scene-flow/releases/download/fastnsf-reproduce-20261213/FastNSF_G3.zip -o assets/FastNSF_G3_accelerated.zip > evidence/download_g3_accelerated.log 2>&1 < /dev/null &
+   18  nohup conda create -y -p /root/autodl-tmp/fresh_verify_20261217/env_gpu python=3.12 > evidence/create_gpu.log 2>&1 < /dev/null &
+   19  date -Is; tail -c 180 evidence/download_demo_mirror.log; ls -lh assets; tail -3 evidence/clone_osf_retry.log
+   20  cd /root/autodl-tmp/fresh_verify_20261217; tail -c 220 evidence/download_g3_accelerated.log; tail -6 evidence/create_gpu.log; ls -lh assets; test -x env_gpu/bin/python && nohup bash -c 'env_gpu/bin/python -m pip install -r repo/reproduction/requirements-train.txt matplotlib==3.10.5 ninja setuptools wheel && env_gpu/bin/python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128 && CUDA_HOME=/usr/local/cuda-12.8 env_gpu/bin/python -m pip install FastGeodis==1.0.5 --no-build-isolation --no-deps' > evidence/install_gpu_first.log 2>&1 < /dev/null &
+   21  cat > download_ranges.py <<'PY'
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import subprocess,time,json
+url='https://github.com/lrj-666930/ai206-scene-flow/releases/download/fastnsf-reproduce-20261213/FastNSF_G3.zip'
+size=121883314
+parts=Path('assets/g3_parts');parts.mkdir(exist_ok=True)
+def get(i):
+ a=i*size//32;b=(i+1)*size//32-1;p=parts/str(i)
+ r=subprocess.run(['curl','-fLsS','--retry','3','--connect-timeout','20','--max-time','900','--range',f'{a}-{b}',url,'-o',str(p)])
+ assert r.returncode==0 and p.stat().st_size==b-a+1,(i,r.returncode,p.stat().st_size if p.exists() else -1)
+ print('part complete',i,flush=True)
+with ThreadPoolExecutor(max_workers=32) as ex:list(ex.map(get,range(32)))
+with open('assets/FastNSF_G3_parallel.zip','wb') as out:
+ for i in range(32):out.write((parts/str(i)).read_bytes())
+print('COMPLETE',flush=True)
+PY
+
+   22  nohup python -u download_ranges.py > evidence/download_parallel.log 2>&1 < /dev/null &
+   23  tail -12 evidence/install_gpu_first.log; tail -4 evidence/clone_osf_retry.log; ls -lh assets
+   24  tail -8 evidence/download_parallel.log; tail -c 120 evidence/download_demo_mirror.log; tail -10 evidence/install_gpu_first.log; tail -3 evidence/clone_osf_retry.log; ls -lh assets/g3_parts | tail -5
+   25  cd /root/autodl-tmp/fresh_verify_20261217; history > evidence/commands_session.txt; git -C repo status --short; find repo -iname '*rubric*' -o -iname '*评分*'; ls -lh assets; tail -3 evidence/install_gpu_first.log; tail -3 evidence/clone_osf_retry.log; du -sh assets/g3_parts; date -Is
+   26  git -C repo diff --numstat | head -5; git -C repo diff -- reproduction/run_history.py | head -35; git config --show-origin --get core.autocrlf; git -C repo status --porcelain > evidence/initial_checkout_status.txt; nohup curl -fL --retry 4 --max-time 600 https://codeload.github.com/KTH-RPL/OpenSceneFlow/tar.gz/72d2672a5dc74023a63849204c76c4d223734ff4 -o assets/osf.tar.gz > evidence/download_osf.log 2>&1 < /dev/null &
+   27  date -Is; du -sh assets/g3_parts; tail -4 evidence/install_gpu_first.log; tail -c 120 evidence/download_demo_mirror.log; tail -c 180 evidence/download_osf.log; ls -lh assets | head
+   28  cd /root/autodl-tmp/fresh_verify_20261217; mkdir -p OSF; tar -xzf assets/osf.tar.gz -C OSF --strip-components=1; cat > run_cpu_first.sh <<'SH'
+#!/usr/bin/env bash
+set -eu
+cd /root/autodl-tmp/fresh_verify_20261217
+while ! grep -q '^COMPLETE' evidence/download_parallel.log; do sleep 15; done
+while kill -0 2042 2>/dev/null; do sleep 15; done
+python -m zipfile -t assets/FastNSF_G3_parallel.zip
+mkdir -p G3
+python -m zipfile -e assets/FastNSF_G3_parallel.zip G3
+find G3 -maxdepth 3 -type f | head -30
+date -Is
+ENTRY=$(find G3 -name one_click.py | head -1)
+env_cpu/bin/python "$ENTRY" --current-env --zip "$PWD/assets/demo-data-v2.zip"
+date -Is
+SH
+
+   29  nohup bash run_cpu_first.sh > evidence/cpu_first.log 2>&1 < /dev/null &
+   30  git -C repo -c core.autocrlf=false diff --numstat | head -3; tail -5 evidence/install_gpu_first.log
+   31  sed -n '1,120p' repo/experiments/g3-heldout-av2-20261216/verify_cpu.py; cat repo/experiments/g3-heldout-av2-20261216/freeze.json | head -25; du -sh assets/g3_parts; tail -3 evidence/download_parallel.log; tail -c 100 evidence/download_demo_mirror.log; tail -4 evidence/install_gpu_first.log
+   32  python -c "import torch; print('capability',torch.cuda.get_device_capability()); print('visible CPUs',len(__import__('os').sched_getaffinity(0)))"; nohup curl -fL --retry 4 --max-time 900 https://github.com/lrj-666930/ai206-scene-flow/releases/download/g3-heldout-av2-20261216/G3_predictions.zip -o assets/G3_predictions.zip > evidence/download_heldout_predictions.log 2>&1 < /dev/null &
+   33  nohup curl -fL --retry 4 --max-time 900 https://github.com/lrj-666930/ai206-scene-flow/releases/download/g3-heldout-av2-20261216/G3_decisions.zip -o assets/G3_decisions.zip > evidence/download_heldout_decisions.log 2>&1 < /dev/null &
+   34  nohup curl -fL --retry 4 --max-time 600 https://argoverse.s3.us-east-1.amazonaws.com/tasks/3d_scene_flow/zips/val-masks.zip -o assets/val-masks.zip > evidence/download_masks.log 2>&1 < /dev/null &
+   35  date -Is; du -sh assets/g3_parts; tail -4 evidence/download_parallel.log; tail -c 110 evidence/download_demo_mirror.log; tail -3 evidence/install_gpu_first.log; ls -lh assets/G3* assets/val-masks*; tail -3 evidence/cpu_first.log; df -h /root/autodl-tmp
+   36  cd /root/autodl-tmp/fresh_verify_20261217; mkdir -p archive_checks; cp -a repo/experiments/fastnsf-graph-controls-20261213 archive_checks/graph_controls; nohup env_cpu/bin/python archive_checks/graph_controls/verify_ctrl.py archive_checks/graph_controls > evidence/graph_archive_integrity.log 2>&1 < /dev/null &
+   37  head -70 repo/reproduction/table10_cpu/evaluate.py; tail -8 evidence/graph_archive_integrity.log; du -sh /root/.cache/pip 2>/dev/null; ps -eo pid,etime,comm | grep -E 'pip|curl|python' | tail -12
+   38  cat > setup_score.sh <<'SH'
+#!/usr/bin/env bash
+set -eu
+cd /root/autodl-tmp/fresh_verify_20261217
+conda create -y -p "$PWD/env_score" python=3.12
+env_score/bin/python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+env_score/bin/python -m pip install numpy==1.26.4 h5py==3.16.0 av2==0.2.1 pandas==2.2.3 scipy==1.15.3 pyarrow==17.0.0 tabulate==0.10.0 rich==15.0.0 opencv-python==4.11.0.86
+SH
+
+   39  nohup bash setup_score.sh > evidence/setup_score_first.log 2>&1 < /dev/null &
+   40  tail -8 evidence/graph_archive_integrity.log; du -sh assets/g3_parts; tail -c 100 evidence/download_demo_mirror.log; tail -3 evidence/download_parallel.log
+   41  date -Is; tail -8 evidence/download_parallel.log; du -sh assets/g3_parts; tail -c 100 evidence/download_demo_mirror.log; tail -4 evidence/setup_score_first.log; tail -4 evidence/install_gpu_first.log; tail -4 evidence/cpu_first.log; ls -lh assets/G3_predictions.zip assets/val-masks.zip
+   42  python - <<'PY'
+from pathlib import Path
+n=121883314
+for i in range(32):
+ p=Path('assets/g3_parts')/str(i); expect=(i+1)*n//32-i*n//32
+ if not p.exists() or p.stat().st_size!=expect: print(i,p.stat().st_size if p.exists() else 0,'/',expect)
+PY
+
+   43  head -50 repo/experiments/g3-heldout-av2-20261216/bench.py; sed -n '1,100p' OSF/dataprocess/extract_av2.py; head -45 repo/experiments/fastnsf-graph-controls-20261213/verify_ctrl.py
+   44  ps -p 2121 -o pid,etime; tail -5 evidence/download_parallel.log; python - <<'PY'
+from pathlib import Path
+for i in [13,15,25]:
+ p=Path('assets/g3_parts')/str(i); print(i,p.stat().st_size if p.exists() else 0)
+PY
+
+   45  cat > retry_missing.py <<'PY'
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import subprocess
+n=121883314
+url='https://github.com/lrj-666930/ai206-scene-flow/releases/download/fastnsf-reproduce-20261213/FastNSF_G3.zip'
+def get(i):
+ a=i*n//32;b=(i+1)*n//32-1
+ subprocess.run(['curl','-fLsS','--retry','10','--retry-all-errors','--connect-timeout','20','--max-time','900','--range',f'{a}-{b}',url,'-o',f'assets/g3_parts/{i}'],check=True)
+with ThreadPoolExecutor(max_workers=3) as ex:list(ex.map(get,[13,15,25]))
+PY
+
+   46  nohup python retry_missing.py > evidence/retry_missing.log 2>&1 < /dev/null &
+   47  cat > assemble.py <<'PY'
+from pathlib import Path
+import time
+n=121883314
+while True:
+ paths=[Path('assets/g3_parts')/str(i) for i in range(32)]
+ if all(p.exists() and p.stat().st_size==(i+1)*n//32-i*n//32 for i,p in enumerate(paths)):break
+ time.sleep(15)
+with open('assets/FastNSF_G3_parallel.zip','wb') as f:
+ for p in paths:f.write(p.read_bytes())
+with open('evidence/download_parallel.log','a') as f:f.write('\nCOMPLETE\n')
+PY
+
+   48  nohup python assemble.py > evidence/assemble.log 2>&1 < /dev/null &
+   49  stty cols 240 rows 60; date -Is; tail -5 evidence/download_parallel.log; du -sh assets/g3_parts; tail -c 100 evidence/download_demo_mirror.log; tail -4 evidence/install_gpu_first.log; tail -5 evidence/setup_score_first.log; tail -5 evidence/retry_missing.log; tail -3 evidence/cpu_first.log
+   50  git -C repo -c core.autocrlf=false config --show-origin --get-regexp 'core.autocrlf|core.eol|core.attributesfile'; find repo -name .gitattributes -print; python - <<'PY'
+from pathlib import Path
+n=121883314
+print('incomplete',[(i,p.stat().st_size if p.exists() else 0) for i in range(32) if not (p:=Path('assets/g3_parts')/str(i)).exists() or p.stat().st_size!=(i+1)*n//32-i*n//32])
+PY
+
+   51  tail -c 120 evidence/download_heldout_predictions.log; tail -c 100 evidence/download_masks.log
+   52  cat > fetch_release.py <<'PY'
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import subprocess,sys
+url,size,name=sys.argv[1],int(sys.argv[2]),sys.argv[3]
+parts=Path('assets')/(name+'.parts');parts.mkdir(exist_ok=True)
+def get(i):
+ a=i*size//16;b=(i+1)*size//16-1;p=parts/str(i)
+ if p.exists() and p.stat().st_size==b-a+1:return
+ subprocess.run(['curl','-fLsS','--retry','12','--retry-all-errors','--connect-timeout','20','--max-time','1200','--range',f'{a}-{b}',url,'-o',str(p)],check=True)
+ assert p.stat().st_size==b-a+1,(i,p.stat().st_size)
+ print(i,'complete',flush=True)
+with ThreadPoolExecutor(max_workers=16) as ex:list(ex.map(get,range(16)))
+with open('assets/'+name,'wb') as f:
+ for i in range(16):f.write((parts/str(i)).read_bytes())
+print('COMPLETE',flush=True)
+PY
+
+   53  curl -s --max-time 20 https://api.github.com/repos/lrj-666930/ai206-scene-flow/releases/tags/g3-heldout-av2-20261216 > evidence/release_heldout.json; python -c "import json;print([(x['name'],x['size']) for x in json.load(open('evidence/release_heldout.json'))['assets']])"
+   54  kill 2381; nohup python -u fetch_release.py https://github.com/lrj-666930/ai206-scene-flow/releases/download/g3-heldout-av2-20261216/G3_predictions.zip 60149355 G3_predictions.zip > evidence/download_heldout_parallel.log 2>&1 < /dev/null &
+   55  tail -8 evidence/setup_score_first.log; tail -4 evidence/install_gpu_first.log; tail -8 evidence/download_parallel.log; tail -3 evidence/cpu_first.log; python -m zipfile -t assets/demo-data-v2.zip > evidence/demo_zip_crc.log 2>&1 &
+   56  date -Is; tail -6 evidence/download_parallel.log; tail -3 evidence/retry_missing.log; tail -5 evidence/cpu_first.log; tail -5 evidence/setup_score_first.log; tail -4 evidence/install_gpu_first.log; cat evidence/demo_zip_crc.log; sha256sum assets/val-masks.zip
+   57  python - <<'PY'
+from pathlib import Path
+n=121883314
+print([(i,p.stat().st_size if p.exists() else 0) for i in range(32) if not (p:=Path('assets/g3_parts')/str(i)).exists() or p.stat().st_size!=(i+1)*n//32-i*n//32])
+PY
+
+   58  ls -lh assets/G3_predictions.zip.parts | tail -4; tail -3 evidence/download_heldout_parallel.log; tail -8 evidence/setup_score_first.log; git -C repo check-attr -a -- reproduction/run_history.py; git -C repo show HEAD:reproduction/run_history.py | tail -c 25 | od -An -t x1
+   59  cd /root/autodl-tmp/fresh_verify_20261217; nvidia-smi -q > evidence/gpu_info.txt; env_cpu/bin/python -m pip freeze > evidence/requirements_cpu.txt; cp run_cpu_first.sh setup_score.sh evidence/; cat > evidence/status_initial.json <<'JSON'
+{"source_commit":"9f7470114647372a6e3b69b0299bbb0c1eb0070d","gpu_runs_completed":0,"archived_predictions_rescored":0,"historical_record_integrity":{"graph_controls_runs":620,"passed":true,"new_metric_computation":false},"first_failure":"Graph control subdirectory README uses unavailable old absolute interpreter path; exit 127","data_zip_crc":"passed","official_val_masks_sha256":"ad1aaaa1d501a91c0752e4c93d2ca8bbcf021863632e465a126a97f86a27eb95"}
+JSON
+
+   60  history > evidence/commands_session.txt; date -Is; tail -4 evidence/install_gpu_first.log

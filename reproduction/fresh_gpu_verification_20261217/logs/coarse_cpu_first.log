@@ -1,0 +1,28 @@
+AUDITED_PREDICTIONS 250
+AUDITED_PREDICTIONS 500
+AUDITED_PREDICTIONS 750
+AUDITED_PREDICTIONS 1000
+AUDITED_PREDICTIONS 1250
+AUDITED_PREDICTIONS 1500
+AUDITED_PREDICTIONS 1750
+AUDITED_PREDICTIONS 2000
+{
+  "status": "passed",
+  "predictions": 2068,
+  "stages": {
+    "audit_reference": 18,
+    "validate": 336,
+    "diagnose": 36,
+    "evaluate": 1488,
+    "references": 186,
+    "smoke": 4
+  },
+  "frame_pairs": 39,
+  "source_indices_full_cloud": true,
+  "all_flows_finite": true,
+  "exported_best_steps_match": true,
+  "all_GT_metrics_recomputed": true,
+  "max_EPE_cpu_gpu_difference_m": 3.3527612686157227e-07,
+  "tolerance_m": 1e-05,
+  "audited_archive_sha256": "9737fb06d18cdd617ea7030c9ef164760627993369bf62d11aee2126472d154a"
+}

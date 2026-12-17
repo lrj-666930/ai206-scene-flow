@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "main_predictions": 620,
+  "heldout_predictions": 180,
+  "preserved_partial_budget_runs": 138,
+  "original_results_modified": false
+}

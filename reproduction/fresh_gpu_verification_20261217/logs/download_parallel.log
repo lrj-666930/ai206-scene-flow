@@ -1,0 +1,76 @@
+curl: (28) Connection timeout after 20001 ms
+curl: (28) Connection timeout after 20001 ms
+curl: (28) Connection timeout after 20001 ms
+curl: (28) Connection timeout after 20001 ms
+curl: (28)c uCroln:n e(c2t8i)o nC otninmeecotuito na fttiemre o2u0t0 0a0f tmesr
+ 20001 ms
+curl: (28) Connection timeout after 20001 ms
+curl: (28) Connection timeout after 20000 ms
+curl: (28) Connection timeout after 20001 ms
+curl: (28) Connection timeout after 20000 ms
+curl: (28) Connection timeout after 20001 ms
+curl: (28) Connection timeout after 20001 ms
+curl: (28) Connection timeout after 20000 ms
+ccuurrll::  ((2288))  CCoonnnneeccttiioonn  ttiimmeeoouutt  aafftteerr  2200000011  mmss
+
+curl: (28) Connection timeout after 20001 ms
+curl: (28) Connection timeout after 20001 ms
+curl: (28) Connection timeout after 20000 ms
+curl: (28) Connection timeouctu ralf:t e(r2 82)0 0C0o0n nmesc
+tion timeout after 20001 ms
+curl: (28) Connection timeout after 20001 ms
+curl: (28) Connection timeout after 20001 ms
+curl: (28) Connection timeout after 20001 ms
+part complete 5
+part complete 8
+part complete 9
+part complete 19
+part complete 26
+part complete 24
+part complete 23
+part complete 29
+part complete 27
+part complete 17
+part complete 18
+part complete 12
+part complete 7
+part complete 4
+part complete 1
+part complete 10
+part complete 28
+part complete 2
+part complete 11
+part complete 22
+part complete 6
+part complete 3
+part complete 0
+part complete 14
+part complete 16
+part complete 20
+part complete 21
+part complete 30
+part complete 31
+Traceback (most recent call last):
+  File "/root/autodl-tmp/fresh_verify_20261217/download_ranges.py", line 12, in <module>
+    with ThreadPoolExecutor(max_workers=32) as ex:list(ex.map(get,range(32)))
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/fresh_verify_20261217/download_ranges.py", line 10, in get
+    assert r.returncode==0 and p.stat().st_size==b-a+1,(i,r.returncode,p.stat().st_size if p.exists() else -1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (13, 28, -1)
+
+COMPLETE

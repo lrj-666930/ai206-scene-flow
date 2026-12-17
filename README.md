@@ -1,3 +1,11 @@
+# 助教从零复现入口
+
+[全新 GPU 独立验证、运行命令与证据](reproduction/fresh_gpu_verification_20261217/README.md) · [报告表图复现索引](reproduction/fresh_gpu_verification_20261217/report_index.csv)
+
+入口分别标明文件完整性检查、归档预测的 CPU 指标复算与新 GPU 模型运行。历史耗时与新设备耗时分开保存；请以证据目录中的逐项状态判断完成范围。
+
+---
+
 # 最终方法 G3 · 一键复现
 
 **独立场景验证（3 个新场景）**　[CPU 一键复核](experiments/g3-heldout-av2-20261216/CPU.md) · [预测与决策下载](https://github.com/lrj-666930/ai206-scene-flow/releases/tag/g3-heldout-av2-20261216) · [实测结果](experiments/g3-heldout-av2-20261216/results/summary.csv) · [GPU 重跑](experiments/g3-heldout-av2-20261216/README.md)
@@ -114,3 +122,4 @@ FastNSF 逐对拟合神经运动场，通过目标点云的距离变换计算几
 
 
 [双车互补基线对照](docs/seflow/results/vehicle-comparison/README.md) · 对同一批计分点复算归档预测，SeFlow 在车辆 81 和 52 上的 EPE 分别为 0.244 m 和 0.125 m。结论限于这两个 FastNSF 失败案例，两组结果均来自归档。
+

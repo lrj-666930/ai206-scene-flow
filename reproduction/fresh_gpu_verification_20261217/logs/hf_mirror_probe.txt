@@ -1,0 +1,66 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0  1084    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+  0  1084    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+
+  0 1297M    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
+  0 1297M    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
+HTTP/2 302 
+access-control-allow-origin: https://huggingface.co
+access-control-expose-headers: X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy
+access-control-max-age: 86400
+alt-svc: clear
+cache-control: no-store
+content-type: text/plain; charset=utf-8
+cross-origin-opener-policy: same-origin
+date: Thu, 17 Dec 2026 06:20:41 GMT
+link: <https://huggingface.co/api/models/kin-zhang/OpenSceneFlow/xet-read-token/e16957f1b6093c912c7f90844b8a023e419145ff>; rel="xet-auth", <https://cas-server.xethub.hf.co/v1/reconstructions/0529718ce343109fe7c279d3372e8529622add8e9e7c9a1e93c1106668e5a569>; rel="xet-reconstruction-info"
+location: https://cas-bridge.xethub.hf.co/xet-bridge-us/673b52858a71c90d8bfbad0e/0529718ce343109fe7c279d3372e8529622add8e9e7c9a1e93c1106668e5a569?[query-redacted]
+ratelimit: "resolvers";r=33875;t=94
+ratelimit-policy: "fixed window";"resolvers";q=100000;w=300
+referrer-policy: strict-origin-when-cross-origin
+server: nginx
+strict-transport-security: max-age=31536000
+vary: Origin, Accept
+vary: Accept, Sec-Fetch-Mode, Sec-Fetch-Dest, Sec-Fetch-Site
+via: 1.1 Caddy
+via: 1.1 Caddy
+via: 2.0 Caddy
+via: 1.1 c53ea9ac133c11d00dcd94dcb2a8b5ac.cloudfront.net (CloudFront)
+x-amz-cf-id: 4R9TjpuhBAV0ye3ZjA7PwortE57drK06RC7Pl6ZS9lbmdGjvVufjjg==
+x-amz-cf-pop: LAX53-P4
+x-cache: Miss from cloudfront
+x-hf-cache: MISS
+x-hf-warning: egress-limits; You have used a large amount of egress over the last 30 days. To protect our platform health, once you reach your account's max quota, your downloads will be throttled or blocked. If you regularly need more, you may consider upgrading your current user or organization plan to benefit from higher allowances.
+x-hub-cache: MISS
+x-linked-etag: "3badf12ab2c6dbaf3094b1b2718736d9a101152bcabfea6736cbd26d970be5d2"
+x-linked-size: 1360464444
+x-powered-by: huggingface-moon
+x-repo-commit: e16957f1b6093c912c7f90844b8a023e419145ff
+x-request-id: Root=1-6b237f39-2755133b754dff2342a64416
+x-xet-hash: 0529718ce343109fe7c279d3372e8529622add8e9e7c9a1e93c1106668e5a569
+content-length: 1084
+
+HTTP/1.1 200 OK
+Content-Type: application/zip
+Content-Length: 1360464444
+Connection: keep-alive
+Content-Disposition: inline; filename*=UTF-8''demo-data-v2.zip; filename="demo-data-v2.zip";
+Cache-Control: public, max-age=31536000
+ETag: "0529718ce343109fe7c279d3372e8529622add8e9e7c9a1e93c1106668e5a569"
+Accept-Ranges: bytes
+access-control-allow-credentials: true
+access-control-expose-headers: accept-ranges,content-range,content-type,content-disposition,etag,x-cache
+x-request-id: 01MA1AHZ2J0X6TDHMNGEPWFFD7
+Date: Thu, 17 Dec 2026 06:20:42 GMT
+Vary: origin,access-control-request-method,access-control-request-headers
+X-Cache: Miss from cloudfront
+Via: 1.1 f9a5fa5e52d164963ff89d3e6c0df274.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: HKG1-P2
+X-Amz-Cf-Id: P0Q-G3kGxK3DzfmOzzL4wf7dijbg0KFDSObWrgFb05iWejOheZS8LQ==
+Content-Security-Policy: default-src 'none'; media-src 'self'; sandbox allow-same-origin
+Strict-Transport-Security: max-age=31536000
+

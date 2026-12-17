@@ -1,0 +1,5 @@
+A A_CG interval -0.5002620353122644 -0.39455727393337114 time ratio 0.4316585629936583 EPE delta pct 0.0
+B500 B500_CG interval -2.611920883642879 -2.56875152717574 time ratio 0.33341153583204575 EPE delta pct 0.0
+A_CG G3 interval 0.46630818816753866 0.7211752010274428 time ratio 2.7447170608717077 EPE delta pct -44.54571472033061
+B500_CG G3 interval -0.48811975363163174 -0.23376220157527236 time ratio 0.7204095878388423 EPE delta pct 14.603901645697203
+{'verified': True, 'runs': 620, 'smoke': 6, 'regressions': 248, 'recovered': 13, 'recoverable': 19, 'archive_sha256': '003c2268528cfbdaffe056ac395c83e61669f7cc5769fad2ad70eaf05e00dc3d', 'audit': {'status': 'passed', 'predictions': 620, 'full_source_indices': True, 'all_finite': True, 'all_GT_metrics_recomputed': True, 'max_cpu_gpu_EPE_difference_m': 2.7939677238464355e-07, 'timing_repeats_adaptive': 2, 'timing_repeats_reference': 2, 'identical_repeated_flows': True}}
