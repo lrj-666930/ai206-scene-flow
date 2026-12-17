@@ -1,0 +1,25 @@
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+Collecting gdown
+  Downloading gdown-6.5.2-py3-none-any.whl (51 kB)
+Collecting beautifulsoup4 (from gdown)
+  Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+Requirement already satisfied: filelock in ./env_score/lib/python3.12/site-packages (from gdown) (4.6.1)
+Collecting requests[socks] (from gdown)
+  Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Requirement already satisfied: tqdm in ./env_score/lib/python3.12/site-packages (from gdown) (4.70.1)
+Collecting urllib3 (from gdown)
+  Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+Collecting soupsieve>=1.6.1 (from beautifulsoup4->gdown)
+  Downloading soupsieve-4.1.5-py3-none-any.whl (62 kB)
+Requirement already satisfied: typing-extensions>=4.0.0 in ./env_score/lib/python3.12/site-packages (from beautifulsoup4->gdown) (4.16.0)
+Collecting charset_normalizer<4,>=2 (from requests[socks]->gdown)
+  Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+Collecting idna<4,>=2.5 (from requests[socks]->gdown)
+  Downloading idna-3.22-py3-none-any.whl (70 kB)
+Requirement already satisfied: certifi>=2023.5.7 in ./env_score/lib/python3.12/site-packages (from requests[socks]->gdown) (2026.11.20)
+Collecting PySocks!=1.5.7,>=1.5.6 (from requests[socks]->gdown)
+  Downloading PySocks-1.7.1-py3-none-any.whl (16 kB)
+Installing collected packages: urllib3, soupsieve, PySocks, idna, charset_normalizer, requests, beautifulsoup4, gdown
+
+Successfully installed PySocks-1.7.1 beautifulsoup4-4.15.0 charset_normalizer-3.5.3 gdown-6.5.2 idna-3.22 requests-2.34.2 soupsieve-4.1.5 urllib3-2.8.1
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.

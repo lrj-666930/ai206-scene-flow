@@ -1,0 +1,4 @@
+experiment,start_time,end_time,wall_seconds,scope
+main,2026-12-17T14:41:50.821347+08:00,2026-12-17T14:56:19.223524+08:00,868.4021775722504,driver progress timeline; see original logs for full launch/setup boundaries
+budget,2026-12-17T20:23:01.853178+08:00,2026-12-17T20:48:03.548113+08:00,1501.6949350833893,driver progress timeline; see original logs for full launch/setup boundaries
+heldout,2026-12-17T15:19:00+08:00,2026-12-17T15:23:13+08:00,253,"launch, warmup, formal measurement, score and audit"

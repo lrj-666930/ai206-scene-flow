@@ -80,7 +80,7 @@ python check_coarse.py /path/to/parts
 建议独立 Python 3.12 环境、Git、Bash、支持 CUDA 12.8 的驱动与编译工具链、C++ 编译器。先完成一键数据准备并激活环境。仅加载可信且校验通过的模型。63 份距离场解压后约 16.53 GB，另留空间给输出。
 
 ```bash
-python -m pip install -r requirements-train.txt matplotlib==3.10.5 ninja setuptools wheel
+python -m pip install -r requirements-train.txt matplotlib==3.10.5 ninja setuptools==69.5.1 wheel
 python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
 python -m pip install FastGeodis==1.0.5 --no-build-isolation --no-deps
 python runtime/FastNSF/rerun_gpu.py --check-inputs
@@ -108,3 +108,8 @@ python run_history.py threshold
 ```
 
 依次对应车身重叠诊断、重新生成长轨迹并训练和评估 A～E、M0～M4、少点粗算再全点精修、64/32、24/12、首次 160 后续 80 等窗口对照、提高追加门槛。使用冻结划分的 24 个训练、8 个验证、31 个测试帧对。原历史脚本中的服务器路径由入口替换，旧账号无需使用。新入口已完成本地 CPU 核验和输入检查，尚未在全新 GPU 环境完整重测。
+
+### 全新环境验证发现的构建依赖
+
+FastGeodis 1.0.5 的构建脚本导入 `pkg_resources`。未固定 setuptools 时，全新环境可能安装到已移除该模块的版本，导致构建失败。上面的命令固定为本次独立干净环境实际验证过的 `setuptools==69.5.1`。原始失败日志、修复后的第二次干净环境验证和 GPU 结果见 [全新环境验证](fresh_gpu_verification_20261217/README.md)。这项修复不改变优化器、模型、停止规则或评价器。
+

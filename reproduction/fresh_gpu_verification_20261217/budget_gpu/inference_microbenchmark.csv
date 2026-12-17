@@ -1,0 +1,5 @@
+﻿model,mean_inference_us,calls,note
+M1_160,158.28318744897842,2500,"Same shared model; benchmark measured once, not independent per-schedule speed"
+M1_120,158.28318744897842,2500,"Same shared model; benchmark measured once, not independent per-schedule speed"
+M1_80,158.28318744897842,2500,"Same shared model; benchmark measured once, not independent per-schedule speed"
+M1_160_80,158.28318744897842,2500,"Same shared model; benchmark measured once, not independent per-schedule speed"

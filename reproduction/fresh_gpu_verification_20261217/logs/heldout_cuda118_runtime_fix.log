@@ -1,0 +1,61 @@
+Channels:
+ - nvidia
+ - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+ - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free
+ - https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/pytorch
+ - defaults
+Platform: linux-64
+Collecting package metadata (repodata.json): ...working... done
+Solving environment: ...working... done
+
+## Package Plan ##
+
+  environment location: /root/autodl-tmp/fresh_verify_20261217/cuda118
+
+  added / updated specs:
+    - cuda-cudart=11.8
+    - cuda-version=11.8
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    cuda-cudart-11.8.89        |                0         197 KB  nvidia
+    cuda-version-11.8          |       hcce14f8_3          20 KB  https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+    ------------------------------------------------------------
+                                           Total:         217 KB
+
+The following packages will be REMOVED:
+
+  cuda-cccl_linux-64-13.3.3.4.1-0
+  cuda-cudart_linux-64-13.3.29-h32d0467_0
+
+The following packages will be SUPERSEDED by a higher-priority channel:
+
+  cuda-version         nvidia::cuda-version-13.3-hcbadf70_4 --> anaconda/pkgs/main::cuda-version-11.8-hcce14f8_3 
+
+The following packages will be DOWNGRADED:
+
+  cuda-cudart                            13.3.29-h159e8ec_0 --> 11.8.89-0 
+
+
+
+Downloading and Extracting Packages: ...working... done
+Preparing transaction: ...working... done
+Verifying transaction: ...working... done
+Executing transaction: ...working... done
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+Collecting FastGeodis==1.0.4
+  Using cached http://mirrors.aliyun.com/pypi/packages/b3/c4/991423bda0cbafd59a54442baf9e09f20d8010841cbb1052622e78bf4161/FastGeodis-1.0.4.tar.gz (42 kB)
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: FastGeodis
+  Building wheel for FastGeodis (pyproject.toml): started
+  Building wheel for FastGeodis (pyproject.toml): finished with status 'done'
+  Created wheel for FastGeodis: filename=FastGeodis-1.0.4-cp38-cp38-linux_x86_64.whl size=317840 sha256=099a15552b0e03683c844bb91362707317eaad8db2dfd7a385b338dc7cc1e46c
+  Stored in directory: /root/.cache/pip/wheels/be/c2/0f/a0f48cf6efc31caa99259e5781f03e55111bd32c052e25503d
+Successfully built FastGeodis
+Installing collected packages: FastGeodis
+Successfully installed FastGeodis-1.0.4
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.

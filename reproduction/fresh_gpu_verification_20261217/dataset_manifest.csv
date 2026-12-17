@@ -1,0 +1,4 @@
+file,sha256,source
+argoverse.zip,8bd0759fbf1847df729bdfb464b8aac58e1f0b41543b598f5683cc5380c445c5,作者公开Google Drive
+seflow_best.ckpt,9040ff180e925a8b0215a08ec470b97c6197aa8ceddf0f65f56932506b5ea9aa,Zenodo 13744999
+demo_scene.h5,5491a6c2d7f6890ec50962c60d3cae4bded1a0c8b7505329ab61b8a92e39c947,OpenSceneFlow 固定版本 demo

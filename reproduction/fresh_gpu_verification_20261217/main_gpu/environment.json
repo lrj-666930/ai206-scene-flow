@@ -1,0 +1,41 @@
+{
+  "gpu": "NVIDIA vGPU-48GB",
+  "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+  "cuda": "12.8",
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "numpy": "2.3.2",
+    "h5py": "3.16.0",
+    "FastGeodis": "1.0.5",
+    "scikit-learn": "1.9.1"
+  },
+  "source": {
+    "accelerated.py": "e9c559784cdb9fb781d2123eeddf0792646ea577b2b2b22dcdd252964cf82698",
+    "baseline_adaptive.py": "d2a5553cc23f3849e01de47105192ac0543aada99ee8f947463ec74c09e8d9a2",
+    "check_gpu.py": "c08f01325d4d12d3e202afce033b5417065cd7e13579e96bb9b4a885d5566900",
+    "controls.py": "2c95932038482046438089516fec2f6ab81ec8355bde78fbd7df651d954f4dd0",
+    "core.py": "4ee736a8b22242f714660d9075f5e6c6f26820aade7129b357a9d6d6dc8293c1",
+    "engine.py": "2294c192f0998466da046648020de38bc1df9adb98c6ec88bbee33081e391e04",
+    "run_controls.py": "3a8952e5d924fa7d1315e1f39aa445fe20396ab3f4fc974d9f52f71091969ff3",
+    "run_gpu.py": "635517b701d19ba9151f0166126e72e71f54c129de0b47b71c88651fb1e4dded",
+    "split_original.json": "32fba0727884a941d63b4499b10dea5abdbe7e2509d0137d29d11d286f4553cd",
+    "test_cpu_only.py": "191eacfdbea0d02c82b05d1ccde4f02945ff7c78e393821d17d7a03ce8bca741",
+    "upstream/fastnsf.py": "17b06b0156e11ae75a2a7120777d6cd64a3c465a30aceb9a548a98dc045dccaa",
+    "upstream/nsfp_module.py": "b1db7a31a0d0576576a72d27b1dd57482c984025889f329a63e1f410a3666c4d"
+  },
+  "model": "92364f21d68e47b24f6982cd81f74c4d734cc84bc95ca1484be0ffff0ab4142c",
+  "data": "/root/autodl-tmp/fresh_verify_20261217/gpu_first_runtime/FastNSF/data",
+  "source_path": "/root/autodl-tmp/fresh_verify_20261217/gpu_first_runtime/FastNSF/source",
+  "seeds": [
+    42069,
+    42070
+  ],
+  "repeats": 2,
+  "methods": [
+    "A",
+    "A_CG",
+    "B500",
+    "B500_CG",
+    "G3"
+  ]
+}

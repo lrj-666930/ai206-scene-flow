@@ -1,0 +1,26 @@
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+Collecting setuptools==69.5.1
+  Downloading setuptools-69.5.1-py3-none-any.whl (894 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 894.6/894.6 kB 445.2 kB/s  0:00:01
+Installing collected packages: setuptools
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 84.2.1
+    Uninstalling setuptools-84.2.1:
+      Successfully uninstalled setuptools-84.2.1
+Successfully installed setuptools-69.5.1
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+Collecting FastGeodis==1.0.5
+  Using cached FastGeodis-1.0.5.tar.gz (42 kB)
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: FastGeodis
+  Building wheel for FastGeodis (pyproject.toml): started
+  Building wheel for FastGeodis (pyproject.toml): still running...
+  Building wheel for FastGeodis (pyproject.toml): finished with status 'done'
+  Created wheel for FastGeodis: filename=FastGeodis-1.0.5-cp312-cp312-linux_x86_64.whl size=332431 sha256=f30ec3612e3c1f6121e5329f0b2c87a40f590dc52ff99c87c8b213754d5c8d76
+  Stored in directory: /root/.cache/pip/wheels/43/62/69/6a92ed9533efd8de51a131f676688538098091417298a13787
+Successfully built FastGeodis
+Installing collected packages: FastGeodis
+Successfully installed FastGeodis-1.0.5
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.

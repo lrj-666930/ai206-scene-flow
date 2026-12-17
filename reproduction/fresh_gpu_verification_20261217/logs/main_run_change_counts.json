@@ -1,0 +1,37 @@
+{
+  "A_CG": {
+    "runs": 124,
+    "steps_changed": 122,
+    "best_step_changed": 122,
+    "controller_calls_changed": 0,
+    "quality_changed": 124
+  },
+  "A": {
+    "runs": 124,
+    "steps_changed": 122,
+    "best_step_changed": 122,
+    "controller_calls_changed": 0,
+    "quality_changed": 124
+  },
+  "B500_CG": {
+    "runs": 124,
+    "steps_changed": 0,
+    "best_step_changed": 122,
+    "controller_calls_changed": 0,
+    "quality_changed": 124
+  },
+  "B500": {
+    "runs": 124,
+    "steps_changed": 0,
+    "best_step_changed": 122,
+    "controller_calls_changed": 0,
+    "quality_changed": 124
+  },
+  "G3": {
+    "runs": 124,
+    "steps_changed": 98,
+    "best_step_changed": 124,
+    "controller_calls_changed": 52,
+    "quality_changed": 124
+  }
+}

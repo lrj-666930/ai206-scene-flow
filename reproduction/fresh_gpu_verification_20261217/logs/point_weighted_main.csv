@@ -1,0 +1,11 @@
+source,model,combinations,scored_observations,point_weighted_residual_EPE_m,mask
+archive,A_CG,62,1828150,0.09005165331183006,original check_cpu.truth scoring mask
+archive,A,62,1828150,0.09005165331183006,original check_cpu.truth scoring mask
+archive,B500_CG,62,1828150,0.05806855818202346,original check_cpu.truth scoring mask
+archive,B500,62,1828150,0.05806855818202346,original check_cpu.truth scoring mask
+archive,G3,62,1828150,0.06135101653467104,original check_cpu.truth scoring mask
+fresh_gpu,A_CG,62,1828150,0.1017242280732213,original check_cpu.truth scoring mask
+fresh_gpu,A,62,1828150,0.1017242280732213,original check_cpu.truth scoring mask
+fresh_gpu,B500_CG,62,1828150,0.057627510730601156,original check_cpu.truth scoring mask
+fresh_gpu,B500,62,1828150,0.057627510730601156,original check_cpu.truth scoring mask
+fresh_gpu,G3,62,1828150,0.05799603976879958,original check_cpu.truth scoring mask

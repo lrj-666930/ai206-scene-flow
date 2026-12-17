@@ -1,0 +1,20 @@
+[
+  {
+    "file": "data/22052525-4f85-3fe8-9d7d-000a9fffce36.h5",
+    "expected": "041b04d45f97139c83215653022efdf8cde36d278747ea1d27e708300042f41f",
+    "new": "041b04d45f97139c83215653022efdf8cde36d278747ea1d27e708300042f41f",
+    "byte_identical": true
+  },
+  {
+    "file": "data/2ff4f798-78d9-3384-87e9-61928aa4cb6d.h5",
+    "expected": "d6eb1062c2ac44bfc3e16cf98c88db3c5082b36d792eb348f919570ee9229a7c",
+    "new": "d6eb1062c2ac44bfc3e16cf98c88db3c5082b36d792eb348f919570ee9229a7c",
+    "byte_identical": true
+  },
+  {
+    "file": "data/9e9bcfb7-601d-3d80-bc12-ef7025174beb.h5",
+    "expected": "31808ad87778df10c42d341d7a1e63409ed5c76d7c1f2c01c0e45b9d3295367d",
+    "new": "31808ad87778df10c42d341d7a1e63409ed5c76d7c1f2c01c0e45b9d3295367d",
+    "byte_identical": true
+  }
+]

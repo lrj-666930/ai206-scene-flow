@@ -1,0 +1,4 @@
+  File "/root/autodl-tmp/fresh_verify_20261217/compare_main.py", line 9
+    assert ']==b['组别']
+                    ^
+SyntaxError: unterminated string literal (detected at line 9)

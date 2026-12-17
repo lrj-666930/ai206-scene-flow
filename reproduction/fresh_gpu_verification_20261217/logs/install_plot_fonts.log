@@ -1,0 +1,83 @@
+Get:1 https://repo.huaweicloud.com/ubuntu jammy InRelease [270 kB]
+Get:2 https://repo.huaweicloud.com/ubuntu jammy-backports InRelease [127 kB]
+Get:3 https://repo.huaweicloud.com/ubuntu jammy-proposed InRelease [279 kB]
+Get:4 https://repo.huaweicloud.com/ubuntu jammy-security InRelease [129 kB]
+Get:5 https://repo.huaweicloud.com/ubuntu jammy-updates InRelease [128 kB]
+Get:6 https://repo.huaweicloud.com/ubuntu jammy/universe Sources [22.0 MB]
+Get:7 https://repo.huaweicloud.com/ubuntu jammy/main Sources [1668 kB]
+Get:8 https://repo.huaweicloud.com/ubuntu jammy/restricted Sources [28.2 kB]
+Get:9 https://repo.huaweicloud.com/ubuntu jammy/multiverse Sources [361 kB]
+Get:10 https://repo.huaweicloud.com/ubuntu jammy/universe amd64 Packages [17.5 MB]
+Get:11 https://repo.huaweicloud.com/ubuntu jammy/main amd64 Packages [1792 kB]
+Get:12 https://repo.huaweicloud.com/ubuntu jammy/restricted amd64 Packages [164 kB]
+Get:13 https://repo.huaweicloud.com/ubuntu jammy/multiverse amd64 Packages [266 kB]
+Get:14 https://repo.huaweicloud.com/ubuntu jammy-backports/main Sources [10.3 kB]
+Get:15 https://repo.huaweicloud.com/ubuntu jammy-backports/universe Sources [14.0 kB]
+Get:16 https://repo.huaweicloud.com/ubuntu jammy-backports/main amd64 Packages [82.9 kB]
+Get:17 https://repo.huaweicloud.com/ubuntu jammy-backports/universe amd64 Packages [35.6 kB]
+Get:18 https://repo.huaweicloud.com/ubuntu jammy-proposed/multiverse Sources [12.4 kB]
+Get:19 https://repo.huaweicloud.com/ubuntu jammy-proposed/restricted Sources [11.9 kB]
+Get:20 https://repo.huaweicloud.com/ubuntu jammy-proposed/universe Sources [20.6 kB]
+Get:21 https://repo.huaweicloud.com/ubuntu jammy-proposed/main Sources [89.4 kB]
+Get:22 https://repo.huaweicloud.com/ubuntu jammy-proposed/main amd64 Packages [921 kB]
+Get:23 https://repo.huaweicloud.com/ubuntu jammy-proposed/multiverse amd64 Packages [20.2 kB]
+Get:24 https://repo.huaweicloud.com/ubuntu jammy-proposed/universe amd64 Packages [61.9 kB]
+Get:25 https://repo.huaweicloud.com/ubuntu jammy-proposed/restricted amd64 Packages [2385 kB]
+Get:26 https://repo.huaweicloud.com/ubuntu jammy-security/multiverse Sources [48.5 kB]
+Get:27 https://repo.huaweicloud.com/ubuntu jammy-security/restricted Sources [104 kB]
+Get:28 https://repo.huaweicloud.com/ubuntu jammy-security/universe Sources [479 kB]
+Get:29 https://repo.huaweicloud.com/ubuntu jammy-security/main Sources [496 kB]
+Get:30 https://repo.huaweicloud.com/ubuntu jammy-security/restricted amd64 Packages [8311 kB]
+Get:31 https://repo.huaweicloud.com/ubuntu jammy-security/multiverse amd64 Packages [110 kB]
+Get:32 https://repo.huaweicloud.com/ubuntu jammy-security/universe amd64 Packages [1382 kB]
+Get:33 https://repo.huaweicloud.com/ubuntu jammy-security/main amd64 Packages [4663 kB]
+Get:34 https://repo.huaweicloud.com/ubuntu jammy-updates/main Sources [787 kB]
+Get:35 https://repo.huaweicloud.com/ubuntu jammy-updates/universe Sources [688 kB]
+Get:36 https://repo.huaweicloud.com/ubuntu jammy-updates/multiverse Sources [56.5 kB]
+Get:37 https://repo.huaweicloud.com/ubuntu jammy-updates/restricted Sources [111 kB]
+Get:38 https://repo.huaweicloud.com/ubuntu jammy-updates/main amd64 Packages [4976 kB]
+Get:39 https://repo.huaweicloud.com/ubuntu jammy-updates/multiverse amd64 Packages [104 kB]
+Get:40 https://repo.huaweicloud.com/ubuntu jammy-updates/restricted amd64 Packages [8613 kB]
+Get:41 https://repo.huaweicloud.com/ubuntu jammy-updates/universe amd64 Packages [1677 kB]
+Fetched 80.9 MB in 11s (7188 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Suggested packages:
+  fonts-noto-cjk-extra
+The following NEW packages will be installed:
+  fonts-noto-cjk
+0 upgraded, 1 newly installed, 0 to remove and 207 not upgraded.
+Need to get 61.2 MB of archives.
+After this operation, 93.2 MB of additional disk space will be used.
+Get:1 https://repo.huaweicloud.com/ubuntu jammy/main amd64 fonts-noto-cjk all 1:20220127+repack1-1 [61.2 MB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 61.2 MB in 8s (7403 kB/s)
+Selecting previously unselected package fonts-noto-cjk.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 48259 files and directories currently installed.)
+Preparing to unpack .../fonts-noto-cjk_1%3a20220127+repack1-1_all.deb ...
+Unpacking fonts-noto-cjk (1:20220127+repack1-1) ...
+Setting up fonts-noto-cjk (1:20220127+repack1-1) ...
+Processing triggers for fontconfig (2.13.1-4.2ubuntu5) ...

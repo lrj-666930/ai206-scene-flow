@@ -1,0 +1,80 @@
+Channels:
+ - nvidia
+ - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+ - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free
+ - https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/pytorch
+ - defaults
+Platform: linux-64
+Collecting package metadata (repodata.json): ...working... done
+Solving environment: ...working... done
+
+## Package Plan ##
+
+  environment location: /root/autodl-tmp/fresh_verify_20261217/cuda118
+
+  added / updated specs:
+    - cuda-cudart-dev=11.8
+    - cuda-nvcc=11.8
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    cuda-cccl-13.3.3.4.1       |       h75ba20b_0           9 KB  nvidia
+    cuda-cccl_linux-64-13.3.3.4.1|                0         1.4 MB  nvidia
+    cuda-cudart-13.3.29        |       h159e8ec_0          18 KB  nvidia
+    cuda-cudart-dev-11.8.89    |                0         1.1 MB  nvidia
+    cuda-cudart_linux-64-13.3.29|       h32d0467_0         196 KB  nvidia
+    cuda-nvcc-11.8.89          |                0        50.8 MB  nvidia
+    cuda-version-13.3          |       hcbadf70_4          22 KB  nvidia
+    ------------------------------------------------------------
+                                           Total:        53.5 MB
+
+The following NEW packages will be INSTALLED:
+
+  _openmp_mutex      anaconda/pkgs/main/linux-64::_openmp_mutex-5.1-52_gnu 
+  cuda-cccl          nvidia/linux-64::cuda-cccl-13.3.3.4.1-h75ba20b_0 
+  cuda-cccl_linux-64 nvidia/noarch::cuda-cccl_linux-64-13.3.3.4.1-0 
+  cuda-cudart        nvidia/linux-64::cuda-cudart-13.3.29-h159e8ec_0 
+  cuda-cudart-dev    nvidia/linux-64::cuda-cudart-dev-11.8.89-0 
+  cuda-cudart_linux~ nvidia/noarch::cuda-cudart_linux-64-13.3.29-h32d0467_0 
+  cuda-nvcc          nvidia/linux-64::cuda-nvcc-11.8.89-0 
+  cuda-version       nvidia/noarch::cuda-version-13.3-hcbadf70_4 
+  libgcc             anaconda/pkgs/main/linux-64::libgcc-15.2.0-h69a1729_8 
+  libstdcxx          anaconda/pkgs/main/linux-64::libstdcxx-15.2.0-h39759b7_8 
+
+
+
+Downloading and Extracting Packages: ...working... done
+Preparing transaction: ...working... done
+Verifying transaction: ...working... done
+Executing transaction: ...working... 
+============================================================
+NOTICE: NVIDIA conda channel update
+============================================================
+These NVIDIA packages stop receiving updates on the `nvidia`
+channel after Aug 7, 2026:
+
+    cuda, cublasmp, cudnn, cudss, cuest, cufftmp, cuquantum,
+    cusolvermp, cusparselt, cutensor, nccl, nvpl, nvshmem,
+    cuda-python, numbast.
+
+Existing packages and environments keep working. Get future
+updates from Anaconda main (defaults) channel or conda-forge.
+
+Migration steps:
+    anaconda.com/guides/nvidia-channel-migration?utm_source=channel_notices
+============================================================
+
+
+done
+#
+# To activate this environment, use
+#
+#     $ conda activate /root/autodl-tmp/fresh_verify_20261217/cuda118
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+

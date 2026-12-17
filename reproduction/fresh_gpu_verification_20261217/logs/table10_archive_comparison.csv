@@ -1,0 +1,16 @@
+model,metric,historical,new,difference,kind
+A_CG,FD_m,0.4210720753550199,0.4210720753550199,0.0,archived_prediction_cpu_rescore
+A_CG,FS_m,0.053857957272577875,0.053857957272577875,0.0,archived_prediction_cpu_rescore
+A_CG,BS_m,0.015203644440903417,0.015203644440903417,0.0,archived_prediction_cpu_rescore
+A_CG,three_way_m,0.16337789235616706,0.16337789235616706,0.0,archived_prediction_cpu_rescore
+A_CG,dynamic_BNEPE,0.6291428591872058,0.6291428591872058,0.0,archived_prediction_cpu_rescore
+B500_CG,FD_m,0.2037474339143705,0.2037474339143705,0.0,archived_prediction_cpu_rescore
+B500_CG,FS_m,0.07238996258452308,0.07238996258452308,0.0,archived_prediction_cpu_rescore
+B500_CG,BS_m,0.018795836131167396,0.018795836131167396,0.0,archived_prediction_cpu_rescore
+B500_CG,three_way_m,0.09831107754335366,0.09831107754335366,0.0,archived_prediction_cpu_rescore
+B500_CG,dynamic_BNEPE,0.5240805302745324,0.5240805302745324,0.0,archived_prediction_cpu_rescore
+G3,FD_m,0.23350250884629098,0.23350250884629098,0.0,archived_prediction_cpu_rescore
+G3,FS_m,0.06054265691717851,0.06054265691717851,0.0,archived_prediction_cpu_rescore
+G3,BS_m,0.015968825149900327,0.015968825149900327,0.0,archived_prediction_cpu_rescore
+G3,three_way_m,0.10333799697112328,0.10333799697112328,0.0,archived_prediction_cpu_rescore
+G3,dynamic_BNEPE,0.5267598098030514,0.5267598098030514,0.0,archived_prediction_cpu_rescore

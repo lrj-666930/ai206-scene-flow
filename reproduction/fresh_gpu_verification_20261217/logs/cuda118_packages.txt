@@ -1,0 +1,11 @@
+# packages in environment at /root/autodl-tmp/fresh_verify_20261217/cuda118:
+#
+# Name                    Version                   Build  Channel
+_openmp_mutex             5.1                      52_gnu    https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+cuda-cccl                 11.8.89                       0    nvidia
+cuda-cudart               11.8.89                       0    nvidia
+cuda-cudart-dev           11.8.89                       0    nvidia
+cuda-nvcc                 11.8.89                       0    nvidia
+cuda-version              11.8                 hcce14f8_3    https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+libgcc                    15.2.0               h69a1729_8    https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+libstdcxx                 15.2.0               h39759b7_8    https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main

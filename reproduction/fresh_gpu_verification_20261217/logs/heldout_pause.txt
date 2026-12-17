@@ -1,0 +1,1 @@
+Heldout preparation paused at 2026-12-17T14:43:12+08:00 to avoid CPU preprocessing contention during formal GPU timing. PID 3551. Resume after 620 measurements.

@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-17T20:48:44.096242+08:00",
+  "reason": "user_budget_limit",
+  "p0_main_complete": 620,
+  "p0_heldout_complete": 180,
+  "clone_budget": {
+    "state": "complete",
+    "completed": 744,
+    "total": 744,
+    "started_at": 1797510181.8531778,
+    "finished_at": 1797511683.5481129
+  },
+  "all_extra_queues_stopped": true
+}

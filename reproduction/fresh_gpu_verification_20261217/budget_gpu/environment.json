@@ -1,0 +1,13 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "vram_bytes": 50866487296,
+  "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+  "torch_cuda": "12.8",
+  "packages": {
+    "torch": "2.8.0+cu128",
+    "numpy": "2.3.2",
+    "scikit-learn": "1.9.1",
+    "h5py": "3.16.0",
+    "FastGeodis": "1.0.5"
+  }
+}

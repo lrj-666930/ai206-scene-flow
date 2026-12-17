@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="605" viewBox="0 0 1800 605"><rect width="100%" height="100%" fill="white"/>
+<text x="455" y="50.58" font-size="37" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">动态前景误差 FD（m）</text>
+<path d="M139 475.0 L839 475.0" stroke="#d3dfe7" stroke-width="2"/>
+<text x="122" y="484.86" font-size="29" fill="#243c55" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.120</text>
+<path d="M139 384.0 L839 384.0" stroke="#d3dfe7" stroke-width="2"/>
+<text x="122" y="393.86" font-size="29" fill="#243c55" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.160</text>
+<path d="M139 293.0 L839 293.0" stroke="#d3dfe7" stroke-width="2"/>
+<text x="122" y="302.86" font-size="29" fill="#243c55" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.200</text>
+<path d="M139 202.0 L839 202.0" stroke="#d3dfe7" stroke-width="2"/>
+<text x="122" y="211.86" font-size="29" fill="#243c55" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.240</text>
+<path d="M139 110.99999999999994 L839 110.99999999999994" stroke="#d3dfe7" stroke-width="2"/>
+<text x="122" y="120.85999999999994" font-size="29" fill="#243c55" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.280</text>
+<text x="139" y="521.2" font-size="30" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0</text>
+<text x="279" y="521.2" font-size="30" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">1</text>
+<text x="419" y="521.2" font-size="30" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">2</text>
+<text x="559" y="521.2" font-size="30" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">3</text>
+<text x="699" y="521.2" font-size="30" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">4</text>
+<text x="839" y="521.2" font-size="30" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">5</text>
+<text x="480" y="578.88" font-size="32" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">平均耗时（秒 / 帧对）</text>
+<circle cx="202.86486775179705" cy="78.91999355429942" r="14" fill="#205896"/>
+<text x="226.86486775179705" y="89.45999355429943" font-size="31" fill="#205896" text-anchor="start" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">A_CG  0.2941</text>
+<circle cx="390.3249415407578" cy="378.13579799306524" r="14" fill="#a74716"/>
+<text x="423.3249415407578" y="284.67579799306526" font-size="31" fill="#a74716" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">B500_CG  0.1626</text>
+<circle cx="294.27656887471676" cy="249.97585135685156" r="14" fill="#00776a"/>
+<text x="272.27656887471676" y="260.51585135685156" font-size="31" fill="#00776a" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">G3  0.2189</text>
+<text x="1355" y="50.58" font-size="37" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">三类平均误差 Three-way（m）</text>
+<path d="M1039 475.0 L1739 475.0" stroke="#d3dfe7" stroke-width="2"/>
+<text x="1022" y="484.86" font-size="29" fill="#243c55" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.090</text>
+<path d="M1039 383.9999999999999 L1739 383.9999999999999" stroke="#d3dfe7" stroke-width="2"/>
+<text x="1022" y="393.8599999999999" font-size="29" fill="#243c55" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.098</text>
+<path d="M1039 293.0 L1739 293.0" stroke="#d3dfe7" stroke-width="2"/>
+<text x="1022" y="302.86" font-size="29" fill="#243c55" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.106</text>
+<path d="M1039 202.0000000000001 L1739 202.0000000000001" stroke="#d3dfe7" stroke-width="2"/>
+<text x="1022" y="211.86000000000013" font-size="29" fill="#243c55" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.114</text>
+<path d="M1039 111.0 L1739 111.0" stroke="#d3dfe7" stroke-width="2"/>
+<text x="1022" y="120.86" font-size="29" fill="#243c55" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.122</text>
+<text x="1039" y="521.2" font-size="30" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0</text>
+<text x="1179" y="521.2" font-size="30" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">1</text>
+<text x="1319" y="521.2" font-size="30" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">2</text>
+<text x="1459" y="521.2" font-size="30" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">3</text>
+<text x="1599" y="521.2" font-size="30" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">4</text>
+<text x="1739" y="521.2" font-size="30" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">5</text>
+<text x="1380" y="578.88" font-size="32" fill="#243c55" text-anchor="middle" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">平均耗时（秒 / 帧对）</text>
+<circle cx="1102.864867751797" cy="59.56761517014013" r="14" fill="#205896"/>
+<text x="1126.864867751797" y="70.10761517014014" font-size="31" fill="#205896" text-anchor="start" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">A_CG  0.1265</text>
+<circle cx="1290.324941540758" cy="354.7094973737941" r="14" fill="#a74716"/>
+<text x="1323.324941540758" y="314.2494973737941" font-size="31" fill="#a74716" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">B500_CG  0.1006</text>
+<circle cx="1194.2765688747168" cy="255.06189225797627" r="14" fill="#00776a"/>
+<text x="1172.2765688747168" y="265.60189225797626" font-size="31" fill="#00776a" text-anchor="end" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">G3  0.1093</text>
+</svg>
