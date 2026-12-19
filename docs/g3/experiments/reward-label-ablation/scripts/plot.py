@@ -46,6 +46,8 @@ def plots():
                 v=s.loc[[f'{size}-R{i}' for i in ix]]
                 ax.errorbar(x,v[k+'_mean'],yerr=v[k+'_std'],color=col,marker='o',capsize=4,label=size)
                 ax.set(ylabel=title,xlabel='Penalty weight' if penalty else 'Reward label')
+            limits={'tw':(.077,.100),'fd':(.125,.222),'overall':(.045,.061),'fs':(.041,.055),'bs':(.041,.055)}
+            if k in limits:ax.set_ylim(*limits[k])
             ax.legend()
         fig.suptitle('Fresh scenes | C: validation budget matched | mean ± SD')
         save(fig,n)
@@ -54,12 +56,14 @@ def plots():
     compare([('overall','Overall EPE (m)')],'05-overall')
     compare([('trigger','Continuation fraction'),('steps','Forward steps')],'06-budget')
     compare([(k,k+' (m)') for k in ['tw','fd','fs','bs','overall']],'08-penalty',True)
-    fig,ax=plt.subplots(figsize=(8,5))
+    fig,ax=plt.subplots(figsize=(10,6))
     for size,col in zip(['Original','D1'],colors):
         for i in range(6):
             r=s.loc[f'{size}-R{i}']
-            ax.errorbar(r.mean_s_mean,r.tw_mean,xerr=r.mean_s_std,yerr=r.tw_std,color=col,fmt='o',label=size if not i else None)
-            ax.annotate(f'R{i}',(r.mean_s_mean,r.tw_mean),xytext=(5,4+i%2*8),textcoords='offset points',color=col)
+            ax.errorbar(r.mean_s_mean,r.tw_mean,xerr=r.mean_s_std,yerr=r.tw_std,color=col,ecolor=col+'55',fmt='o',label=size if not i else None)
+            shift=[(12,22),(-40,-24),(-40,12),(-32,-21),(12,-15),(13,-32)] if size=='Original' else [(-4,34),(20,-16),(5,-28),(-47,-8),(-45,12),(-42,29)]
+            ax.annotate(f'R{i}',(r.mean_s_mean,r.tw_mean),xytext=shift[i],textcoords='offset points',color=col,arrowprops=dict(arrowstyle='-',color=col))
+    ax.set_ylim(.077,.100)
     ax.set(xlabel='Online time (s)',ylabel='Three-way EPE (m)',title='Fresh scenes | C | mean ± SD')
     ax.legend()
     save(fig,'07-cost')

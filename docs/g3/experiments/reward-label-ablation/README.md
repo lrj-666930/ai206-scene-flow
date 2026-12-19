@@ -32,3 +32,24 @@
 |新场景独立测试|10|50|100|
 
 [冻结脚本](scripts/freeze.py)输出清单 SHA-256 为 `d4daf470e5b55be145e96508acaa56d3858c2cc4548d9f0d6d2831a184510662`。比较 A 统一 0.05 m，B 在共同上限内按验证 Three-way 选择，C 对齐校准后 R0 的验证步数。验证预算相近仍需分别查看测试步数和真实耗时。
+
+## 已完成 · 两组测试共 12,350 次在线运行
+
+**[中文实验报告及对照表](experiment-report.md)** · [三种阈值比较及标准差](tables/summary.csv) · [每个种子的结果](tables/scores.csv) · [逐帧记录](tables/online.csv)
+
+在新 10 场景上，按验证预算匹配的 Original-R5 的 Three-way 为 0.08496 m，冻结 G3 为 0.08517 m。相比重训 Original-R0，R5 测试步数增加约 15%，整体 EPE 更高。没有发现同时稳定改善精度和成本的替代方案。
+
+![新场景真实耗时与三类误差](figures/07-cost.png)
+
+## 图表
+
+- 动态与三类收益 [PNG](figures/01-gain.png) · [PDF](figures/01-gain.pdf)
+- 标签分布 [PNG](figures/02-distribution.png) · [PDF](figures/02-distribution.pdf)
+- 三类误差 [PNG](figures/03-three.png) · [PDF](figures/03-three.pdf)
+- FD、FS、BS [PNG](figures/04-classes.png) · [PDF](figures/04-classes.pdf)
+- 整体误差 [PNG](figures/05-overall.png) · [PDF](figures/05-overall.pdf)
+- 追加与步数 [PNG](figures/06-budget.png) · [PDF](figures/06-budget.pdf)
+- 耗时对照 [PNG](figures/07-cost.png) · [PDF](figures/07-cost.pdf)
+- 静态惩罚 [PNG](figures/08-penalty.png) · [PDF](figures/08-penalty.pdf)
+- 两种训练规模 [PNG](figures/09-size.png) · [PDF](figures/09-size.pdf)
+- 逐场景差值 [PNG](figures/10-scenes.png) · [PDF](figures/10-scenes.pdf)
