@@ -8,6 +8,8 @@
 
 # 最终方法 G3 · 一键复现
 
+**[D1 训练场景扩展实验](docs/g3/experiments/data-generalization/d1/README.md)**　从 2 场景 24 对扩至 10 场景 120 对。同一张 RTX 4090 D、3 个独立场景 15 对上，整体 EPE 从 0.05831 升至 0.06451 m，FD 从 0.19868 升至 0.21402 m，平均每对多用 0.060 s。D1 为三个训练种子的均值。[对照图](docs/g3/experiments/data-generalization/d1/results/comparison.png) · [复算](docs/g3/experiments/data-generalization/d1/REPRODUCE.md)
+
 **独立场景验证（3 个新场景）**　[CPU 一键复核](experiments/g3-heldout-av2-20261216/CPU.md) · [预测与决策下载](https://github.com/lrj-666930/ai206-scene-flow/releases/tag/g3-heldout-av2-20261216) · [实测结果](experiments/g3-heldout-av2-20261216/results/summary.csv) · [GPU 重跑](experiments/g3-heldout-av2-20261216/README.md)
 
 **[① 下载 G3 一体包](https://github.com/lrj-666930/ai206-scene-flow/releases/download/fastnsf-reproduce-20261213/FastNSF_G3.zip) · [② 中文复现教程](reproduction/README.md) · [③ 五组结果表](reproduction/G3_summary.csv)**
