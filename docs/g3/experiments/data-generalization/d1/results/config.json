@@ -1,0 +1,23 @@
+{
+  "models": [
+    "G3",
+    "D1-42069",
+    "D1-42070",
+    "D1-42071"
+  ],
+  "seeds": [
+    42069,
+    42070
+  ],
+  "repeats": 2,
+  "threshold": 0.05,
+  "window": 160,
+  "cap": 500,
+  "min_delta": 5e-05,
+  "patience": 10,
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "cuda": "12.8",
+  "torch_version": "2.8.0+cu128",
+  "original": "92364f21d68e47b24f6982cd81f74c4d734cc84bc95ca1484be0ffff0ab4142c",
+  "source": "e9c559784cdb9fb781d2123eeddf0792646ea577b2b2b22dcdd252964cf82698"
+}
