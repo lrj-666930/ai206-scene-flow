@@ -19,9 +19,7 @@
 
 本轮没有改善整体精度。退化可能涉及训练样本分布、类别比例、场景贡献不均及动态收益标签与整体精度、耗时目标不一致，因果关系仍待验证。不宜将结果概括为增加训练数据无效。
 
-后续研究方向均尚未完成。
-
-- 第二阶段改进 G3 控制器的收益标签，先用归档轨迹检查预测收益与实际收益、静态误差和耗时的关系。
+- [第二阶段 R0–R5 收益标签实验](experiments/reward-label-ablation/README.md)在两种训练规模下比较监督目标，分开检验固定阈值、独立校准与相近预算。原三个场景用于回归，新增十个场景用于独立测试。
 - 第三阶段改进 FastNSF 原始 DT Loss，研究动态权重、Cluster Loss、Static Loss 和 Motion Loss。需分别固定变量、保留原基线，再按场景隔离验证。
 
 D2–D4 尚未启动。历史 [stage-a.json](experiments/data-generalization/stage-a.json)保存最初审计状态，当前 D1 状态以[同步清单](experiments/data-generalization/d1/SYNC.md)为准。

@@ -8,7 +8,9 @@
 
 # 最终方法 G3 · 一键复现
 
-[G3 实验总览](docs/g3/README.md)汇总已完成的 D1、第二阶段收益标签改进和第三阶段 DT Loss 研究计划。后两个阶段尚待验证。
+[G3 实验总览](docs/g3/README.md) · [第二阶段 R0–R5 收益标签对照](docs/g3/experiments/reward-label-ablation/README.md)
+
+从 FastNSF 的早停失败案例出发，G3 尝试判断继续优化是否值得。D1 扩充场景后，追加更频繁，整体误差也上升。第二阶段固定 FastNSF 和控制器结构，比较动态收益、三类等权收益和静态退化惩罚。第三阶段 DT Loss 改动仍属研究计划。
 
 **[D1 训练场景扩展实验](docs/g3/experiments/data-generalization/d1/README.md)**　从 2 场景 24 对扩至 10 场景 120 对。同一张 RTX 4090 D、3 个独立场景 15 对上，整体 EPE 从 0.05831 升至 0.06451 m，FD 从 0.19868 升至 0.21402 m，平均每对多用 0.060 s。D1 为三个训练种子的均值。[对照图](docs/g3/experiments/data-generalization/d1/results/comparison.png) · [复算](docs/g3/experiments/data-generalization/d1/REPRODUCE.md)
 
