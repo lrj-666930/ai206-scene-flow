@@ -1,5 +1,8 @@
 # 助教从零复现入口
 
+**[S2 到 ALL2 · 局部输出实验](experiments/s2-all2-20261220/)** · [中文报告](experiments/s2-all2-20261220/S2_to_ALL2.pdf) · [阈值对照](experiments/s2-all2-20261220/LocalRelax/summary.csv)
+
+
 **[L6 与 S1–S3 加速实验](experiments/l6-speed6-20261220/)** · [中文报告](experiments/l6-speed6-20261220/FastNSF_L6_S2.pdf) · [六组实测](experiments/l6-speed6-20261220/summary.csv)
 
 
