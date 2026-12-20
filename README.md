@@ -1,5 +1,8 @@
 # 助教从零复现入口
 
+**[96×6 主网络轻量化实验](experiments/fastnsf-96x6/)** · [中文报告](experiments/fastnsf-96x6/FastNSF_96x6.pdf) · [结构汇总](experiments/fastnsf-96x6/summary.csv)
+
+
 **[S2 到 ALL2 · 局部输出实验](experiments/s2-all2-20261220/)** · [中文报告](experiments/s2-all2-20261220/S2_to_ALL2.pdf) · [阈值对照](experiments/s2-all2-20261220/LocalRelax/summary.csv)
 
 
