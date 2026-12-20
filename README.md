@@ -1,5 +1,8 @@
 # 助教从零复现入口
 
+**[L6 与 S1–S3 加速实验](experiments/l6-speed6-20261220/)** · [中文报告](experiments/l6-speed6-20261220/FastNSF_L6_S2.pdf) · [六组实测](experiments/l6-speed6-20261220/summary.csv)
+
+
 [全新 GPU 独立验证、运行命令与证据](reproduction/fresh_gpu_verification_20261217/README.md) · [报告表图复现索引](reproduction/fresh_gpu_verification_20261217/report_index.csv)
 
 入口分别标明文件完整性检查、归档预测的 CPU 指标复算与新 GPU 模型运行。历史耗时与新设备耗时分开保存；请以证据目录中的逐项状态判断完成范围。
