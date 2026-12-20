@@ -22,3 +22,5 @@ RTX 4090 D 上 run2.log 创建至结束为 2026-12-20 12:32:30–12:57:00（北�
 | inputs.tar.gz | 清单与配置 | e4e705d1150e80b82cf9d869f52c91d788eaf1f7f960b97252d2842d93eb5c26 |
 | tables.tar.gz | 服务器汇总及 prep.log、run.log、run2.log | 3162886bb4bfc0d59f4e29f5dc34a0d7b198dc2a3d07bb4caa27e78fb6186f73 |
 | evidence.tar.gz | 预测、逐次结果、服务器脚本、配置和清单 | 62e6244776e66d345836fac22f6a653c4886b6c8d97cf7ea141621c8e0e896c5 |
+
+Windows 已核对三个归档的 SHA-256，并逐条读取 evidence.tar.gz 内的 492 份 pred.npz，与 audit.csv 的 pred_hash 全部一致。
