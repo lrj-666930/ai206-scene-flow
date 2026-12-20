@@ -1,5 +1,7 @@
 # G3 实验总览
 
+原始 FastNSF → 早停失败案例 → G3 自适应停止 → D1 扩充训练 → R0–R5 收益标签 → 损失函数实验 → MLP 重训 → [多场景局部停止上限](experiments/local-stopping-oracle/README.md)。损失与重训脚本保留在服务器 loss1220。本轮冻结原 G3，在 24 场景的 492 条轨迹上比较选时方式。[开发集结果](experiments/local-stopping-oracle/experiment-report.md)支持优先验证动静分开选输出，尚未验证在线加速。
+
 [D1 多场景训练实验，已完成](experiments/data-generalization/d1/README.md) · [原 G3 独立场景验证](../../experiments/g3-heldout-av2-20261216/README.md) · [数据盘点](data_audit.md)
 
 第一阶段已完成，将训练集由 2 场景、24 对扩大至 10 场景、120 对，比较三个 D1 训练种子和原始 G3。原网络、特征、收益标签及固定推理阈值沿用。D1 同时改变数据量与场景分布，目前不能分离两者贡献。

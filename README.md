@@ -1,5 +1,7 @@
 # 助教从零复现入口
 
+[G3 多场景 Oracle 实验](docs/g3/experiments/local-stopping-oracle/README.md) · [G3 总览](docs/g3/README.md)。从 FastNSF 早停失败、G3 自适应停止、D1 扩充数据、收益标签、损失变体和 MLP 重训，到局部选时诊断。新增 20 场景中，使用真值逐实例选输出比整帧最优平均少 8.13 mm，其中动静分开贡献 6.79 mm。这是离线上限。
+
 [全新 GPU 独立验证、运行命令与证据](reproduction/fresh_gpu_verification_20261217/README.md) · [报告表图复现索引](reproduction/fresh_gpu_verification_20261217/report_index.csv)
 
 入口分别标明文件完整性检查、归档预测的 CPU 指标复算与新 GPU 模型运行。历史耗时与新设备耗时分开保存；请以证据目录中的逐项状态判断完成范围。

@@ -1,0 +1,21 @@
+{
+  "seed": 20261220,
+  "pool": 125,
+  "cities": [
+    "DTW",
+    "MIA",
+    "PAO",
+    "PIT",
+    "WDC"
+  ],
+  "intersections": 0,
+  "hashes": {
+    "excluded_scenes.csv": "0863dc1960fcb68999fc5b1af14a988a195eca5440757fac9fcba44e9d7060c1",
+    "future_test_manifest.csv": "cb9f10d88dd20e67fd87080a8bcb169e3f573116e915326b2a2e4ae6e7e6555e",
+    "historical_main_manifest.csv": "c5af216d4071451f0a4705cbb952ab001657893c1b13fd2f5a1ee8a49428ac6c",
+    "historical_heldout_manifest.csv": "fc12dbe226b4f39557f6c7ea7da3a985c021415e65ad439e99ce505d2c6e4270",
+    "oracle_development_manifest.csv": "1fa2c2cc364020a64b2ddaceb5296f746ceb92b73835da7e1686d07e397a05b3"
+  },
+  "sensitivity": "first pair by time per scene, both seeds",
+  "cases": "rank development scenes by B-D relative gain; min, lower median, max; nearest median-gain frame with dynamic objects, seed 42069"
+}
