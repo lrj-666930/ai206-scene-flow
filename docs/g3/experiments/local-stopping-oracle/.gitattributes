@@ -1,0 +1,4 @@
+manifests/*.csv -text whitespace=cr-at-eol
+*.py text eol=lf
+tables/*.csv text eol=lf
+*.md text eol=lf

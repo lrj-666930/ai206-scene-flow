@@ -1,0 +1,8 @@
+metric,threshold,above,n,fraction
+local_pct,2,20,20,1.0
+local_pct,5,20,20,1.0
+local_pct,10,20,20,1.0
+local_pct,20,12,20,0.6
+local_mm,1,20,20,1.0
+local_mm,5,10,20,0.5
+local_mm,10,6,20,0.3
