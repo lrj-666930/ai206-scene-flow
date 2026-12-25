@@ -1,6 +1,14 @@
 # 助教从零复现入口
 
 [G3 多场景 Oracle 实验](docs/g3/experiments/local-stopping-oracle/README.md) · [G3 总览](docs/g3/README.md)。从 FastNSF 早停失败、G3 自适应停止、D1 扩充数据、收益标签、损失变体和 MLP 重训，到局部选时诊断。新增 20 场景中，使用真值逐实例选输出比整帧最优平均少 8.13 mm，其中动静分开贡献 6.79 mm。这是离线上限。
+**[96×6 主网络轻量化实验](experiments/fastnsf-96x6/)** · [中文报告](experiments/fastnsf-96x6/FastNSF_96x6.pdf) · [结构汇总](experiments/fastnsf-96x6/summary.csv)
+
+
+**[S2 到 ALL2 · 局部输出实验](experiments/s2-all2-20261220/)** · [中文报告](experiments/s2-all2-20261220/S2_to_ALL2.pdf) · [阈值对照](experiments/s2-all2-20261220/LocalRelax/summary.csv)
+
+
+**[L6 与 S1–S3 加速实验](experiments/l6-speed6-20261220/)** · [中文报告](experiments/l6-speed6-20261220/FastNSF_L6_S2.pdf) · [六组实测](experiments/l6-speed6-20261220/summary.csv)
+
 
 [全新 GPU 独立验证、运行命令与证据](reproduction/fresh_gpu_verification_20261217/README.md) · [报告表图复现索引](reproduction/fresh_gpu_verification_20261217/report_index.csv)
 
