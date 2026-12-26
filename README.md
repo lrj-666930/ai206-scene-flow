@@ -1,5 +1,7 @@
 # DynamicNSF
 
+[G3 多场景 Oracle 实验](docs/g3/experiments/local-stopping-oracle/README.md) · [G3 总览](docs/g3/README.md)。从 FastNSF 早停失败、G3 自适应停止、D1 扩充数据、收益标签、损失变体和 MLP 重训，到局部选时诊断。新增 20 场景中，使用真值逐实例选输出比整帧最优平均少 8.13 mm，其中动静分开贡献 6.79 mm。这是离线上限。
+**[96×6 主网络轻量化实验](experiments/fastnsf-96x6/)** · [中文报告](experiments/fastnsf-96x6/FastNSF_96x6.pdf) · [结构汇总](experiments/fastnsf-96x6/summary.csv)
 **AI206 · 三维场景流估计**　基于 FastNSF 的基线复现、失败诊断与自适应计算改进
 
 [![DynamicNSF 一键复现 · 下载表 32 复现包](reproduction/DynamicNSF/download.svg)](https://github.com/lrj-666930/ai206-scene-flow/raw/refs/heads/main/reproduction/DynamicNSF.zip)
@@ -73,6 +75,12 @@ python experiments/fastnsf-96x6/rerun.py /path/to/h5 /path/to/new_output
 ### G3 阶段复现
 
 [全新 GPU 独立验证、运行命令与证据](reproduction/fresh_gpu_verification_20261217/README.md) · [报告表图复现索引](reproduction/fresh_gpu_verification_20261217/report_index.csv)
+
+[G3 实验总览](docs/g3/README.md) · [第二阶段 R0–R5 收益标签对照](docs/g3/experiments/reward-label-ablation/README.md)
+
+从 FastNSF 的早停失败案例出发，G3 尝试判断继续优化是否值得。D1 扩充场景后，追加更频繁，整体误差也上升。第二阶段固定 FastNSF 和控制器结构，比较动态收益、三类等权收益和静态退化惩罚。第三阶段 DT Loss 改动仍属研究计划。
+
+**[D1 训练场景扩展实验](docs/g3/experiments/data-generalization/d1/README.md)**　从 2 场景 24 对扩至 10 场景 120 对。同一张 RTX 4090 D、3 个独立场景 15 对上，整体 EPE 从 0.05831 升至 0.06451 m，FD 从 0.19868 升至 0.21402 m，平均每对多用 0.060 s。D1 为三个训练种子的均值。[对照图](docs/g3/experiments/data-generalization/d1/results/comparison.png) · [复算](docs/g3/experiments/data-generalization/d1/REPRODUCE.md)
 
 **独立场景验证（3 个新场景）**　[CPU 一键复核](experiments/g3-heldout-av2-20261216/CPU.md) · [预测与决策下载](https://github.com/lrj-666930/ai206-scene-flow/releases/tag/g3-heldout-av2-20261216) · [实测结果](experiments/g3-heldout-av2-20261216/results/summary.csv) · [GPU 重跑](experiments/g3-heldout-av2-20261216/README.md)
 
