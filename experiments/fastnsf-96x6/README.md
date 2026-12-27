@@ -6,7 +6,7 @@
 
 ## 复核
 
-在当前目录执行 `python verify.py`。Python 3.12 标准库即可核验 1260 次记录的汇总表及决策文件中的预测哈希。A 是原始 FastNSF，后缀 _500 为固定轮数。逐帧 EPE 单位为米。22/30 对有动态点。G3 来自 prior_runs.csv 的另一批计时，不能直接归因于网络结构变化。逐点预测和数据集不在本目录。
+在当前目录执行 `python verify.py`。Python 3.12 标准库即可核验 1260 次记录的汇总表及决策文件中的预测哈希。A 是原始 FastNSF，后缀 _500 为固定轮数。逐帧 EPE 单位为米。22/30 对有动态点。G3 来自 prior_runs.csv 的另一批计时，不能直接归因于网络结构变化。历史逐点预测和数据集不在本目录。新版 rerun.py 重跑会在 final3/architectures/predictions 保存 A 和 96x6 的预测。执行 `python rescore.py /path/to/h5 /path/to/new_folder/final3/architectures` 可核对预测哈希并复算逐帧误差。此入口针对表 32 的开发集分组。
 
 ## GPU 重跑
 

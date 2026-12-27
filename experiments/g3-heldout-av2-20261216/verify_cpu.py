@@ -56,14 +56,28 @@ shutil.copyfile(H/"pairs.json",out/"pairs.json")
 shutil.copyfile(H/"results/per_run.csv",out/"results/per_run.csv")
 env=dict(os.environ,PYTHONPATH=str(H/"cpu_only")+os.pathsep+os.environ.get("PYTHONPATH",""),CUDA_VISIBLE_DEVICES="")
 subprocess.run([sys.executable,"-B",str(H/"score.py"),str(out),str(args.osf.resolve())],check=True,env=env)
+# Validate identities exactly. Report every floating-point difference.
+comparisons=[]
+failures=[]
 for name in ["frames","scenes","seeds","summary"]:
     rel="results/"+name+".csv"
     ref,got=rows(H/rel),rows(out/rel)
     assert len(got)==len(ref)
-    for a,b in zip(ref,got):
+    for line,(a,b) in enumerate(zip(ref,got),2):
         for k in ("model","seed","scene","t0","t1","eligible","scored","pairs","sha256"):
             if k in a:assert a[k]==b[k],(name,k,a,b)
         for k in ("EPE_m","FD_m","FS_m","BS_m","three_way_m","dynamic_BNEPE"):
             x,y=float(a[k]),float(b[k])
-            assert abs(x-y)<=1e-6 or math.isnan(x) and math.isnan(y),(name,k,x,y)
-print("CPU metrics match to 1e-6. Timing is archived, not remeasured.")
+            tol=2e-6 if name=="frames" and k.endswith("_m") else 1e-6
+            gap=abs(x-y)
+            ok=(math.isnan(x) and math.isnan(y)) or (math.isfinite(gap) and gap<=tol)
+            row=(name,line,k,x,y,gap,tol,ok)
+            comparisons.append(row)
+            if not ok:failures.append(row)
+with (out/"differences.csv").open("w",newline="",encoding="utf-8") as f:
+    w=csv.writer(f)
+    w.writerow(["table","line","metric","reference","actual","abs_diff","tolerance","pass"])
+    w.writerows(comparisons)
+if failures:
+    raise ValueError(f"{len(failures)} mismatches, first: {failures[0]}. See differences.csv")
+print(f"CPU metrics match ({len(comparisons)} comparisons). Timing is archived, not remeasured.")

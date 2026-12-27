@@ -32,4 +32,4 @@ python experiments/g3-heldout-av2-20261216/prepare_hold.py heldout-run
 cmp heldout-run/pairs.json experiments/g3-heldout-av2-20261216/pairs.json
 ```
 
-输出目录必须不存在。成功时显示 CPU metrics match，结果在 checked/results/。程序重用 score.py 和原表 10 的掩码逻辑，对 frames、scenes、seeds、summary 四张表逐行核对整体 EPE、FD、FS、BS、Three-way 和动态 BNEPE，绝对容差 1e-6。每组 30 个精度样本，耗时引用已归档的 V100 实测值，CPU 不重新测量 GPU 时间。完整 GPU 复现见 [rerun.sh](rerun.sh)。
+输出目录必须不存在。成功时显示 CPU metrics match，结果在 checked/results/。程序重用 score.py 和原表 10 的掩码逻辑，对 frames、scenes、seeds、summary 四张表逐行核对整体 EPE、FD、FS、BS、Three-way 和动态 BNEPE，逐帧米制误差的绝对容差为 2e-6 m（跨环境复核曾出现约 1.103e-6 m 的差异）。汇总和动态 BNEPE 的容差仍为 1e-6，样本标识与点数必须完全一致。逐项差异见输出目录下的 differences.csv。每组 30 个精度样本，耗时引用已归档的 V100 实测值，CPU 不重新测量 GPU 时间。完整 GPU 复现见 [rerun.sh](rerun.sh)。

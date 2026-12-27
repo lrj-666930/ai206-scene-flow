@@ -48,7 +48,7 @@ assert sha(Path('manifests/pairs.csv'))=='3c63dac5746e8ba6dacd1f9a3f6752a3a3dd14
 arch=['128x8','112x8','96x8','80x8','64x8','128x7','128x6','128x5','128x4','96x6']
 names=['A']+arch+[x+'_500' for x in arch]
 dump(out/'freeze.json',dict(gpu=torch.cuda.get_device_name(),torch=torch.__version__,names=names,seed=SEEDS,sha=sha(w),pairs=sha(Path('manifests/pairs.csv')),params=params,loss=[ac.WC,ac.WS],reactivate=.15,script=sha(Path(__file__))))
-def call(n,seed):
+def call(n,seed,export=False):
  ac.SNAP={}
  ac.LOCAL=ac.BF=c['modified']=n!='A'
  ac.FIXED=n.endswith('_500')
@@ -58,6 +58,10 @@ def call(n,seed):
  row={k:m[k] for k in ['key','scene','seed','steps','total_seconds','epe_all','epe_dynamic','epe_static','points','dynamic_points']}
  if ac.FIXED:assert m['steps']==500 and m['graph_replays']==497
  row.update(loop_ms=m.get('loop_ms'),controller=m.get('controller_seconds'),setup=m['setup_seconds'],capture=m['capture_seconds'],name=n,city=r['city'],flow_hash=hashlib.sha256(p.tobytes()).hexdigest())
+ if export and n in ('A','96x6'):
+    dest=out/'predictions'
+    dest.mkdir(exist_ok=True)
+    np.savez_compressed(dest/f"{r['key']}_{seed}_{n}.npz",prediction=p,ego_points=c['p'].detach().cpu().numpy(),source_indices=c['indices'])
  return row,d
 rows=[]
 for i,r in enumerate(pairs):
@@ -72,7 +76,7 @@ for i,r in enumerate(pairs):
         if j%5==0:gc.collect();torch.cuda.empty_cache()
         f=out/'records'/(r['key']+'_'+str(seed)+'_'+n+'.json')
         if not f.exists():
-            row,d=call(n,seed)
+            row,d=call(n,seed,export=True)
             dump(f,dict(row=row,decisions=d))
         rows.append(read(f)['row'])
     print(i,seed,r['key'],rows[-1]['dynamic_points'],[x['steps'] for x in rows[-21:]])

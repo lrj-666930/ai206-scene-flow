@@ -39,18 +39,25 @@ def run1(name,fixed):
  ac.FIXED=fixed
  torch.set_float32_matmul_precision('high' if 'S1' in name else default)
  assert torch.backends.cuda.matmul.allow_tf32==('S1' in name)
- p,m,d,_=ac.accelerated(c,'G3',42069,policy)
+ enabled=torch.backends.cuda.matmul.allow_tf32
+ try:
+    p,m,d,_=ac.accelerated(c,'G3',42069,policy)
+ finally:
+    torch.set_float32_matmul_precision(default)
  assert np.isfinite(p).all() and m['steps']==m['updates']+1
  if fixed:assert not d and m['steps']==500 and m['graph_replays']==497
  score,_=base.score(p,c)
  m.update(score)
- m.update(name=name,mode='fixed' if fixed else 'adaptive',tf32=torch.backends.cuda.matmul.allow_tf32,bf16=ac.BF,fused=ac.FUSED,flow_sha=hashlib.sha256(p.tobytes()).hexdigest())
+ m.update(name=name,mode='fixed' if fixed else 'adaptive',tf32=enabled,bf16=ac.BF,fused=ac.FUSED,flow_sha=hashlib.sha256(p.tobytes()).hexdigest())
  return m,d
 
 dump(out/'config.json',dict(gpu=torch.cuda.get_device_name(),torch=torch.__version__,seed=42069,weight=sha(path),default=default,loss=[ac.WC,ac.WS],test=conf['test'],names=names))
 rows=[]
 prev={a['key']:a for a in csv.DictReader((ref/'runs.csv').open(encoding='utf-8-sig')) if a['model']=='L6_old'}
 for i,r in enumerate(conf['test']):
+ # Keep ego compensation, GT and scoring masks independent of the last variant.
+ torch.set_float32_matmul_precision('highest')
+ assert not torch.backends.cuda.matmul.allow_tf32
  c=load(r,root);c['modified']=True
  cases=[(n,b) for n in names for b in (False,True)]
  if i==0:
