@@ -2,7 +2,7 @@
 
 **AI206 · 三维场景流估计**　基于 FastNSF 的基线复现、失败诊断与自适应计算改进
 
-[![DynamicNSF 一键复现 · 下载表 32 复现包](reproduction/DynamicNSF/download.svg)](https://github.com/lrj-666930/ai206-scene-flow/raw/refs/heads/main/reproduction/DynamicNSF.zip)
+[![DynamicNSF 一键复现 · 下载独立复现包](reproduction/DynamicNSF/download.svg)](https://github.com/lrj-666930/ai206-scene-flow/raw/refs/heads/main/reproduction/DynamicNSF.zip)
 
 [直接下载 ZIP](https://github.com/lrj-666930/ai206-scene-flow/raw/refs/heads/main/reproduction/DynamicNSF.zip) · [复现说明](reproduction/DynamicNSF/README.md) · [GPU 重跑](experiments/fastnsf-96x6/README.md#gpu-重跑) · [四组原始数据](experiments/fastnsf-96x6/four_models.csv) · [96×6 实验报告](experiments/fastnsf-96x6/FastNSF_96x6.pdf)
 
@@ -17,7 +17,7 @@
 |原始 FastNSF|0.06168|0.44118|0.04760|0.78622|0.847|1.418|
 |DynamicNSF|0.05489|0.27106|0.04939|0.60061|0.566|0.835|
 
-[补跑汇总及逐场景数据](experiments/dynamicnsf-validation10/)来自实验截图。上方下载包只核验表 32 开发集。
+[补跑汇总及逐场景数据](experiments/dynamicnsf-validation10/)来自实验截图。原十场景逐帧时间戳未归档，独立包按原场景和均匀选帧规则重建清单，重跑结果单独保存。
 
 ## 开发集选型 · 报告表 32
 
@@ -32,6 +32,16 @@
 
 ## 如何复现
 
+**独立 ZIP · 从原始数据运行**　下载并解压后，无需克隆仓库。在 Linux、Python 3.12、CUDA 12.8 和支持 BF16 的 NVIDIA GPU 上，进入解压后的 DynamicNSF 目录，执行以下命令。
+
+```bash
+bash setup.sh
+.gpu/bin/python reproduce.py smoke
+.gpu/bin/python reproduce.py scratch
+```
+
+scratch 下载 AV2 选定扫描、重建训练轨迹、训练 MLP，再比较 FastNSF 和 DynamicNSF 并从逐点预测评分。若要沿用报告权重，把 scratch 换为 all。二选一即可。已验证 CPU 归档复核、控制器重训、部分 AV2 预处理和评分，独立包 GPU 全流程待实测。详见[复现说明](reproduction/DynamicNSF/README.md)。
+
 **普通电脑 · 复核表 32**　登录有读取权限的 GitHub 账号，点击上方按钮并完整解压。安装 Python 3.12，Windows 双击 `verify.cmd`，macOS 或 Linux 在解压目录执行 `python3 one_click.py`。看到 `PASS` 后打开 `DynamicNSF_table32.csv`。无需 GPU、联网下载点云或安装第三方包。
 
 已有完整仓库时，在仓库根目录执行：
@@ -42,7 +52,7 @@ python reproduction/DynamicNSF/one_click.py
 
 脚本核对 1,260 条运行记录和决策文件中的预测哈希，从逐次指标重新汇总表 32。误差来自已保存的逐帧评分，耗时沿用原始记录。该步骤不从点云重新推理。
 
-**NVIDIA GPU · 从点云重新运行**　按[环境说明](experiments/l6-speed6-20261220/README.md)与[数据清单](experiments/fastnsf-96x6/pairs.csv)准备 Linux、支持 BF16 的 GPU 和三个场景的 AV2 H5 文件。保留完整仓库中的 L6 权重和 ALL2 代码。在仓库根目录执行以下命令，将两个路径分别替换为数据目录和一个尚不存在的输出目录。
+**可选 · 完整仓库重跑所有网络结构**　按[环境说明](experiments/l6-speed6-20261220/README.md)与[数据清单](experiments/fastnsf-96x6/pairs.csv)准备 Linux、支持 BF16 的 GPU 和三个场景的 AV2 H5 文件。保留完整仓库中的 L6 权重和 ALL2 代码。在仓库根目录执行以下命令，将两个路径分别替换为数据目录和一个尚不存在的输出目录。
 
 ```bash
 python experiments/fastnsf-96x6/rerun.py /path/to/h5 /path/to/new_output
