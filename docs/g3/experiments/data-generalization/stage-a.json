@@ -1,0 +1,42 @@
+{
+  "status": "audit_only_blocked_pending_data_and_confirmation",
+  "groups": {
+    "Original": 2,
+    "D1": 10,
+    "D2": 20,
+    "D3": 40,
+    "D4": 60
+  },
+  "pairs_per_scene": 12,
+  "training_seeds": [
+    42069,
+    42070,
+    42071
+  ],
+  "sampling_seed": 42069,
+  "nested_scene_groups": true,
+  "feature_count": 19,
+  "mlp_hidden_layers": [
+    32,
+    16
+  ],
+  "trajectory_steps": 500,
+  "gain_horizons": [
+    20,
+    80,
+    160
+  ],
+  "freeze_before_results": true,
+  "reuse_complete_trajectories": true,
+  "independent_test_manifest": "https://github.com/lrj-666930/ai206-scene-flow/blob/69524328ce72ff24c6d531927f9d6a55be5ce730/experiments/g3-heldout-av2-20261216/pairs.json",
+  "validation_scene": "3b3570b4-7b0b-3268-a571-b0889dbf40b6",
+  "preserve_original_files": true,
+  "pilot_required_before_d1": true,
+  "storage_preflight_required": true,
+  "checkpoint_after_each_pair": true,
+  "heldout_exclude": [
+    "22052525-4f85-3fe8-9d7d-000a9fffce36",
+    "2ff4f798-78d9-3384-87e9-61928aa4cb6d",
+    "9e9bcfb7-601d-3d80-bc12-ef7025174beb"
+  ]
+}

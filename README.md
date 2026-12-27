@@ -8,7 +8,18 @@
 
 两帧点云中，一辆车已经移动约 2 米，FastNSF 却可能预测它几乎没动。静态背景点占大多数，整帧的低误差容易掩盖这类失败。我们提出 **DynamicNSF**，让模型按需追加迭代，并允许车辆和背景选用不同轮次的预测。
 
-## 最终结果 · 报告表 32
+## 新验证集 · 报告表 32a、32b
+
+固定 96×6 后，在 10 个未用于选型的场景上验证，共 100 个帧对、两个种子。动态 EPE 降低 38.56%，动态 BNEPE 降低 23.61%，平均耗时减少 33.10%。静态误差有所上升。
+
+|方法|整体 EPE (m)|动态 EPE (m)|静态 EPE (m)|动态 BNEPE|均时 (s)|P95 (s)|
+|---|---:|---:|---:|---:|---:|---:|
+|原始 FastNSF|0.06168|0.44118|0.04760|0.78622|0.847|1.418|
+|DynamicNSF|0.05489|0.27106|0.04939|0.60061|0.566|0.835|
+
+[补跑汇总及逐场景数据](experiments/dynamicnsf-validation10/)来自实验截图。上方下载包只核验表 32 开发集。
+
+## 开发集选型 · 报告表 32
 
 在本轮 AV2 对照中，DynamicNSF 将动态 EPE 从 **0.4917 m 降至 0.1298 m，降低 73.60%**。平均每帧对多用约 0.069 s，P95 耗时降低 8.43%。静态误差上升，整体 EPE 增加约 0.9 mm。
 
@@ -58,12 +69,14 @@ python experiments/fastnsf-96x6/rerun.py /path/to/h5 /path/to/new_output
 |---|---|
 | 第 3—4 章 · 基线与失败诊断 | [原论文 212 个样本](docs/fastnsf/paper-table2/README.md) · [车辆 81 与 52](docs/fastnsf/results/failure-analysis/) |
 | 第 6.1—6.5 节 · 早停、控制器与 G3 | [五组对照](experiments/fastnsf-graph-controls-20261213/) · [主场景 CPU 复评](reproduction/table10_cpu/) · [G3 独立留出验证](experiments/g3-heldout-av2-20261216/) |
-| 第 6.6 节 · 训练数据与收益标签 | [D1 训练场景](https://github.com/lrj-666930/ai206-scene-flow/tree/9662725c3f1a4f41cd8888c6aecbecdc7c20afa8/docs/g3/experiments/data-generalization/d1) · [收益标签对照](https://github.com/lrj-666930/ai206-scene-flow/tree/9662725c3f1a4f41cd8888c6aecbecdc7c20afa8/docs/g3/experiments/reward-label-ablation) |
+| 第 6.6 节 · 训练数据与收益标签 | [D1 训练场景](docs/g3/experiments/data-generalization/d1) · [收益标签对照](docs/g3/experiments/reward-label-ablation) |
 | 第 6.7 节 · 表 13—20 | [L6 与 S1—S3](experiments/l6-speed6-20261220/) · [中文报告](experiments/l6-speed6-20261220/FastNSF_L6_S2.pdf) |
 | 第 6.8 节 · 表 21—29 | [S2 到 ALL2](experiments/s2-all2-20261220/) · [中文报告](experiments/s2-all2-20261220/S2_to_ALL2.pdf) |
 | 第 6.9—6.10 节 · 表 30—32 | [主网络轻量化](experiments/fastnsf-96x6/) · [最终对照](experiments/fastnsf-96x6/four_models.csv) |
 
 **解读范围**　G3 在三个独立留出场景中相对 A_CG 的动态前景误差降低了 38.2%，整体 EPE 从 0.0600 m 升至 0.0718 m。该验证只针对冻结的 G3。ALL2 在后续 15 对回归数据上主要改善了静态误差，动态 EPE 略有上升。不同批次的计时和评分范围存在差异，请在各自对照组内比较。
+
+[39 份历史控制器的 SHA-256 清单](docs/g3/models.sha256)供核对外部权重，仓库未包含这 39 份文件。最终方案的[控制器权重](experiments/l6-speed6-20261220/E_mlp.pkl)已随代码提供。
 
 ## 历史实验与复现材料
 

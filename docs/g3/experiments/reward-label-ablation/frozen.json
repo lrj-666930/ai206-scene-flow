@@ -1,0 +1,10 @@
+{
+  "manifest": "d4daf470e5b55be145e96508acaa56d3858c2cc4548d9f0d6d2831a184510662",
+  "thresholds": "1182d2b2e2b7214e0fbf493767c3598ff45bfa0242650b6a14cc76f802024550",
+  "models": "b50405731f2af91b371208dc75103926490d6c0b013d62ad7902d6ea63862f46",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "tasks": 95,
+  "source": "e9c559784cdb9fb781d2123eeddf0792646ea577b2b2b22dcdd252964cf82698"
+}
