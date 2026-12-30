@@ -4,61 +4,45 @@
 
 [![DynamicNSF 一键复现 · 下载独立复现包](reproduction/DynamicNSF/download.svg)](https://github.com/lrj-666930/ai206-scene-flow/raw/refs/heads/main/reproduction/DynamicNSF.zip)
 
-[直接下载 ZIP](https://github.com/lrj-666930/ai206-scene-flow/raw/refs/heads/main/reproduction/DynamicNSF.zip) · [复现说明](reproduction/DynamicNSF/README.md) · [GPU 重跑](experiments/fastnsf-96x6/README.md#gpu-重跑) · [四组原始数据](experiments/fastnsf-96x6/four_models.csv) · [96×6 实验报告](experiments/fastnsf-96x6/FastNSF_96x6.pdf)
+[直接下载 ZIP](https://github.com/lrj-666930/ai206-scene-flow/raw/refs/heads/main/reproduction/DynamicNSF.zip) · [复现说明](reproduction/DynamicNSF/README.md) · [GPU 重跑](reproduction/DynamicNSF/README.md) · [历史四组数据](experiments/fastnsf-96x6/four_models.csv) · [历史 96×6 实验报告](experiments/fastnsf-96x6/FastNSF_96x6.pdf)
 
 两帧点云中，一辆车已经移动约 2 米，FastNSF 却可能预测它几乎没动。静态背景点占大多数，整帧的低误差容易掩盖这类失败。我们提出 **DynamicNSF**，让模型按需追加迭代，并允许车辆和背景选用不同轮次的预测。
 
-## 新验证集 · 报告表 32a、32b
+## 独立验证集 · 车身坐标修正版
 
-固定 96×6 后，在 10 个未用于选型的场景上验证，共 100 个帧对、两个种子。动态 EPE 降低 38.56%，动态 BNEPE 降低 23.61%，平均耗时减少 33.10%。静态误差有所上升。
+10 个场景、100 个帧对，每对使用两个随机种子。与原始 FastNSF 相比，DynamicNSF 的动态 EPE 降低 **37.13%**，整体 EPE 降低 **10.05%**，动态 BNEPE 降低 **11.35%**，本批平均耗时减少 **33.77%**。静态 EPE 上升 9.38%。
 
 |方法|整体 EPE (m)|动态 EPE (m)|静态 EPE (m)|动态 BNEPE|均时 (s)|P95 (s)|
 |---|---:|---:|---:|---:|---:|---:|
-|原始 FastNSF|0.06168|0.44118|0.04760|0.78622|0.847|1.418|
-|DynamicNSF|0.05489|0.27106|0.04939|0.60061|0.566|0.835|
+|原始 FastNSF|0.05734|0.46089|0.04123|0.65773|0.770|1.268|
+|DynamicNSF|0.05158|0.28976|0.04510|0.58305|0.510|0.741|
 
-[补跑汇总及逐场景数据](experiments/dynamicnsf-validation10/)来自实验截图。原十场景逐帧时间戳未归档，独立包按原场景和均匀选帧规则重建清单，重跑结果单独保存。
+[逐场景结果](experiments/dynamicnsf-validation10/) · [实测帧对](reproduction/DynamicNSF/source/validation10.csv) · [400 次运行](reproduction/DynamicNSF/source/reference/validation10.csv)
 
-## 开发集选型 · 报告表 32
+## 开发集 · 同一配置复测
 
-在本轮 AV2 对照中，DynamicNSF 将动态 EPE 从 **0.4917 m 降至 0.1298 m，降低 73.60%**。平均每帧对多用约 0.069 s，P95 耗时降低 8.43%。静态误差上升，整体 EPE 增加约 0.9 mm。
+|方法|动态 EPE (m)|静态 EPE (m)|整体 EPE (m)|均时 (s)|P95 (s)|平均迭代次数|
+|---|---:|---:|---:|---:|---:|---:|
+|原始 FastNSF|0.48395|0.04484|0.05488|0.4752|0.8211|94.40|
+|DynamicNSF|0.23748|0.05211|0.05547|0.4869|0.7428|363.67|
 
-| 方法 | 动态 EPE (m) ↓ | 静态 EPE (m) ↓ | 整体 EPE (m) ↓ | 平均耗时 (s) ↓ | P95 (s) ↓ | 平均迭代次数 |
-|:---|---:|---:|---:|---:|---:|---:|
-| 原始 FastNSF | 0.4917 | **0.0398** | **0.0549** | **0.4484** | 0.7819 | 81.0 |
-| **DynamicNSF** | **0.1298** | 0.0538 | 0.0558 | 0.5169 | **0.7160** | 371.4 |
+3 个场景共 30 对，其中 18 对含动态点。动态 EPE 降低 **50.93%**，整体误差增加约 0.59 mm。开发集曾用于网络选型。[120 次运行](reproduction/DynamicNSF/source/reference/pairs.csv)
 
-[评测清单](experiments/fastnsf-96x6/pairs.csv)覆盖 3 个场景、30 个帧对、2 个种子，每种方法 60 条记录。22 个帧对含动态点，动态 EPE 取对应 44 条记录的均值。计时设备为 RTX 4090 D。三个场景参与了网络选型，结果不能直接代表未见场景的表现。四组 CSV 中的 G3 来自另一批计时。
+两批复测均沿用已训练好的控制器。两帧点云先转回各自的车身坐标系，再进行自车运动补偿。旧版 73.60% 和 38.56% 来自修正前的流程。下方早期消融与 PDF 仅作历史记录，未按新坐标全部重跑。
 
 ## 如何复现
 
-**独立 ZIP · 从原始数据运行**　下载并解压后，无需克隆仓库。在 Linux、Python 3.12、CUDA 12.8 和支持 BF16 的 NVIDIA GPU 上，进入解压后的 DynamicNSF 目录，执行以下命令。
+**普通电脑核验**　下载并完整解压上方 ZIP。Windows 双击 verify.cmd，或在解压目录执行 `python reproduce.py verify`。Python 3.12 即可，离线读取 520 条记录并输出 DynamicNSF_table32.csv 和 DynamicNSF_table32a.csv。已克隆仓库也可执行 `python reproduction/DynamicNSF/one_click.py`。
+
+**GPU 重新推理**　在 Linux、Python 3.12、CUDA 12.8 和支持 BF16 的显卡上，进入解压目录或 [source](reproduction/DynamicNSF/source/)，执行以下命令。请勿沿用旧版 runtime。
 
 ```bash
 bash setup.sh
 .gpu/bin/python reproduce.py smoke
-.gpu/bin/python reproduce.py scratch
+.gpu/bin/python reproduce.py all
 ```
 
-scratch 下载 AV2 选定扫描、重建训练轨迹、训练 MLP，再比较 FastNSF 和 DynamicNSF 并从逐点预测评分。若要沿用报告权重，把 scratch 换为 all。二选一即可。已验证 CPU 归档复核、控制器重训、部分 AV2 预处理和评分，独立包 GPU 全流程待实测。详见[复现说明](reproduction/DynamicNSF/README.md)。
-
-**普通电脑 · 复核表 32**　登录有读取权限的 GitHub 账号，点击上方按钮并完整解压。安装 Python 3.12，Windows 双击 `verify.cmd`，macOS 或 Linux 在解压目录执行 `python3 one_click.py`。看到 `PASS` 后打开 `DynamicNSF_table32.csv`。无需 GPU、联网下载点云或安装第三方包。
-
-已有完整仓库时，在仓库根目录执行：
-
-```bash
-python reproduction/DynamicNSF/one_click.py
-```
-
-脚本核对 1,260 条运行记录和决策文件中的预测哈希，从逐次指标重新汇总表 32。误差来自已保存的逐帧评分，耗时沿用原始记录。该步骤不从点云重新推理。
-
-**可选 · 完整仓库重跑所有网络结构**　按[环境说明](experiments/l6-speed6-20261220/README.md)与[数据清单](experiments/fastnsf-96x6/pairs.csv)准备 Linux、支持 BF16 的 GPU 和三个场景的 AV2 H5 文件。保留完整仓库中的 L6 权重和 ALL2 代码。在仓库根目录执行以下命令，将两个路径分别替换为数据目录和一个尚不存在的输出目录。
-
-```bash
-python experiments/fastnsf-96x6/rerun.py /path/to/h5 /path/to/new_output
-```
-
-此命令运行整组结构对照，输出见 `final3/architectures` 和 `final3/profile.csv`。原始点云与逐点预测不在表格复现包内。更换 GPU 或重建距离场可能改变精度和耗时。原实验脚本已运行，路径适配入口的验证范围见[实验说明](experiments/fastnsf-96x6/README.md)。
+all 使用本次实测的冻结权重。若需从头训练，将 all 改为 scratch，训练结果可能不同。[环境、数据和评价说明](reproduction/DynamicNSF/README.md)
 
 ## DynamicNSF 如何工作
 
