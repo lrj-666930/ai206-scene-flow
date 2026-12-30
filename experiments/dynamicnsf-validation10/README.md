@@ -1,7 +1,5 @@
-# DynamicNSF 新验证集 · 表 32a、32b
+# DynamicNSF 独立验证集 · 车身坐标修正版
 
-[两种方法汇总](summary.csv) · [逐场景动态 EPE](scenes.csv)
+[汇总](summary.csv) · [逐场景](scenes.csv) · [实测时间戳及逐次结果](../../reproduction/DynamicNSF/source/reference/) · [复现方法](../../reproduction/DynamicNSF/)
 
-来源为补跑结果截图。表内只收录原始 FastNSF 和 96×6。汇总值保留原显示精度。未取得该批逐点预测、帧时间戳和评分日志，本目录无法从点云复算。表 32 的开发集复现包不覆盖此批。
-
-AV2 Sensor Validation 排除已使用场景后，以 20261227 选 10 个场景，每场景沿时间均匀取 10 对相邻帧。种子 42069、42070。两种方法各 200 次。RTX 4090 D，PyTorch 2.8.0+cu128，Adam 学习率 0.008，patience 10，min_delta 0.00005，控制器阈值 0.05 m，追加 160 轮，上限 500 轮。误差单位为米，动态 BNEPE 无量纲，时间为秒。
+A 为原始 FastNSF，96x6 为 DynamicNSF。10 个场景，100 对，两个种子。旧截图结果保留在独立包 historical 目录。
