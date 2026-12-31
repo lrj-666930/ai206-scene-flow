@@ -1,58 +1,62 @@
-[下载独立复现包](https://github.com/lrj-666930/ai206-scene-flow/raw/refs/heads/main/reproduction/DynamicNSF.zip) · 解压后在 DynamicNSF 文件夹内执行命令。
+# DynamicNSF v3 · 终稿独立复现包
 
-SHA-256 `d04096085460e543cdb48ff5bd0ee2903e55f6a056f17bbf9b27cd98ae8d4f0c`
+[下载独立复现包](https://github.com/lrj-666930/ai206-scene-flow/raw/refs/heads/main/reproduction/DynamicNSF.zip) · SHA-256 `957c03f66ddbe465d6699d7186f22f643db582fb46fd577422732e2834527acd`
 
-# DynamicNSF v2 · 车身坐标修正版
+以下命令适用于 ZIP。仓库用户也可以在仓库根目录运行 `python reproduction/DynamicNSF/one_click.py`。
 
-## 1. 先核对 520 次实测记录
+先完整解压到一个新目录，在包含本文件和 `reproduce.py` 的 DynamicNSF 文件夹中执行命令。无需克隆仓库。离线核验只需 Python 3.12 标准库。GPU 重跑需要联网获取 AV2 原始数据。
 
-完整解压到新目录，使用 Python 3.12。Windows 双击 verify.cmd，或在本目录执行 `python reproduce.py verify`。不需要显卡或联网。看到两行 PASS 后打开 DynamicNSF_table32.csv 和 DynamicNSF_table32a.csv。方法 A 是 FastNSF，96x6 是 DynamicNSF。误差单位为米，耗时单位为秒，BNEPE 无单位。
+## 1. 先核验论文数据
 
-|数据|FastNSF 动态 EPE|DynamicNSF 动态 EPE|降幅|
-|---|---:|---:|---:|
-|开发集 30 对|0.48395|0.23748|50.93%|
-|独立验证集 100 对|0.46089|0.28976|37.13%|
+Windows 双击 **verify.cmd**。其他系统或终端运行以下命令。
 
-离线入口校验文件并从逐次记录计算均值及 P95。动态 BNEPE 使用逐点评分得到的两个种子结果取均值。重新推理与逐点评分请执行下方 all。原始点云和逐点预测未随包分发，首次下载须能访问 AV2 公共存储并遵守数据条款。
+```bash
+python verify_all.py
+```
 
-## 2. 从原始点云开始
+出现 **PASS DynamicNSF v3** 表示文件校验、520 条主实验记录、动态样例和消融核验全部通过。两张汇总表保存在当前目录，按终稿编号命名。每个帧对使用种子 42069 和 42070，A 表示 FastNSF，96x6 表示 DynamicNSF。
 
-在 Linux 的 NVIDIA GPU 机器上运行。推荐与原实验一致的 RTX 4090 D、Python 3.12、CUDA 12.8 工具包与匹配驱动。需要 BF16、nvcc、g++、curl、Python venv 和网络。建议预留 40 GB 磁盘。首次安装会编译 FastGeodis。若使用多卡，可先设置 CUDA_VISIBLE_DEVICES 选择显卡。
+|终稿与输出|数据|FastNSF 动态 EPE (m)|DynamicNSF 动态 EPE (m)|降幅|
+|---|---|---:|---:|---:|
+|表 7 · DynamicNSF_table7.csv|独立验证集，10 场景、100 对、400 次|0.46089|0.28976|37.13%|
+|表 8 · DynamicNSF_table8.csv|开发集，3 场景、30 对、120 次|0.48395|0.23748|50.93%|
+
+底层命令 `python reproduce.py verify` 仍生成旧文件名 table32a（表 7）和 table32（表 8）。一键核验另存终稿编号副本。离线核验从归档计算误差均值和耗时统计，动态 BNEPE 汇总已评分的两种子结果。它不会重新生成逐点预测或测量本机速度。
+
+- [代码归属](OWNERSHIP.md)列出上游实现、团队改动、控制器与评价器来源。
+- [消融索引](ABLATIONS.md)对应表 9–14 和图 16–20。单独核验用 `python verify_ablations.py`。包内保留核验需要的配置、记录与脚本，部分历史对照仅检查汇总值。
+- [逐场景结果](source/reference/scenes.csv)对应图 14 和图 21。图 15 是车辆可视化，包内不含原始点云或整套逐点预测。
+
+## 2. 快速 GPU 验证
+
+需要 Linux、支持 BF16 的 NVIDIA GPU、Python 3.12 与 venv、CUDA 12.8 工具包、匹配驱动、nvcc、g++、curl 和网络。完整实验建议预留 40 GB。请遵守 AV2 数据使用条款。首次安装会编译 FastGeodis，在当前目录创建 .gpu 和 .data 两个环境。
 
 ```bash
 bash setup.sh
-.gpu/bin/python reproduce.py smoke
-.gpu/bin/python reproduce.py all
+.gpu/bin/python quick_dynamic.py
 ```
 
-setup.sh 在当前目录创建 .gpu 和 .data 两个独立环境，分别用于训练推理和 AV2 数据处理、评分。smoke 用开发集首对扫描运行两个方法、两个种子，结果在 runtime/smoke/pairs。all 下载两组数据并使用原实验权重完成推理和评分。若要另行从头训练，将 all 改为 scratch，它会执行以下四步。
+脚本选择开发集中动态点最多的帧对 `42f92807_315976323859894000`，检查 4,505 个动态评分点，两种方法各运行两个种子。归档动态 EPE 均值为 0.406839 m 和 0.161607 m。单例用于验证流程，不能代替表 7。每次新建 `runtime/dynamic-*/runtime/pairs/`，查看其中的 summary.csv。原 smoke 首对没有动态点，只适合检查流程。
 
-1. 从 AV2 下载原训练和选参用的 32 对扫描。训练场景 2 个，验证场景 1 个，各使用 42069、42070 两个初始化种子。训练数据没有验证集评分掩码，使用有效点。
-2. 每条轨迹跑 500 步。用可导出的历史最佳预测构造追加 20、80、160 步的收益标签，重新训练 19 维输入、32/16 隐藏层的 MLP。训练结果在 runtime/raw_training。控制器使用 160 步收益、固定阈值 0.05 m 和上限 500 步。
-3. 用刚训练的控制器在开发集和独立验证集运行原始 FastNSF 与 DynamicNSF。每帧对重新初始化场景流网络。96×6 使用 CUDA Graph、L6、BF16 和 ALL2。控制器训练使用真值，部署决策不读真值。
-4. 逐份核验新预测的哈希、点索引、自车运动补偿和 EPE，再计算 FD、FS、BS、Three-way EPE 和动态 BNEPE。只有生成新结果目录内的 summary.csv 才表示该组评分完成。
+## 3. 完整复测与从头训练
 
-## 3. 只复现实验中的一部分
-
-以下是可单独选择的入口。all 与 scratch 共用输出目录，请选其中一种。重跑前先移走对应输出目录，避免覆盖。下载中断后可重试，已有数据可复用。
+完成 setup.sh 后按需要选择一项。全量重跑与从头训练共用结果目录，二次运行前另存原结果。请勿复制旧版 H5 或距离场。
 
 |命令|作用|
 |---|---|
-|`.gpu/bin/python reproduce.py all`|直接用原始控制器权重跑两批数据，推荐对照报告|
-|`.gpu/bin/python reproduce.py dev`|仅跑表 32 开发集|
-|`.gpu/bin/python reproduce.py val`|仅跑十场景验证集|
-|`.gpu/bin/python reproduce.py score-dev` 或 `score-val`|从本地新预测和 H5 重新评分|
-|`.gpu/bin/python reproduce.py refit`|从包内 64 条历史轨迹重建标签、训练并核对控制器，输出 runtime/refit|
+| `.gpu/bin/python reproduce.py all` |用[冻结控制器](source/source/E_mlp.pkl)重跑表 8 和表 7，建议用于对照论文|
+| `.gpu/bin/python reproduce.py val` |只跑表 7，结果在 runtime/validation10/summary.csv|
+| `.gpu/bin/python reproduce.py dev` |只跑表 8，结果在 runtime/pairs/summary.csv|
+| `.gpu/bin/python reproduce.py scratch` |下载训练和选参数据，生成轨迹、重训控制器，再跑两批主实验|
+| `.gpu/bin/python reproduce.py refit` |从包内 64 条历史轨迹重建标签并训练，输出 runtime/refit|
+| `.gpu/bin/python reproduce.py score-val` 或 `.gpu/bin/python reproduce.py score-dev` |使用本轮新预测与 H5 再次评分|
 
-如需从当前目录一条命令完成安装和全流程，可执行 `bash setup.sh && .gpu/bin/python reproduce.py all`。
+scratch 使用 2 个训练场景和 1 个选参场景，共 32 对，每对两个种子。每条轨迹优化 500 步，构造追加 20、80、160 步的收益标签。控制器使用 19 维输入与 32/16 隐藏层。推理只读取 160 步预测收益，阈值为 0.05 m，总上限为 500 步。重训结果可能不同于冻结权重的结果。
 
-只有 CPU 时，refit 可在独立 Python 3.12 环境中执行 `python -m pip install -r requirements.txt` 后运行 `python reproduce.py refit`。历史样本共 779 条，582 条训练、197 条验证。用 metrics.json 查看预测差异及决策一致数。此模式不需要 AV2 下载。
+## 4. 评分与适用范围
 
-## 4. 数据与统计
+两帧点云先通过 up_lidar 外参转到各自的车身坐标系，再补偿自车运动。真值已经在车身坐标下。两种方法使用相同帧对、掩码和距离场。开发集参与过网络选型，其中 18 对含动态点。独立验证集 100 对均含动态点。动态 EPE 跳过没有动态点的记录。
 
-- pairs.csv 和 validation10.csv 为实测清单。每对分别用 42069 和 42070 初始化。开发集参与了结构选择，18 对含动态点。验证集 100 对均含动态点。动态 EPE 跳过无动态点记录。其他指标保留全部帧对。
-- prepare.py 对提取器返回的雷达坐标使用 up_lidar 外参转回车身坐标，再做裁剪、补偿与评分。真值已经在车身坐标下，不做二次变换。旧 H5 缺少标记会被拒绝。请使用新解压目录，勿复制旧 runtime 或距离场。
-- 两种方法使用同一帧对、掩码和距离场。开发集首对预热、打乱方法顺序，P95 合并两个种子计算。验证集先跑 A，再跑 96×6，包含首次运行，P95 和动态 BNEPE 先分种子计算再平均。计时为 RTX 4090 D 的 total_seconds，不含下载和离线评分。不同硬件、距离场和软件版本会影响结果。
-- GPU 新结果见 runtime/pairs 或 runtime/validation10 下的 predictions、records、runs.csv、rescored.csv、summary.csv 和 scenes.csv。score-dev、score-val 需要同一轮的 H5 和预测。
-- 本次实测沿用 source/E_mlp.pkl。refit 复核旧训练轨迹，scratch 使用修正坐标重建轨迹并重新训练，数值可能不同。historical 仅留存旧坐标实验。此次没有重新选择网络或控制器。
-- 代码基于 FastNSF 和 OpenSceneFlow 72d2672，保留上游署名及 LICENSE。独立包已测试离线核验，尚未在全新 GPU 环境从下载到评分完整跑通。
+耗时单位为秒，EPE 单位为米，动态 BNEPE 无单位。归档计时为 RTX 4090 D 的 total_seconds，不含下载和离线评分。开发集首对预热，P95 合并两个种子计算。独立验证集包含首次运行，P95 和动态 BNEPE 先分种子计算再平均。实际速度依硬件而异。
+
+主实验使用修正后的坐标。historical 目录保留旧记录，历史消融沿用各自批次的口径。完整 GPU 重跑后可在各结果目录查看 runs.csv、rescored.csv、summary.csv、scenes.csv 和 predictions。核验只覆盖附带材料，未包含全部历史模型或历史 GPU 环境。

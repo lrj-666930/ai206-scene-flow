@@ -8,14 +8,11 @@
 
 ## 快速复现
 
-**离线核验**　用 Python 3.12 在仓库根目录运行 `python reproduction/DynamicNSF/quick_dynamic.py --check`，校验 520 条归档记录并读取下方动态样例。仅下载 ZIP 时，解压后在包含 reproduce.py 的目录运行 `python reproduce.py verify` 或双击 verify.cmd。归档耗时来自原设备。
+**独立包 v3**　完整解压后进入 DynamicNSF 文件夹。Windows 双击 verify.cmd，或用 Python 3.12 运行 `python verify_all.py`。看到 `PASS DynamicNSF v3` 后打开 DynamicNSF_table7.csv（独立验证集）和 DynamicNSF_table8.csv（开发集）。同时保留旧文件名 table32a 和 table32。离线核验包含 520 条主实验记录、动态样例与消融检查，无需克隆仓库。
 
-|终稿|数据|脚本保留的旧输出文件名|
-|---|---|---|
-|表 7|独立验证集，100 对|DynamicNSF_table32a.csv|
-|表 8|开发集，30 对|DynamicNSF_table32.csv|
+**包内 GPU 快速重跑**　在解压目录执行 `bash setup.sh`，再执行 `.gpu/bin/python quick_dynamic.py`。[完整命令与环境说明](reproduction/DynamicNSF/README.md)
 
-**快速 GPU 验证，含动态点**　使用完整仓库，Linux、Python 3.12、CUDA 12.8、nvcc、g++、curl 和支持 BF16 的 NVIDIA GPU。首次安装和下载 AV2 数据需要联网。以下命令从仓库根目录执行。
+**快速 GPU 验证，含动态点**　以下命令适用于完整仓库。需要 Linux、Python 3.12、CUDA 12.8、nvcc、g++、curl 和支持 BF16 的 NVIDIA GPU。首次安装和下载 AV2 数据需要联网。以下命令从仓库根目录执行。
 
 ```bash
 cd reproduction/DynamicNSF/source
