@@ -1,0 +1,36 @@
+{
+  "scheduled": 212,
+  "success": 212,
+  "failed": 0,
+  "scores": {
+    "EPE3D": 0.0697796219951069,
+    "acc3d_strict": 81.05438954706462,
+    "acc3d_relax": 90.86061485533445,
+    "angle_error": 0.28212853503536506
+  },
+  "comparison_to_table2": {
+    "EPE3D": {
+      "paper": 0.071,
+      "measured": 0.0697796219951069,
+      "delta": -0.001220378004893094
+    },
+    "acc3d_strict": {
+      "paper": 80.05,
+      "measured": 81.05438954706462,
+      "delta": 1.0043895470646191
+    },
+    "acc3d_relax": {
+      "paper": 90.71,
+      "measured": 90.86061485533445,
+      "delta": 0.15061485533445307
+    },
+    "angle_error": {
+      "paper": 0.289,
+      "measured": 0.28212853503536506,
+      "delta": -0.006871464964634921
+    }
+  },
+  "mean_author_solver_timer_seconds": 1.6266270864684627,
+  "mean_author_solver_time_seconds": 0.7546178102493286,
+  "process_wall_seconds": 353.45
+}
