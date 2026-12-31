@@ -1,6 +1,6 @@
 # DynamicNSF v4 · 终稿独立复现包
 
-[下载独立复现包](https://github.com/lrj-666930/ai206-scene-flow/raw/refs/heads/main/reproduction/DynamicNSF.zip) · SHA-256 `aa13750762a0890b5f9e3d7f232c2e34e2ce9a874651247a590b7bfef482fe0a`
+[下载独立复现包](https://github.com/lrj-666930/ai206-scene-flow/raw/refs/heads/main/reproduction/DynamicNSF.zip) · SHA-256 `827d9532d50a25c5a710b40146920da95290cbf1be6832fea16c5163f95584f6`
 
 以下命令适用于 ZIP。仓库用户也可以在仓库根目录运行 `python reproduction/DynamicNSF/one_click.py`。
 
@@ -29,7 +29,7 @@ python verify_all.py
 
 ## 2. 快速 GPU 验证
 
-需要 Linux、支持 BF16 的 NVIDIA GPU、Python 3.12 与 venv、CUDA 12.8 工具包、匹配驱动、nvcc、g++、curl 和网络。完整实验建议预留 40 GB。请遵守 AV2 数据使用条款。首次安装会编译 FastGeodis，在当前目录创建 .gpu 和 .data 两个环境。
+需要 Linux、支持 BF16 的 NVIDIA GPU、Python 3.12 与 venv、CUDA 12.8 工具包、匹配驱动、nvcc、g++、curl 和网络。完整实验建议预留 80 GB（含持久缓存）。请遵守 AV2 数据使用条款。首次安装会编译 FastGeodis，在当前目录创建 .gpu 和 .data 两个环境。
 
 ```bash
 bash setup.sh
@@ -37,6 +37,18 @@ bash setup.sh
 ```
 
 脚本选择开发集中动态点最多的帧对 `42f92807_315976323859894000`，检查 4,505 个动态评分点，两种方法各运行两个种子。归档动态 EPE 均值为 0.406839 m 和 0.161607 m。单例用于验证流程，不能代替表 7。每次新建 `runtime/dynamic-*/runtime/pairs/`，查看其中的 summary.csv。原 smoke 首对没有动态点，只适合检查流程。
+
+### 固定并复用距离场
+
+首次运行按帧对生成参考距离场并保存在 `runtime/dt_cache/`。快速样例、smoke、正式评测和从头训练共用此目录。重跑时只移走相应结果目录（如 `runtime/pairs/` 或 `runtime/validation10/`），保留缓存。若要跨解压目录复用或数据盘空间不足，在运行前将 `DYNAMICNSF_DT_CACHE` 设置为同一块可写、支持硬链接的磁盘上的绝对目录。
+
+```bash
+export DYNAMICNSF_DT_CACHE=/path/to/shared/dynamicnsf-dt
+```
+
+日志中的 `DT created` 表示新建，`DT reused` 表示复用。结果目录下的 `dt_manifest/` 记录每对的输入、缓存文件名、状态和距离场 SHA-256。需要在另一台机器复用时，复制本版生成的缓存并核对清单。输入场景、时间戳、目标点、网格边界或距离场实现版本变化时会使用新的缓存键。校验失败会停止运行，请另存损坏文件后恢复备份或选择新目录。旧版无校验信息的距离场不会被加载。
+
+两种方法与两个种子共用同一份参考距离场。每轮仍按原计时口径计入新建距离场的耗时，优化时使用固定值。缓存能消除重复生成参考场引入的差异，不能恢复未留存的历史距离场，也不保证跨设备逐位一致。缓存会持续占用磁盘，每对约 0.2–0.3 GB，具体取决于网格大小。
 
 ## 3. 完整复测与从头训练
 

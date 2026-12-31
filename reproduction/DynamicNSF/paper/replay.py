@@ -221,7 +221,12 @@ def results(tag, out):
         if tag=='T14':
             return o
         if tag=='F20':
-            return [dict(method=r['method'],overall_mm=r['overall_mm']) for r in o+a if r['split']=='heldout' and r['method'] in ('A','B','C','ALL2')]
+            # Oracle_S2 and LocalRelax both have a C, with different meanings.
+            bars=[]
+            for source,method in ((o,'A'),(a,'ALL2'),(o,'B'),(o,'C')):
+                row, = [r for r in source if r['split']=='heldout' and r['method']==method]
+                bars.append(dict(method=method,overall_mm=row['overall_mm']))
+            return bars
         sub=[r for r in p if r['split']=='heldout' and r['method'] in ('L6+S2','P1','P2','P2+')]
         if tag=='T12':
             return [dict(method=r['method'],dynamic_m=float(r['dynamic_mm'])/1000,static_m=float(r['static_mm'])/1000,

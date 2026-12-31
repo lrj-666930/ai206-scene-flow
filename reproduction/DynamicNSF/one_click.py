@@ -2,7 +2,7 @@
 from pathlib import Path
 import shutil, hashlib, subprocess, sys, tempfile, zipfile
 z=Path(__file__).resolve().parent.with_suffix('.zip')
-if hashlib.sha256(z.read_bytes()).hexdigest()!='aa13750762a0890b5f9e3d7f232c2e34e2ce9a874651247a590b7bfef482fe0a':raise SystemExit("Unexpected ZIP checksum")
+if hashlib.sha256(z.read_bytes()).hexdigest()!='827d9532d50a25c5a710b40146920da95290cbf1be6832fea16c5163f95584f6':raise SystemExit("Unexpected ZIP checksum")
 with tempfile.TemporaryDirectory() as t:
  with zipfile.ZipFile(z) as file:file.extractall(t)
  root=Path(t)/"DynamicNSF"

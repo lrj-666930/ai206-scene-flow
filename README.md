@@ -14,6 +14,8 @@
 
 **包内 GPU 快速重跑**　在解压目录执行 `bash setup.sh`，再执行 `.gpu/bin/python quick_dynamic.py`。[完整命令与环境说明](reproduction/DynamicNSF/README.md)
 
+**距离场缓存**　首次生成后默认保留在 GPU 源码目录的 `runtime/dt_cache/`，重跑请保留此目录。可通过 `DYNAMICNSF_DT_CACHE` 指定共享路径。[缓存与磁盘说明](reproduction/DynamicNSF/README.md#固定并复用距离场)
+
 **快速 GPU 验证，含动态点**　以下命令适用于完整仓库。需要 Linux、Python 3.12、CUDA 12.8、nvcc、g++、curl 和支持 BF16 的 NVIDIA GPU。首次安装和下载 AV2 数据需要联网。以下命令从仓库根目录执行。
 
 ```bash

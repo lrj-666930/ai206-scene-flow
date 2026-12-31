@@ -52,6 +52,9 @@ def main():
     if not data.is_file():
         raise SystemExit("Run setup.sh in source first")
     runtime = SOURCE / "runtime"
+    # A quick run gets a new result directory but shares the main DT cache.
+    cache = Path(os.environ.get("DYNAMICNSF_DT_CACHE", runtime / "dt_cache"))
+    os.environ["DYNAMICNSF_DT_CACHE"] = str(cache.expanduser().resolve())
     runtime.mkdir(exist_ok=True)
     work = Path(tempfile.mkdtemp(prefix="dynamic-", dir=runtime))
     print("Run directory:", work, flush=True)

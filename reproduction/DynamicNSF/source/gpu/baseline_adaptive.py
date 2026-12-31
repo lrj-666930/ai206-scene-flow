@@ -105,15 +105,58 @@ def score(pred,c):
  return metrics,objects
 
 def prepare_dt(c,out):
- """One fixed, GT-independent DT per pair; charge fresh construction per run."""
- DT,_,_=classes();path=out/'dt_cache'/f'{c["row"]["key"]}.pt';path.parent.mkdir(exist_ok=True)
- if path.exists():
-  c['dt_ref']=torch.load(path,map_location=DEVICE,weights_only=True);return
- p,q=c['p'],c['q'];seedall(12345)
+ """Persist the exact GT-free reference grid, independent of the result folder."""
+ import tempfile
+ from importlib.metadata import version
+
+ row=c['row']
+ p,q=c['p'],c['q']
  mn=torch.floor(torch.minimum(p.min(0).values,q.min(0).values)*10-1)/10
  mx=torch.ceil(torch.maximum(p.max(0).values,q.max(0).values)*10+1)/10
- dt=DT(q,mn,mx,10,DEVICE);c['dt_ref']=dt.D
- torch.save(dt.D.cpu(),path)
+ # DT receives only q, bounds and grid factor. Do not key on labels or predictions.
+ spec=dict(frame='ego_up_lidar_v1',scene=row['scene'],a=row['a'],b=row['b'],
+           grid_factor=10,minimum=mn.tolist(),maximum=mx.tolist(),
+           target_sha256=hashlib.sha256(q.detach().cpu().contiguous().numpy()).hexdigest(),
+           fastgeodis=version('FastGeodis'),
+           code_sha256=hashlib.sha256((ROOT/'upstream/fastnsf.py').read_bytes()).hexdigest())
+ digest=hashlib.sha256(json.dumps(spec,sort_keys=True).encode()).hexdigest()
+ cache=Path(os.environ.get('DYNAMICNSF_DT_CACHE',ROOT.parent/'runtime'/'dt_cache')).expanduser().resolve()
+ cache.mkdir(parents=True,exist_ok=True)
+ path=cache/f'{row["key"]}-{digest}.pt'
+ shape=tuple((((mx-mn)*10).ceil().int()+2).tolist())
+ created=False
+ if not path.exists():
+  DT,_,_=classes()
+  seedall(12345)
+  grid=DT(q,mn,mx,10,DEVICE).D.detach().cpu().contiguous()
+  if grid.shape!=shape or grid.dtype!=torch.float32 or not torch.isfinite(grid).all():
+   raise ValueError(f'Invalid new DT: {path}')
+  checksum=hashlib.sha256(grid.numpy()).hexdigest()
+  # Publish only complete files. If concurrent runs race, both use the first grid.
+  with tempfile.NamedTemporaryFile(dir=cache,suffix='.tmp') as tmp:
+   torch.save(dict(spec=spec,grid=grid,sha256=checksum),tmp)
+   tmp.flush()
+   os.fsync(tmp.fileno())
+   try:
+    os.link(tmp.name,path)
+    created=True
+   except FileExistsError:
+    pass
+  del grid
+ try:
+  entry=torch.load(path,map_location='cpu',weights_only=True,mmap=True)
+  grid=entry['grid']
+  if entry['spec']!=spec or grid.dtype!=torch.float32 or grid.shape!=shape:
+   raise ValueError('DT metadata mismatch')
+  checksum=hashlib.sha256(grid.contiguous().numpy()).hexdigest()
+  if checksum!=entry['sha256']:
+   raise ValueError('DT checksum mismatch')
+ except Exception as exc:
+  raise ValueError(f'Invalid DT cache {path}. Move this file aside or select another DYNAMICNSF_DT_CACHE.') from exc
+ c['dt_ref']=grid.to(DEVICE)
+ action='created' if created else 'reused'
+ dump(out/'dt_manifest'/f'{row["key"]}.json',dict(file=path.name,sha256=checksum,action=action,inputs=spec))
+ print('DT',action,row['key'],checksum,flush=True)
 
 class Observer:
  """No GT arguments. Fixed 2m XY spatial cells, not labelled instances."""

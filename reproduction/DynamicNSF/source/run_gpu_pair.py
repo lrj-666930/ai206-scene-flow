@@ -97,6 +97,5 @@ for i,r in enumerate(pairs):
     csvout(out/'runs.csv',rows)
  del c
  gc.collect();torch.cuda.empty_cache()
- (out/'dt_cache'/(r['key']+'.pt')).unlink(missing_ok=True)
 assert len(rows)==len(pairs)*4
 print('COMPLETE')

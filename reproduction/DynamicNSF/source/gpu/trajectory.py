@@ -14,6 +14,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 import FastGeodis
+from baseline_adaptive import prepare_dt
 
 ROOT=Path(__file__).resolve().parent
 DEVICE='cuda:0'
@@ -103,17 +104,6 @@ def score(pred,c):
   if idx<=0 or mask.sum()<20:continue
   objects.append(dict(instance=int(idx),points=int(mask.sum()),epe=avg(mask),dynamic_epe=avg(mask&d),gt_motion=float(np.linalg.norm(c['gt'][mask],axis=1).mean())))
  return metrics,objects
-
-def prepare_dt(c,out):
- """One fixed, GT-independent DT per pair; charge fresh construction per run."""
- DT,_,_=classes();path=out/'dt_cache'/f'{c["row"]["key"]}.pt';path.parent.mkdir(exist_ok=True)
- if path.exists():
-  c['dt_ref']=torch.load(path,map_location=DEVICE,weights_only=True);return
- p,q=c['p'],c['q'];seedall(12345)
- mn=torch.floor(torch.minimum(p.min(0).values,q.min(0).values)*10-1)/10
- mx=torch.ceil(torch.maximum(p.max(0).values,q.max(0).values)*10+1)/10
- dt=DT(q,mn,mx,10,DEVICE);c['dt_ref']=dt.D
- torch.save(dt.D.cpu(),path)
 
 class Observer:
  """No GT arguments. Fixed 2m XY spatial cells, not labelled instances."""
@@ -332,6 +322,5 @@ def main():
     result,_,_=run(c,mode,seed,run_out,cap=a.cap,policy=models.get(mode),threshold=config.get(mode,{}).get('threshold',.05),rule=rules.get(mode),profile=a.stage in ['pilot','trajectories'])
     print('DONE',json.dumps(result),flush=True)
   del c;torch.cuda.empty_cache()
-  if a.stage=='trajectories':(a.out/'dt_cache'/(row['key']+'.pt')).unlink(missing_ok=True)
 
 if __name__=='__main__':main()
